@@ -1,0 +1,308 @@
+--------- beginning of main
+12-18 13:22:09.467  2965  2965 W dex2oat : Class org.webrtc.voiceengine.WebRtcAudioManager failed lock verification and will run slower.
+12-18 13:22:09.469  2965  2965 W dex2oat : Class org.webrtc.voiceengine.WebRtcAudioRecord failed lock verification and will run slower.
+12-18 13:22:09.470  2965  2965 W dex2oat : Class org.webrtc.voiceengine.WebRtcAudioUtils failed lock verification and will run slower.
+12-18 13:22:09.470  2965  2971 W dex2oat : Class org.webrtc.voiceengine.WebRtcAudioTrack failed lock verification and will run slower.
+12-18 13:22:09.472  2965  2965 W dex2oat : Class p1.d failed lock verification and will run slower.
+12-18 13:22:09.475  2965  2965 W dex2oat : Class q1.o failed lock verification and will run slower.
+12-18 13:22:09.506  2965  2971 W dex2oat : Class z0.c failed lock verification and will run slower.
+12-18 13:22:09.558  2965  2971 W dex2oat : Class d4.n$a failed lock verification and will run slower.
+12-18 13:22:09.558  2965  2965 W dex2oat : Class d4.n failed lock verification and will run slower.
+12-18 13:22:09.570  2965  2965 W dex2oat : Class j.b failed lock verification and will run slower.
+12-18 13:22:09.581  2965  2965 W dex2oat : Class o3.b failed lock verification and will run slower.
+12-18 13:22:09.584  2965  2971 W dex2oat : Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-18 13:22:09.594  2965  2971 W dex2oat : Class org.webrtc.Camera1Enumerator failed lock verification and will run slower.
+12-18 13:22:09.978  2468  2493 I zygote64: Waiting for a blocking GC ProfileSaver
+12-18 13:22:10.047  2965  2965 I dex2oat : dex2oat took 921.382ms (1.592s cpu) (threads: 2) arena alloc=7KB (7896B) java alloc=5MB (5952328B) native alloc=6MB (6878384B) free=2MB (2558800B)
+12-18 13:22:10.077  1516  2165 D installd: Applied hard quotas for 10065
+12-18 13:22:10.078  1516  2165 E         : Couldn't opendir /data/app/vmdl1645425157.tmp: No such file or directory
+12-18 13:22:10.078  1516  2165 E installd: Failed to delete /data/app/vmdl1645425157.tmp: No such file or directory
+12-18 13:22:10.089  1655  1737 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-18 13:22:10.110  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+12-18 13:22:10.111  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.shater.parent
+12-18 13:22:10.111  1919  1919 D CarrierConfigLoader: mHandler: 9 phoneId: 0
+12-18 13:22:10.177  2853  2858 I zygote64: Do partial code cache collection, code=28KB, data=28KB
+12-18 13:22:10.177  2853  2858 I zygote64: After code cache collection, code=23KB, data=27KB
+12-18 13:22:10.177  2853  2858 I zygote64: Increasing code cache capacity to 128KB
+12-18 13:22:10.241  2975  2975 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-18 13:22:10.267  2975  2975 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:10.279  2975  2975 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-18 13:22:10.283  2975  2975 I app_process: System.exit called, status: 0
+12-18 13:22:10.283  2975  2975 I AndroidRuntime: VM exiting with result code 0.
+12-18 13:22:12.283  1655  1737 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-18 13:22:12.290  1655  1737 I chatty  : uid=1000(system) InputReader identical 2 lines
+12-18 13:22:12.293  1655  1737 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-18 13:22:12.306  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+12-18 13:22:12.306  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.messaging
+12-18 13:22:12.307  1655  1737 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-18 13:22:12.312  1655  1737 I chatty  : uid=1000(system) InputReader identical 1 line
+12-18 13:22:12.315  1655  1737 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-18 13:22:12.322  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+--------- beginning of system
+12-18 13:22:12.345  1655  1682 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-18 13:22:12.342  1919  1919 I chatty  : uid=1001(radio) com.android.phone identical 1 line
+12-18 13:22:12.358  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+12-18 13:22:12.358  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.camera2
+12-18 13:22:12.372  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+12-18 13:22:12.392  1919  1919 I chatty  : uid=1001(radio) com.android.phone identical 1 line
+12-18 13:22:12.423  1919  1919 D CarrierSvcBindHelper: No carrier app for: 0
+12-18 13:22:12.423  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.calendar
+12-18 13:22:12.424  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.gallery3d
+12-18 13:22:12.424  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.inputmethod.latin
+12-18 13:22:12.424  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.settings
+12-18 13:22:12.424  1919  1919 D ImsResolver: maybeAddedImsService, packageName: com.android.email
+12-18 13:22:12.425  2853  2858 I zygote64: Do partial code cache collection, code=57KB, data=51KB
+12-18 13:22:12.425  2853  2858 I zygote64: After code cache collection, code=57KB, data=51KB
+12-18 13:22:12.425  2853  2858 I zygote64: Increasing code cache capacity to 256KB
+12-18 13:22:12.449  2917  2917 I InputAttributes: InputType.TYPE_NULL is specified
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f080128
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f120dcc
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f080127
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f1203c5
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f080126
+12-18 13:22:12.457  1655  1682 W ResourceType: No known package when getting value for resource number 0x7f12084e
+12-18 13:22:14.449  2917  2917 I LatinIME: Timeout waiting for dictionary load
+12-18 13:22:12.460  1655  1682 I chatty  : uid=1000(system) android.bg identical 4 lines
+12-18 13:22:12.463  1655  1682 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-18 13:22:15.332  1655  1686 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-18 13:22:16.415  3013  3013 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-18 13:22:16.443  3013  3013 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:16.455  3013  3013 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-18 13:22:16.455  3013  3013 W Monkey  : args: [-p, com.shater.parent, -c, android.intent.category.LAUNCHER, 1]
+12-18 13:22:16.456  3013  3013 W Monkey  :  arg: "-p"
+12-18 13:22:16.456  3013  3013 W Monkey  :  arg: "com.shater.parent"
+12-18 13:22:16.456  3013  3013 W Monkey  :  arg: "-c"
+12-18 13:22:16.456  3013  3013 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+12-18 13:22:16.456  3013  3013 W Monkey  :  arg: "1"
+12-18 13:22:16.456  3013  3013 W Monkey  : data="com.shater.parent"
+12-18 13:22:16.456  3013  3013 W Monkey  : data="android.intent.category.LAUNCHER"
+12-18 13:22:16.464  1655  1683 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{a19b2e1 u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{c77e806 3013 (unknown name)/2000/u-1 remote:4032eeb}: process gone or crashing
+12-18 13:22:16.472  1655  1957 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.shater.parent/.SplashActivity} from uid 2000
+12-18 13:22:16.472  1655  1957 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+12-18 13:22:16.472  1655  1957 W Binder  : java.lang.Throwable
+12-18 13:22:16.472  1655  1957 W Binder  : 	at android.os.BinderProxy.transact(Binder.java:736)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at android.app.IActivityController$Stub$Proxy.activityStarting(IActivityController.java:172)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityStarter.startActivity(ActivityStarter.java:445)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityLocked(ActivityStarter.java:273)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityStarter.startActivityMayWait(ActivityStarter.java:827)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivityAsUser(ActivityManagerService.java:4497)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityManagerService.startActivity(ActivityManagerService.java:4464)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:121)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2935)
+12-18 13:22:16.472  1655  1957 W Binder  : 	at android.os.Binder.execTransact(Binder.java:674)
+12-18 13:22:16.475  1655  1718 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.476  1655  1718 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.485  3013  3013 I Monkey  : Events injected: 1
+12-18 13:22:16.494  3023  3023 I zygote64: Late-enabling -Xcheck:jni
+12-18 13:22:16.497  1655  2841 I ActivityManager: Start proc 3023:com.shater.parent/u0a65 for activity com.shater.parent/.SplashActivity
+12-18 13:22:16.500  3013  3013 I Monkey  : ## Network stats: elapsed time=16ms (0ms mobile, 0ms wifi, 16ms not connected)
+12-18 13:22:16.504  3023  3023 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:16.504  3013  3013 I com.android.commands.monkey: System.exit called, status: 0
+12-18 13:22:16.504  3013  3013 I AndroidRuntime: VM exiting with result code 0.
+12-18 13:22:16.507  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:16.531  3023  3023 W zygote64: Class n.h failed lock verification and will run slower.
+12-18 13:22:16.531  3023  3023 W zygote64: Common causes for lock verification issues are non-optimized dex code
+12-18 13:22:16.531  3023  3023 W zygote64: and incorrect proguard optimizations.
+12-18 13:22:16.547  2853  2895 D EGL_emulation: eglMakeCurrent: 0x717eb8a3caa0: ver 3 0 (tinfo 0x717eb8a0d6c0)
+12-18 13:22:16.548  3023  3023 W zygote64: Class o3.b failed lock verification and will run slower.
+12-18 13:22:16.560  3023  3023 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-18 13:22:16.562  3023  3023 W zygote64: Class d4.n failed lock verification and will run slower.
+12-18 13:22:16.562  3023  3023 W zygote64: Class d4.n$a failed lock verification and will run slower.
+12-18 13:22:16.564  3023  3023 I FirebaseInitProvider: FirebaseApp initialization successful
+12-18 13:22:16.570  3023  3023 W zygote64: Class j.b failed lock verification and will run slower.
+12-18 13:22:16.572  3023  3023 W zygote64: Class n.d failed lock verification and will run slower.
+12-18 13:22:16.580  3023  3023 W zygote64: Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-18 13:22:16.581  3023  3023 W zygote64: Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-18 13:22:16.583  3023  3023 W zygote64: Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-18 13:22:16.583  3023  3023 W zygote64: Class a6.a failed lock verification and will run slower.
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: Failed to load native shared library.
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: java.lang.UnsatisfiedLinkError: dalvik.system.PathClassLoader[DexPathList[[zip file "/data/app/com.shater.parent-sokkwrnVYFAynbbIJ-i7Tg==/base.apk"],nativeLibraryDirectories=[/data/app/com.shater.parent-sokkwrnVYFAynbbIJ-i7Tg==/lib/x86_64, /system/lib64, /vendor/lib64]]] couldn't find "libmaplibre.so"
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at java.lang.Runtime.loadLibrary0(Runtime.java:1011)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at java.lang.System.loadLibrary(System.java:1657)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at a6.a.a(Unknown Source:17)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at org.maplibre.android.net.NativeConnectivityListener.<clinit>(Unknown Source:0)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at org.maplibre.android.net.b.a(Unknown Source:18)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at org.maplibre.android.MapLibre.getInstance(Unknown Source:64)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at com.shater.parent.App.onCreate(App.java:102)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1118)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:5791)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.app.ActivityThread.-wrap1(Unknown Source:0)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1661)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.os.Looper.loop(Looper.java:164)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at android.app.ActivityThread.main(ActivityThread.java:6541)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at java.lang.reflect.Method.invoke(Native Method)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-18 13:22:16.585  3023  3023 E Mbgl-LibraryLoader: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-18 13:22:16.585  3023  3023 E zygote64: No implementation found for void org.maplibre.android.net.NativeConnectivityListener.initialize() (tried Java_org_maplibre_android_net_NativeConnectivityListener_initialize and Java_org_maplibre_android_net_NativeConnectivityListener_initialize__)
+12-18 13:22:16.585  3023  3045 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+12-18 13:22:16.604  1655  1838 D ConnectivityService: requestNetwork for uid/pid:10065/3023 NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ]
+12-18 13:22:16.605  1919  1919 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50
+12-18 13:22:16.605  1655  1772 D WIFI    : got request NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50
+12-18 13:22:16.605  1655  1772 D WIFI_UT : got request NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN] ] with score 50
+12-18 13:22:16.625  3023  3023 W zygote64: Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-18 13:22:16.626  3023  3023 W zygote64: Class androidx.appcompat.widget.u0 failed lock verification and will run slower.
+12-18 13:22:16.626  3023  3023 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-18 13:22:16.631  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.633  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.634  3023  3033 E zygote64: No implementation found for void org.maplibre.android.net.NativeConnectivityListener.finalize() (tried Java_org_maplibre_android_net_NativeConnectivityListener_finalize and Java_org_maplibre_android_net_NativeConnectivityListener_finalize__)
+12-18 13:22:16.634  3023  3033 E System  : Uncaught exception thrown by finalizer
+12-18 13:22:16.634  3023  3033 E System  : java.lang.UnsatisfiedLinkError: No implementation found for void org.maplibre.android.net.NativeConnectivityListener.finalize() (tried Java_org_maplibre_android_net_NativeConnectivityListener_finalize and Java_org_maplibre_android_net_NativeConnectivityListener_finalize__)
+12-18 13:22:16.634  3023  3033 E System  : 	at org.maplibre.android.net.NativeConnectivityListener.finalize(Native Method)
+12-18 13:22:16.634  3023  3033 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:250)
+12-18 13:22:16.634  3023  3033 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:237)
+12-18 13:22:16.634  3023  3033 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:103)
+12-18 13:22:16.634  3023  3033 E System  : 	at java.lang.Thread.run(Thread.java:764)
+12-18 13:22:16.638  3023  3023 I ShKeyboard: attach: activity=SplashActivity root=DecorView
+12-18 13:22:16.639  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.640  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.642  3023  3023 E zygote64: No implementation found for org.maplibre.android.util.TileServerOptions org.maplibre.android.util.TileServerOptions.mapLibreConfiguration() (tried Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration and Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration__)
+12-18 13:22:16.651  1655  1957 I ActivityManager: START u0 {cmp=com.shater.parent/.LanguageActivity} from uid 10065
+12-18 13:22:16.664  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.665  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.667  3023  3023 I ShKeyboard: attach: activity=LanguageActivity root=DecorView
+12-18 13:22:16.667  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.667  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:16.668  3023  3023 E zygote64: No implementation found for org.maplibre.android.util.TileServerOptions org.maplibre.android.util.TileServerOptions.mapLibreConfiguration() (tried Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration and Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration__)
+12-18 13:22:16.718  1400  1729 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 13:22:16.719  3023  3074 D OpenGLRenderer: HWUI GL Pipeline
+12-18 13:22:16.737  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:16.737  3023  3074 D         : HostConnection::get() New Host Connection established 0x717eabbf8300, tid 3074
+12-18 13:22:16.738  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:16.739  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:16.739  3023  3074 I OpenGLRenderer: Initialized EGL, version 1.4
+12-18 13:22:16.739  3023  3074 D OpenGLRenderer: Swap behavior 1
+12-18 13:22:16.740  3023  3074 D EGL_emulation: eglCreateContext: 0x717eb5c76940: maj 3 min 0 rcv 3
+12-18 13:22:16.741  3023  3074 D EGL_emulation: eglMakeCurrent: 0x717eb5c76940: ver 3 0 (tinfo 0x717eb5ccb860)
+12-18 13:22:16.748  3023  3029 I zygote64: Do partial code cache collection, code=29KB, data=23KB
+12-18 13:22:16.749  3023  3023 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=-1
+12-18 13:22:16.754  3023  3029 I zygote64: After code cache collection, code=29KB, data=23KB
+12-18 13:22:16.755  3023  3029 I zygote64: Increasing code cache capacity to 128KB
+12-18 13:22:16.766  3023  3074 D EGL_emulation: eglMakeCurrent: 0x717eb5c76940: ver 3 0 (tinfo 0x717eb5ccb860)
+12-18 13:22:16.780  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:16.852  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3280896
+12-18 13:22:17.189  1655  1690 I ActivityManager: Displayed com.shater.parent/.LanguageActivity: +530ms (total +701ms)
+12-18 13:22:17.195  3023  3053 W System  : Ignoring header If-None-Match because its value was null.
+12-18 13:22:17.210  3023  3023 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=0
+12-18 13:22:17.411  3023  3029 I zygote64: Do partial code cache collection, code=61KB, data=48KB
+12-18 13:22:17.411  3023  3029 I zygote64: After code cache collection, code=60KB, data=48KB
+12-18 13:22:17.411  3023  3029 I zygote64: Increasing code cache capacity to 256KB
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: Could not update ABT experiments.
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: n3.a: The Analytics SDK is not available. Please check that the Analytics SDK is included in your app dependencies.
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at n3.c.d(Unknown Source:13)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at n3.c.c(Unknown Source:4)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at androidx.fragment.app.u0.d(Unknown Source:54)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at p1.h0.run(Unknown Source:145)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at androidx.fragment.app.f.run(Unknown Source:1242)
+12-18 13:22:17.414  3023  3053 W FirebaseRemoteConfig: 	at java.lang.Thread.run(Thread.java:764)
+12-18 13:22:17.844  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:17.844  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:17.847  3023  3023 I ShKeyboard: attach: activity=LanguageActivity root=DecorView
+12-18 13:22:17.847  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:17.848  3023  3023 E ResourceType: Style contains key with bad entry: 0x0101058c
+12-18 13:22:17.848  3023  3023 E zygote64: No implementation found for org.maplibre.android.util.TileServerOptions org.maplibre.android.util.TileServerOptions.mapLibreConfiguration() (tried Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration and Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration__)
+12-18 13:22:17.871  3023  3023 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=0
+12-18 13:22:19.154  1655  2841 I ActivityManager: Killing 1931:com.android.settings:CryptKeeper/1000 (adj 906): empty #17
+12-18 13:22:19.980  1655  1794 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-18 13:22:22.015  3023  3086 D ProfileInstaller: Installing profile for com.shater.parent
+12-18 13:22:23.190  1655  1957 D AlarmManagerService: Kernel timezone updated to 0 minutes west of GMT
+12-18 13:22:23.191  1655  1957 D AlarmManagerService: Setting time of day to sec=1797600147
+12-18 13:22:27.002  1655  1957 W AlarmManagerService: Unable to set rtc to 1797600147: No such device
+12-18 13:22:27.009  1655  1655 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+12-18 13:22:27.013  1655  1683 I ActivityManager: Start proc 3087:com.android.calendar/u0a33 for broadcast com.android.calendar/.widget.CalendarAppWidgetService$CalendarFactory
+12-18 13:22:27.014  1655  1655 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=6.7&start=23.30&end=10.0&exitAtAlarm=false STATE_FALSE reason=!meetsSchedule
+12-18 13:22:27.014  1655  1655 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5&start=22.0&end=7.0&exitAtAlarm=false STATE_FALSE reason=!meetsSchedule
+12-18 13:22:27.014  1655  1655 D ConditionProviders.SCP: Scheduling evaluate for Fri Dec 18 22:00:00 UTC 2026 (1797631200000), in +8h37m32s991ms, now=Fri Dec 18 13:22:27 UTC 2026 (1797600147009)
+12-18 13:22:27.016  1655  1682 I UsageStatsService: Time changed in UsageStats by 3 seconds
+12-18 13:22:27.016  1655  1682 I UsageStatsService: User[0] Flushing usage stats to disk
+12-18 13:22:27.017  3087  3087 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:27.039  1655  1682 I UsageStatsDatabase: Time changed by +3s809ms. files deleted: 0 files moved: 4
+12-18 13:22:27.040  1655  1682 I UsageStatsService: User[0] Rollover scheduled @ 2026-12-19 13:22:04(1797686524289)
+12-18 13:22:27.042  3087  3087 D ExtensionsFactory: No custom extensions.
+12-18 13:22:27.046  2132  2132 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+12-18 13:22:27.050  2132  2150 I AlarmClock: Fixing alarm instances
+12-18 13:22:27.055  2132  2150 V AlarmClock: AlarmInitReceiver finished
+12-18 13:22:27.057  2132  2132 I DigitalWidgetProvider: onReceive: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+12-18 13:22:27.060  1655  2004 I ActivityManager: Killing 2155:android.ext.services/u0a9 (adj 906): empty #17
+12-18 13:22:27.448  1655  1768 D SntpClient: round trip: 22ms, clock offset: 800ms
+12-18 13:22:30.369  1655  2004 D WificondControl: Scan result ready event
+12-18 13:22:30.371  1655  1772 W WifiConfigManager: Looking up network with invalid networkId -1
+12-18 13:22:30.372  1655  1772 W WifiConfigManager: Looking up network with invalid networkId -1
+12-18 13:22:30.372  1655  1772 D WifiStateMachine: CMD_START_CONNECT sup state UninitializedState my state DisconnectedState nid=0 roam=false
+12-18 13:22:30.373  1530  1530 W wificond: Scan is not started. Ignore abort request
+12-18 13:22:30.373  1655  1772 D SupplicantStaIfaceHal: connectToNetwork "AndroidWifi"NONE
+12-18 13:22:30.373  1655  1772 I SupplicantStaIfaceHal: addSupplicantStaNetwork via HIDL
+12-18 13:22:30.377  2049  2049 I wpa_supplicant: wlan0: SME: Trying to authenticate with 02:00:00:00:01:00 (SSID='AndroidWifi' freq=2447 MHz)
+12-18 13:22:30.382  1674  1674 I hostapd : wlan1: STA 02:00:00:44:55:66 IEEE 802.11: authenticated
+12-18 13:22:30.383  1674  1674 I hostapd : wlan1: STA 02:00:00:44:55:66 IEEE 802.11: authenticated
+12-18 13:22:30.383  2049  2049 I wpa_supplicant: wlan0: Trying to associate with 02:00:00:00:01:00 (SSID='AndroidWifi' freq=2447 MHz)
+12-18 13:22:30.391  1674  1674 I hostapd : wlan1: STA 02:00:00:44:55:66 IEEE 802.11: associated (aid 1)
+12-18 13:22:30.391  1674  1674 I hostapd : wlan1: STA 02:00:00:44:55:66 IEEE 802.11: associated (aid 1)
+12-18 13:22:30.391  1674  1674 I hostapd : wlan1: AP-STA-CONNECTED 02:00:00:44:55:66
+12-18 13:22:30.395  2049  2049 I wpa_supplicant: wlan0: Associated with 02:00:00:00:01:00
+12-18 13:22:30.396  2049  2049 I wpa_supplicant: wlan0: CTRL-EVENT-CONNECTED - Connection to 02:00:00:00:01:00 completed [id=0 id_str=%7B%22configKey%22%3A%22%5C%22AndroidWifi%5C%22NONE%22%2C%22creatorUid%22%3A%22-1%22%7D]
+12-18 13:22:30.397  2049  2049 I wpa_supplicant: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+12-18 13:22:30.399  1655  1772 D ConnectivityService: registerNetworkAgent NetworkAgentInfo{ ni{[type: WIFI[], state: CONNECTING/CONNECTING, reason: (unspecified), extra: "AndroidWifi", failover: false, available: true, roaming: false, metered: false]}  network{101}  nethandle{433808132830}  lp{{LinkAddresses: []  Routes: [] DnsAddresses: [] Domains: null MTU: 0}}  nc{[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN LinkUpBandwidth>=1048576Kbps LinkDnBandwidth>=1048576Kbps]}  Score{20}  everValidated{false}  lastValidated{false}  created{false} lingering{false} explicitlySelected{false} acceptUnvalidated{false} everCaptivePortalDetected{false} lastCaptivePortalDetected{false} }
+12-18 13:22:30.399  1655  1776 D ConnectivityService: NetworkAgentInfo [WIFI () - 101] EVENT_NETWORK_INFO_CHANGED, going from null to CONNECTING
+12-18 13:22:30.440  1655  3115 D DhcpClient: Receive thread started
+12-18 13:22:30.442  1655  3113 D DhcpClient: Broadcasting DHCPDISCOVER
+12-18 13:22:30.442  1655  3115 D DhcpClient: Received packet: 02:00:00:44:55:66 OFFER, ip /192.168.232.2, mask /255.255.248.0, DNS servers: /10.0.2.3 , gateways [/192.168.232.1] lease time 1476526080, domain null
+12-18 13:22:30.443  1655  3113 D DhcpClient: Got pending lease: IP address 192.168.232.2/21 Gateway 192.168.232.1  DNS servers: [ 10.0.2.3 ] Domains  DHCP server /192.168.232.1 Vendor info null lease 1476526080 seconds
+12-18 13:22:30.443  1655  3113 D DhcpClient: Broadcasting DHCPREQUEST ciaddr=0.0.0.0 request=192.168.232.2 serverid=192.168.232.1
+12-18 13:22:30.444  1655  3115 D DhcpClient: Received packet: 02:00:00:44:55:66 ACK: your new IP /192.168.232.2, netmask /255.255.248.0, gateways [/192.168.232.1] DNS servers: /10.0.2.3 , lease time 1476526080
+12-18 13:22:30.444  1655  3113 D DhcpClient: Confirmed lease: IP address 192.168.232.2/21 Gateway 192.168.232.1  DNS servers: [ 10.0.2.3 ] Domains  DHCP server /192.168.232.1 Vendor info null lease 1476526080 seconds
+12-18 13:22:30.446  1526  1604 D CommandListener: Setting iface cfg
+12-18 13:22:30.449  1655  1776 D ConnectivityService: NetworkAgentInfo [WIFI () - 101] EVENT_NETWORK_INFO_CHANGED, going from CONNECTING to CONNECTED
+12-18 13:22:30.449  1655  1776 D ConnectivityService: Adding iface wlan0 to network 101
+12-18 13:22:30.450  1655  3113 D DhcpClient: Scheduling renewal in 738263039s
+12-18 13:22:30.450  1655  3113 D DhcpClient: Scheduling rebind in 1291960319s
+12-18 13:22:30.450  1655  3113 D DhcpClient: Scheduling expiry in 1476526079s
+12-18 13:22:30.452  1655  1772 E WifiStateMachine: Did not find remoteAddress {192.168.232.1} in /proc/net/arp
+12-18 13:22:30.457  1655  1776 D ConnectivityService: Setting DNS servers for network 101 to [/10.0.2.3]
+12-18 13:22:30.453  1655  1772 E WifiStateMachine: Did not find remoteAddress {192.168.232.1} in /proc/net/arp
+12-18 13:22:30.469  1655  1772 D WifiNetworkAgent: NetworkAgent: Received signal strength thresholds: []
+12-18 13:22:30.470  1655  1786 I GnssLocationProvider: WakeLock acquired by sendMessage(DOWNLOAD_XTRA_DATA, 0, null)
+12-18 13:22:30.470  1655  1786 I GnssLocationProvider: WakeLock acquired by sendMessage(UPDATE_NETWORK_STATE, 0, 101)
+12-18 13:22:30.470  1655  1682 D GnssLocationProvider: handleDownloadXtraData() called when Xtra not supported
+12-18 13:22:30.470  1655  1682 I GnssLocationProvider: WakeLock released by handleMessage(DOWNLOAD_XTRA_DATA, 0, null)
+12-18 13:22:30.470  1655  1682 I GnssLocationProvider: WakeLock released by handleMessage(UPDATE_NETWORK_STATE, 0, 101)
+12-18 13:22:30.470  1655  1772 E WifiVendorHal: stopRssiMonitoring(l.2115) failed {.code = ERROR_NOT_AVAILABLE, .description = }
+12-18 13:22:30.474  1655  3117 D NetworkMonitor/NetworkAgentInfo [WIFI () - 101]: PROBE_DNS connectivitycheck.gstatic.com 3ms OK 142.251.150.120
+12-18 13:22:30.475  1655  3116 D NetworkMonitor/NetworkAgentInfo [WIFI () - 101]: PROBE_DNS www.google.com 2ms OK 142.251.150.119,142.251.151.119,142.251.153.119,142.251.155.119,142.251.152.119,142.251.156.119,142.251.154.119,142.251.157.119
+12-18 13:22:30.516  1655  3117 D NetworkMonitor/NetworkAgentInfo [WIFI () - 101]: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=42ms ret=204 request={User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.82 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Fri, 18 Dec 2026 13:22:31 GMT], X-Android-Received-Millis=[1797600150516], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797600150511]}
+12-18 13:22:30.536  1655  3116 D NetworkMonitor/NetworkAgentInfo [WIFI () - 101]: PROBE_HTTPS https://www.google.com/generate_204 time=60ms ret=204 request={User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.82 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Fri, 18 Dec 2026 13:22:31 GMT], X-Android-Received-Millis=[1797600150536], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797600150532]}
+12-18 13:22:30.537  1655  1776 D ConnectivityService: NetworkAgentInfo [WIFI () - 101] validation passed
+12-18 13:22:30.537  1655  1776 D ConnectivityService: Switching to new default network: NetworkAgentInfo{ ni{[type: WIFI[], state: CONNECTED/CONNECTED, reason: (unspecified), extra: "AndroidWifi", failover: false, available: true, roaming: false, metered: false]}  network{101}  nethandle{433808132830}  lp{{InterfaceName: wlan0 LinkAddresses: [fe80::ff:fe44:5566/64,192.168.232.2/21,]  Routes: [fe80::/64 -> :: wlan0,192.168.232.0/21 -> 0.0.0.0 wlan0,0.0.0.0/0 -> 192.168.232.1 wlan0,] DnsAddresses: [10.0.2.3,] Domains: null MTU: 0 TcpBufferSizes: 524288,1048576,2097152,262144,524288,1048576}}  nc{[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&FOREGROUND LinkUpBandwidth>=1048576Kbps LinkDnBandwidth>=1048576Kbps SignalStrength: -50]}  Score{57}  everValidated{true}  lastValidated{true}  created{true} lingering{false} explicitlySelected{false} acceptUnvalidated{false} everCaptivePortalDetected{false} lastCaptivePortalDetected{false} }
+12-18 13:22:30.543  1526  1604 V IdletimerController: runCmd(/system/bin/ip6tables -w -t raw -A idletimer_raw_PREROUTING -i wlan0 -j IDLETIMER --timeout 15 --label 1 --send_nl_msg 1) res_ipv4=0, res_ipv6=0
+12-18 13:22:30.548  1526  1604 V IdletimerController: runCmd(/system/bin/ip6tables -w -t mangle -A idletimer_mangle_POSTROUTING -o wlan0 -j IDLETIMER --timeout 15 --label 1 --send_nl_msg 1) res_ipv4=0, res_ipv6=0
+12-18 13:22:30.551  1655  1776 D ConnectivityService: Lingering NetworkAgentInfo [MOBILE (LTE) - 100] for 30000ms
+12-18 13:22:30.551  1655  1776 D ConnectivityService: Sending DISCONNECTED broadcast for type 0 NetworkAgentInfo [MOBILE (LTE) - 100] isDefaultNetwork=true
+12-18 13:22:30.551  1655  1776 D ConnectivityService: Sending CONNECTED broadcast for type 1 NetworkAgentInfo [WIFI () - 101] isDefaultNetwork=true
+12-18 13:22:31.402  1526  1604 E Netd    : Error adding route ::/0 -> fe80::ff:fe00:100 wlan0 to table 1003: File exists
+12-18 13:22:32.017  1655  1683 I ActivityManager: Killing 2462:com.android.carrierconfig/u0a3 (adj 906): empty #17
+12-18 13:22:32.018  1655  1683 I ActivityManager: Killing 2365:com.android.keychain/1000 (adj 906): empty #18
+12-18 13:22:32.020  1655  1682 E memtrack: Couldn't load memtrack module
+12-18 13:22:32.020  1655  1682 W android.os.Debug: failed to get memory consumption info: -1
+12-18 13:22:32.026  1655  1682 E memtrack: Couldn't load memtrack module
+12-18 13:22:32.026  1655  1682 W android.os.Debug: failed to get memory consumption info: -1
+12-18 13:22:32.035  1655  1682 E memtrack: Couldn't load memtrack module
+12-18 13:22:32.035  1655  1682 W android.os.Debug: failed to get memory consumption info: -1
+12-18 13:22:36.567  3189  3189 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:36.574  1655  1957 I ActivityManager: Start proc 3189:com.android.keychain/1000 for service com.android.keychain/.KeyChainService
+12-18 13:22:36.583  1655  1957 I ActivityManager: Killing 1971:com.android.settings/1000 (adj 906): empty #17
+12-18 13:22:36.610  1655  1690 W ActivityManager: setHasOverlayUi called on unknown pid: 1971
+12-18 13:22:40.356  1400  1990 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 13:22:40.357  1400  1990 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=2000 => granted (157 us)
+12-18 13:22:40.363  1390  1390 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-18 13:22:40.365  3209  3209 D         : HostConnection::get() New Host Connection established 0x78b62d42f780, tid 3209
+12-18 13:22:40.499  3212  3212 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-18 13:22:40.501  3212  3212 I app_process: RelocateImage: /system/bin/patchoat --input-image-location=/system/framework/boot.art --output-image-file=/data/local/tmp/dalvik-cache/x86_64/system@framework@boot.art --instruction-set=x86_64 --base-offset-delta=-16228352
+12-18 13:22:40.654  3212  3212 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:22:40.666  3212  3212 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-18 13:22:41.421  1655  1686 E BatteryStatsService: modem info is invalid: ModemActivityInfo{ mTimestamp=0 mSleepTimeMs=0 mIdleTimeMs=0 mTxTimeMs[]=[0, 0, 0, 0, 0] mRxTimeMs=0 mEnergyUsed=0}
+12-18 13:22:41.682  3212  3212 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-18 13:22:41.683  1655  1957 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@c73f12d
+12-18 13:22:41.686  3212  3212 D AndroidRuntime: Shutting down VM
+12-18 13:22:41.687  1391  1408 D hwcomposer: hw_composer sent 69 syncs in 62s
