@@ -1,0 +1,5 @@
+Performing Streamed Install
+Success
+package=com.shater.parent
+    versionCode=261 minSdk=26 targetSdk=33
+    versionName=1.0.1
