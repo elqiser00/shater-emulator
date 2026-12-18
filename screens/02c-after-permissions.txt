@@ -1,0 +1,9 @@
+== 02c-after-permissions (02c-after-permissions) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+
+--- text ---
+(56, 443, 584, 502)	TextView	click=false	scroll=false		'السيرفر عليه ضغط دلوقتي'	''
+(56, 502, 584, 644)	TextView	click=false	scroll=false		'الخدمة مش متاحة للحظة. جرّب تاني بعد شوية.'	''
+(56, 644, 584, 740)	Button	click=true	scroll=false		'حاول تاني'	''
+(56, 740, 584, 836)	Button	click=true	scroll=false		'كمّل'	''

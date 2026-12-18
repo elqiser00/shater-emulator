@@ -1,0 +1,11 @@
+== 02-permissions (02-permissions) ==
+focus:   mCurrentFocus=Window{ee25002 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+--- ids on screen ---
+go 
+--- text ---
+(96, 242, 544, 368)	TextView	click=false	scroll=false		'الأذونات اللي التطبيق محتاجها'	''
+(96, 396, 544, 509)	TextView	click=false	scroll=false		'الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء'	''
+(96, 529, 544, 642)	TextView	click=false	scroll=false		'الإشعارات - عشان توصلك حالة الطلب أول بأول'	''
+(96, 670, 544, 783)	TextView	click=false	scroll=false		'أرقام الهاتف: عشان نملا رقم موبايلك تلقائي من شرائحك.'	''
+(96, 811, 544, 909)	TextView	click=false	scroll=false		'التطبيق هيشتغل حتى لو رفضت، بس بعض المميزات هتقل.'	''
+(192, 941, 447, 1037)	Button	click=true	scroll=false	com.shater.parent:id/go	'متابعة'	''

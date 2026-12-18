@@ -1,0 +1,40 @@
+---- out/screens/01-launch.txt
+== 01-launch (01-launch) ==
+focus:   mCurrentFocus=Window{a593373 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+--- ids on screen ---
+---- out/screens/02-permissions.txt
+== 02-permissions (02-permissions) ==
+focus:   mCurrentFocus=Window{ee25002 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+--- ids on screen ---
+---- out/screens/02c-after-permissions.txt
+== 02c-after-permissions (02c-after-permissions) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/04-register-empty.txt
+== 04-register-empty (04-register) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/05-register-filled.txt
+== 05-register-filled (05-register-filled) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/06-otp.txt
+== 06-otp (06-otp) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/07-otp-refused.txt
+== 07-otp-refused (07-otp-refused) ==
+focus:   mCurrentFocus=Window{2068687 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/08-server-503.txt
+== 08-server-503 (08-server-503) ==
+focus:   mCurrentFocus=Window{eae13b3 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---
+---- out/screens/08b-after-continue.txt
+== 08b-after-continue (08b-after-continue) ==
+focus:   mCurrentFocus=Window{5000333 u0 com.shater.parent/com.shater.parent.MaintenanceActivity}
+--- ids on screen ---
+---- out/screens/09-network-down.txt
+== 09-network-down (09-network-down) ==
+focus:   mCurrentFocus=Window{89501f7 u0 com.shater.parent/com.shater.parent.UpdateActivity}
+--- ids on screen ---

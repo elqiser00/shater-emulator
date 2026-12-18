@@ -1,0 +1,9 @@
+== 08b-after-continue (08b-after-continue) ==
+focus:   mCurrentFocus=Window{5000333 u0 com.shater.parent/com.shater.parent.MaintenanceActivity}
+--- ids on screen ---
+msg retry 
+--- text ---
+(236, 399, 404, 567)	ImageView	click=false	scroll=false		''	'الشاطر لولي الأمر'
+(200, 603, 439, 673)	TextView	click=false	scroll=false		'صيانة مؤقتة'	''
+(98, 693, 542, 744)	TextView	click=false	scroll=false	com.shater.parent:id/msg	'بنعمل صيانة سريعة. هنرجع قريب.'	''
+(181, 784, 459, 880)	Button	click=true	scroll=false	com.shater.parent:id/retry	'حاول تاني'	''
