@@ -22,6 +22,19 @@ if cmd == 'texts':
     for n in ns:
         if n['text'] or n['desc']:
             print(f"{n['b']}\t{n['cls'].split('.')[-1]}\tclick={n['click']}\tscroll={n['scroll']}\t{n['id']}\t{n['text']!r}\t{n['desc']!r}")
+elif cmd == 'edittexts':
+    e = [n for n in ns if n['cls'].endswith('EditText')]
+    e.sort(key=lambda n: n['b'][1])
+    for n in e:
+        print(f"{(n['b'][0]+n['b'][2])//2} {(n['b'][1]+n['b'][3])//2}", end=' ')
+    print()
+elif cmd == 'byid':
+    q = sys.argv[3]
+    c = [n for n in ns if q in n['id']]
+    if not c:
+        print('NOTFOUND'); sys.exit(2)
+    n = c[0]
+    print(f"{(n['b'][0]+n['b'][2])//2} {(n['b'][1]+n['b'][3])//2}")
 elif cmd in ('find', 'tap'):
     q = sys.argv[3]
     c = [n for n in ns if q in n['text'] or q in n['desc']]
