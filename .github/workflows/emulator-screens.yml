@@ -1,0 +1,61 @@
+name: emulator-screens
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "APK to install (direct download URL)"
+        required: false
+        default: "https://elqiser.alwaysdata.net/dl/shater-parent-latest.apk"
+      api_level:
+        description: "Android API level for the emulator"
+        required: false
+        default: "30"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch APK
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url || 'https://elqiser.alwaysdata.net/dl/shater-parent-latest.apk' }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_URL"
+          ls -l out/app.apk
+          sha256sum out/app.apk | tee out/logs/apk.txt
+
+      - name: Boot emulator and capture screens
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ github.event.inputs.api_level || '30' }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash scripts/capture.sh out/app.apk
+
+      - name: Upload screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: screens
+          path: |
+            out/*.png
+            out/logs/*.txt
+          if-no-files-found: error
