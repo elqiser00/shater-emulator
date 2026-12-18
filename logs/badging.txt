@@ -1,0 +1,10 @@
+== out/parent.apk
+package: name='com.shater.parent' versionCode='261' versionName='1.0.1' platformBuildVersionName='13' platformBuildVersionCode='33' compileSdkVersion='33' compileSdkVersionCodename='13'
+sdkVersion:'26'
+targetSdkVersion:'33'
+launchable-activity: name='com.shater.parent.SplashActivity'  label='' icon=''
+== out/teacher.apk
+package: name='com.shater.teacher' versionCode='137' versionName='1.0.1' platformBuildVersionName='13' platformBuildVersionCode='33' compileSdkVersion='33' compileSdkVersionCodename='13'
+sdkVersion:'26'
+targetSdkVersion:'33'
+launchable-activity: name='com.shater.teacher.SplashActivity'  label='' icon=''

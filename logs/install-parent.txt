@@ -1,0 +1,5 @@
+out/parent.apk: 1 file pushed, 0 skipped. 581.0 MB/s (5781512 bytes in 0.009s)
+Performing Push Install
+	pkg: /data/local/tmp/parent.apk
+Failure [INSTALL_FAILED_OLDER_SDK]
+package=
