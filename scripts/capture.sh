@@ -144,6 +144,12 @@ if has 57-third-tap 'permission_allow_foreground_only_button'; then echo "WARN: 
 if has 57-third-tap 'الكاميرا' || has 57-third-tap 'افتح الإعدادات'; then echo "OK: in-app message shown directly (rationale path)"; else echo "WARN: no in-app message on the third tap"; fi
 adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
 
+echo "== settings button from the message =="
+tapq 57-third-tap 'افتح الإعدادات' 5 || echo "no settings button to tap"
+step 58-settings-opened
+if has 58-settings-opened 'App info' || has 58-settings-opened 'Permissions' || has 58-settings-opened 'permissions'; then echo "OK: app settings opened from the message"; else echo "WARN: app settings did not open"; fi
+adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
 echo "== FAIL=$FAIL =="
 ls -l out | head -40
