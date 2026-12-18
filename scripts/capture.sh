@@ -68,10 +68,23 @@ done
 step 08-after-permissions
 if has 08-after-permissions 'بطاقة'; then echo "CARD-FIELD-FOUND"; else echo "no card field on 08"; fi
 
+echo "== go to registration =="
+tapq 08-after-permissions 'سجّل دلوقتي' 6 || tapq 08-after-permissions 'معندكش حساب' 6 || echo "no register button"
+sleep 3
+step 09-register
+if has 09-register 'بطاقة'; then echo "CARD-FIELD-FOUND"; else
+  echo "card field not on first register view - scrolling"
+  adb shell input swipe 320 1000 320 450 250; sleep 2
+  step 09b-register-scrolled
+  if has 09b-register-scrolled 'بطاقة'; then echo "CARD-FIELD-FOUND-AFTER-SCROLL"; fi
+fi
+
 echo "== probe card / camera controls =="
+LASTREG=09-register
+if has 09b-register-scrolled 'بطاقة'; then LASTREG=09b-register-scrolled; fi
 PROBEK=""
-for k in 'صوّر' 'تصوير' 'كاميرا' 'بطاقة' 'أضف' 'ارفع' 'صورة'; do
-  if tapq 08-after-permissions "$k" 6; then PROBEK="$k"; echo "PROBEK=$k"; break; fi
+for k in 'صوّر' 'تصوير' 'كاميرا' 'أضف صورة' 'ارفع' 'بطاقة' 'صورة'; do
+  if tapq "$LASTREG" "$k" 6; then PROBEK="$k"; echo "PROBEK=$k"; break; fi
 done
 step 10-after-card-tap
 
@@ -89,5 +102,5 @@ else
 fi
 
 adb logcat -d -t 900 > out/logs/logcat.txt || true
-echo "== FAIL=$FAIL PROBEK=$PROBEK =="
+echo "== FAIL=$FAIL PROBEK=$PROBEK LASTREG=$LASTREG =="
 ls -l out | head -40
