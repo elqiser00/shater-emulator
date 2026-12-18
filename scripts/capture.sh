@@ -52,17 +52,42 @@ else
 fi
 step 02-after-language
 
-echo "== scroll permission explainer and continue =="
-for i in 1 2 3; do swipe_up; done
-step 03-permissions-bottom
-tap_any 03-permissions-bottom 'متابعة' 'استمرار' 'التالي' 'موافق' 'سماح' 'البدء' 'ابدأ' 'حسناً' 'حسنا' 'تمام' 'أوافق' 'Allow' 'Continue' || echo "no continue button found on explainer"
-sleep 5
-step 04-after-permissions
+echo "== permissions explainer =="
+step 03-explainer
+tap_any 03-explainer 'متابعة' 'استمرار' 'التالي' 'موافق' 'البدء' 'ابدأ' || echo "no continue button on explainer"
+sleep 4
 
-echo "== probe for the card field / camera =="
-for k in 'بطاقة' 'بطاقتك' 'كاميرا' 'تصوير'; do
-  if has 04-after-permissions "$k"; then echo "PROBE-FOUND: $k"; fi
+echo "== system permission dialogs (deny) =="
+for i in 1 2 3 4 5; do
+  step "perm-$i"
+  if tapq "perm-$i" 'DENY' 3; then continue; fi
+  if tapq "perm-$i" "DON'T ALLOW" 3; then continue; fi
+  if tapq "perm-$i" 'ALLOW' 3; then continue; fi
+  echo "no system dialog at perm-$i"; break
 done
-adb logcat -d -t 800 > out/logs/logcat.txt || true
-echo "== FAIL=$FAIL =="
-ls -l out out/logs | head -50
+step 08-after-permissions
+if has 08-after-permissions 'بطاقة'; then echo "CARD-FIELD-FOUND"; else echo "no card field on 08"; fi
+
+echo "== probe card / camera controls =="
+PROBEK=""
+for k in 'صوّر' 'تصوير' 'كاميرا' 'بطاقة' 'أضف' 'ارفع' 'صورة'; do
+  if tapq 08-after-permissions "$k" 6; then PROBEK="$k"; echo "PROBEK=$k"; break; fi
+done
+step 10-after-card-tap
+
+if has 10-after-card-tap 'DENY' || has 10-after-card-tap "DON'T ALLOW"; then
+  echo "camera permission dialog appeared"
+  shot 11-camera-permission-dialog
+  tapq 10-after-card-tap 'DENY' 4 || true
+  step 12-camera-denied
+  adb shell pm grant "$PKG" android.permission.CAMERA || true
+  if [ -n "$PROBEK" ]; then tapq 12-camera-denied "$PROBEK" 10 || true; fi
+  step 13-camera-open
+  adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+else
+  echo "no camera permission dialog after probe"
+fi
+
+adb logcat -d -t 900 > out/logs/logcat.txt || true
+echo "== FAIL=$FAIL PROBEK=$PROBEK =="
+ls -l out | head -40
