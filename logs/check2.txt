@@ -1,0 +1,5 @@
+=== check 2: the latch ===
+after tap 1 (code 123456): 1
+after a fast second tap, same code: 1
+after a different code (654321): 2
+CHECK 2: PASS - one request per code, and a new code still goes out

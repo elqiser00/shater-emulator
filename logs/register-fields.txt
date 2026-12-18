@@ -1,0 +1,23 @@
+=== check 3: card number field ===
+NONE
+<node index="12" text="رقم البطاقة" resource-id="com.shater.parent:id/cardNo" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="true" password="true" selected="false" bounds="[84,588][556,696]" />
+=== check 4: referral code field ===
+NONE
+<node index="13" text="كود الإحالة (اختياري)" resource-id="com.shater.parent:id/shRefCodeLabel" class="android.widget.TextView" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[84,716][556,760]" />
+<node index="14" text="ZQPRWJBT" resource-id="com.shater.parent:id/shRefCode" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[84,760][556,868]" />
+=== whole scrolled screen ===
+(151, 0, 489, 94)	Button	click=true	scroll=false	com.shater.parent:id/simPick	'اختر رقمك من الشريحة'	''
+(84, 94, 556, 202)	EditText	click=true	scroll=false	com.shater.parent:id/email	'الإيميل'	''
+(84, 202, 556, 310)	EditText	click=true	scroll=false	com.shater.parent:id/username	'اسم المستخدم'	''
+(84, 318, 556, 362)	TextView	click=false	scroll=false		'إنجليزي، بدون مسافات'	''
+(84, 362, 556, 470)	EditText	click=true	scroll=false	com.shater.parent:id/password	'كلمة السر'	''
+(84, 478, 556, 522)	TextView	click=false	scroll=false		'٨ حروف على الأقل'	''
+(247, 542, 392, 588)	TextView	click=false	scroll=false	com.shater.parent:id/cardLabel	'رقم البطاقة'	''
+(84, 588, 556, 696)	EditText	click=true	scroll=false	com.shater.parent:id/cardNo	'رقم البطاقة'	''
+(84, 716, 556, 760)	TextView	click=false	scroll=false	com.shater.parent:id/shRefCodeLabel	'كود الإحالة (اختياري)'	''
+(84, 760, 556, 868)	EditText	click=true	scroll=false	com.shater.parent:id/shRefCode	'ZQPRWJBT'	''
+(147, 956, 493, 1052)	Button	click=true	scroll=false	com.shater.parent:id/register	'إنشاء الحساب'	''
+(125, 1068, 514, 1164)	Button	click=true	scroll=false	com.shater.parent:id/toLogin	'عندك حساب؟ سجّل دخولك'	''
+---
+CHECK 3: PASS - the card field is a password field (masked)
+CHECK 4: FAIL - the referral field has a value (see the node)
