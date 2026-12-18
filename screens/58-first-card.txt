@@ -1,0 +1,9 @@
+== 58-first-card (58-first-card) ==
+focus:   mCurrentFocus=Window{e545ce4 u0 com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}
+--- ids on screen ---
+action_camera text1 
+--- text ---
+(233, 598, 407, 730)	Button	click=true	scroll=false		'Camera'	''
+(104, 56, 299, 136)	TextView	click=false	scroll=false	android:id/text1	'Albums'	''
+(416, 48, 528, 144)	TextView	click=true	scroll=false	com.android.gallery3d:id/action_camera	''	'Switch to Camera'
+(528, 48, 640, 144)	ImageButton	click=true	scroll=false		''	'More options'

@@ -1,0 +1,3 @@
+login button: 320 1177
+login POSTs: 0
+login POSTs after retry: 0

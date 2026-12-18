@@ -1,0 +1,7 @@
+(302, 1017, 338, 1029)	View	click=true	scroll=false		''	'Apps list'
+(28, 64, 612, 293)	AppWidgetHostView	click=false	scroll=false	com.android.launcher3:id/qsb_widget	''	'Search'
+(174, 751, 320, 980)	TextView	click=true	scroll=false		'Gallery'	'Gallery'
+(28, 1045, 174, 1221)	TextView	click=true	scroll=false		'Phone'	'Phone'
+(174, 1045, 320, 1221)	TextView	click=true	scroll=false		'Messaging'	'Messaging'
+(320, 1045, 466, 1221)	TextView	click=true	scroll=false		'WebView Browser Tester'	'WebView Browser Tester'
+(466, 1045, 612, 1221)	TextView	click=true	scroll=false		'Camera'	'Camera'

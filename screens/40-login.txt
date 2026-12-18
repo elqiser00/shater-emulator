@@ -1,0 +1,15 @@
+== 40-login (40-login) ==
+focus:   mCurrentFocus=Window{8f329a1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+--- ids on screen ---
+forgot login toRegister togglePass 
+--- text ---
+(260, 56, 380, 176)	ImageView	click=false	scroll=false		''	'الشاطر لولي الأمر'
+(234, 200, 406, 256)	TextView	click=false	scroll=false		'تطبيق ولي الأمر'	''
+(121, 280, 519, 356)	TextView	click=false	scroll=false		'أهلًا بيك في الشاطر'	''
+(48, 368, 592, 445)	TextView	click=false	scroll=false		'سجّل دخولك كولي أمر، وتابع حصص أولادك وطلباتهم من مكان واحد'	''
+(141, 529, 600, 572)	TextView	click=false	scroll=false		'رقم الموبايل أو الإيميل أو اسم المستخدم'	''
+(488, 720, 600, 763)	TextView	click=false	scroll=false		'كلمة السر'	''
+(50, 785, 138, 873)	ImageButton	click=true	scroll=false	com.shater.parent:id/togglePass	''	'كلمة السر'
+(373, 1007, 600, 1093)	Button	click=true	scroll=false	com.shater.parent:id/forgot	'نسيت كلمة السر؟'	''
+(40, 1125, 600, 1229)	Button	click=true	scroll=false	com.shater.parent:id/login	'دخول'	''
+(40, 1261, 600, 1280)	Button	click=true	scroll=false	com.shater.parent:id/toRegister	'لسه معندكش حساب؟ سجّل دلوقتي'	''

@@ -1,0 +1,16 @@
+---- out/screens/40-login.txt
+== 40-login (40-login) ==
+focus:   mCurrentFocus=Window{8f329a1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+--- ids on screen ---
+---- out/screens/50-home.txt
+== 50-home (50-home) ==
+focus:   mCurrentFocus=Window{8f329a1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+--- ids on screen ---
+---- out/screens/51-nav.txt
+== 51-nav (51-nav) ==
+focus:   mCurrentFocus=Window{8f329a1 u0 com.shater.parent/com.shater.parent.LoginActivity}
+--- ids on screen ---
+---- out/screens/58-first-card.txt
+== 58-first-card (58-first-card) ==
+focus:   mCurrentFocus=Window{e545ce4 u0 com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}
+--- ids on screen ---

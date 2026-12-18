@@ -1,0 +1,2 @@
+  no login POST, one retry after a fresh dump
+first card at: 247 865
