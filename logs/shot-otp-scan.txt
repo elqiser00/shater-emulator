@@ -1,0 +1,87 @@
+--- scan: tap1 ---
+log lines: 119
+ShOtp lines: 1
+--- ShOtp lines ---
+12-18 13:59:56.163 I/ShOtp   ( 2362): verify tapped, digits=6
+--- verify tapped: 1
+--- request threw: 0
+--- app lines: 0
+--- FATAL/Exception/ANR (excluding adb tools) ---
+5:12-18 13:59:55.491 D/AndroidRuntime( 2512): Shutting down VM
+8:12-18 13:59:56.092 D/AndroidRuntime( 2538): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+9:12-18 13:59:56.094 I/AndroidRuntime( 2538): Using default boot image
+10:12-18 13:59:56.094 I/AndroidRuntime( 2538): Leaving lock profiling enabled
+18:12-18 13:59:56.150 D/AndroidRuntime( 2538): Shutting down VM
+42:12-18 13:59:57.091 E/SQLiteDatabase( 1401): android.database.sqlite.SQLiteDatabaseLockedException: database is locked (code 5 SQLITE_BUSY)
+104:12-18 14:00:01.934 D/AndroidRuntime( 2569): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+105:12-18 14:00:01.935 I/AndroidRuntime( 2569): Using default boot image
+106:12-18 14:00:01.935 I/AndroidRuntime( 2569): Leaving lock profiling enabled
+119:12-18 14:00:05.516 D/AndroidRuntime( 2569): Shutting down VM
+--- end ---
+--- scan: tap2 ---
+log lines: 85
+ShOtp lines: 1
+--- ShOtp lines ---
+12-18 14:00:10.128 I/ShOtp   ( 2362): verify tapped, digits=6
+--- verify tapped: 1
+--- request threw: 0
+--- app lines: 0
+--- FATAL/Exception/ANR (excluding adb tools) ---
+12:12-18 14:00:07.813 D/AndroidRuntime( 2626): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+13:12-18 14:00:07.814 I/AndroidRuntime( 2626): Using default boot image
+14:12-18 14:00:07.814 I/AndroidRuntime( 2626): Leaving lock profiling enabled
+28:12-18 14:00:09.497 D/AndroidRuntime( 2626): Shutting down VM
+29:12-18 14:00:10.060 D/AndroidRuntime( 2644): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+30:12-18 14:00:10.061 I/AndroidRuntime( 2644): Using default boot image
+31:12-18 14:00:10.061 I/AndroidRuntime( 2644): Leaving lock profiling enabled
+39:12-18 14:00:10.117 D/AndroidRuntime( 2644): Shutting down VM
+68:12-18 14:00:16.199 D/AndroidRuntime( 2668): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+69:12-18 14:00:16.201 I/AndroidRuntime( 2668): Using default boot image
+70:12-18 14:00:16.201 I/AndroidRuntime( 2668): Leaving lock profiling enabled
+85:12-18 14:00:17.508 D/AndroidRuntime( 2668): Shutting down VM
+--- end ---
+--- scan: double ---
+log lines: 170
+ShOtp lines: 2
+--- ShOtp lines ---
+12-18 14:00:18.261 I/ShOtp   ( 2362): verify tapped, digits=6
+12-18 14:00:18.778 I/ShOtp   ( 2362): verify tapped, digits=6
+--- verify tapped: 2
+--- request threw: 0
+--- app lines: 6
+--- FATAL/Exception/ANR (excluding adb tools) ---
+6:12-18 14:00:16.199 D/AndroidRuntime( 2668): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+7:12-18 14:00:16.201 I/AndroidRuntime( 2668): Using default boot image
+8:12-18 14:00:16.201 I/AndroidRuntime( 2668): Leaving lock profiling enabled
+24:12-18 14:00:17.508 D/AndroidRuntime( 2668): Shutting down VM
+29:12-18 14:00:18.193 D/AndroidRuntime( 2700): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+30:12-18 14:00:18.194 I/AndroidRuntime( 2700): Using default boot image
+31:12-18 14:00:18.194 I/AndroidRuntime( 2700): Leaving lock profiling enabled
+39:12-18 14:00:18.251 D/AndroidRuntime( 2700): Shutting down VM
+45:12-18 14:00:18.705 D/AndroidRuntime( 2715): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+46:12-18 14:00:18.706 I/AndroidRuntime( 2715): Using default boot image
+47:12-18 14:00:18.706 I/AndroidRuntime( 2715): Leaving lock profiling enabled
+55:12-18 14:00:18.763 D/AndroidRuntime( 2715): Shutting down VM
+145:12-18 14:00:23.329 D/AndroidRuntime( 2753): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+146:12-18 14:00:23.330 I/AndroidRuntime( 2753): Using default boot image
+147:12-18 14:00:23.330 I/AndroidRuntime( 2753): Leaving lock profiling enabled
+170:12-18 14:00:25.510 D/AndroidRuntime( 2753): Shutting down VM
+--- end ---
+--- scan: resend ---
+log lines: 79
+ShOtp lines: 0
+--- ShOtp lines ---
+--- verify tapped: 0
+--- request threw: 0
+--- app lines: 0
+--- FATAL/Exception/ANR (excluding adb tools) ---
+24:12-18 14:00:25.510 D/AndroidRuntime( 2753): Shutting down VM
+27:12-18 14:00:26.179 D/AndroidRuntime( 2777): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+28:12-18 14:00:26.180 I/AndroidRuntime( 2777): Using default boot image
+29:12-18 14:00:26.180 I/AndroidRuntime( 2777): Leaving lock profiling enabled
+37:12-18 14:00:26.235 D/AndroidRuntime( 2777): Shutting down VM
+63:12-18 14:00:31.413 D/AndroidRuntime( 2798): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+64:12-18 14:00:31.415 I/AndroidRuntime( 2798): Using default boot image
+65:12-18 14:00:31.415 I/AndroidRuntime( 2798): Leaving lock profiling enabled
+78:12-18 14:00:35.608 D/AndroidRuntime( 2798): Shutting down VM
+--- end ---

@@ -1,0 +1,79 @@
+--------- beginning of main
+12-18 14:00:23.371 D/app_process( 2753): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:23.371 D/app_process( 2753): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:23.373 W/app_process( 2753): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:23.374 I/app_process( 2753): The ClassLoaderContext is a special shared library.
+12-18 14:00:23.374 I/app_process( 2753): The ClassLoaderContext is a special shared library.
+12-18 14:00:23.380 W/app_process( 2753): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:23.382 D/AndroidRuntime( 2753): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:00:23.388 V/UiAutomation( 2753): Init UiAutomation@4e3e6[id=6, flags=0]
+12-18 14:00:25.124 I/Dialer  ( 1540): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-18 14:00:25.124 I/Dialer  ( 1540): RetryPolicy - discarding deferred status: configuration_state=4
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskReceiver - task received
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskReceiver - TaskExecutor already running
+12-18 14:00:25.125 I/Dialer  ( 1540): Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-18 14:00:25.125 I/Dialer  ( 1540): RetryPolicy - retry #1 for com.android.voicemail.impl.ActivationTask@3e13d06 queued, executing in 5000
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@3e13d06 added
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - minimal wait time:5000
+12-18 14:00:25.126 I/Dialer  ( 1540): VvmTaskExecutor - sleep for 5000 millis
+12-18 14:00:25.507 W/AccessibilityNodeInfoDumper( 2753): Fetch time: 3ms
+--------- beginning of system
+12-18 14:00:25.507 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@5d36fa8
+12-18 14:00:25.507 V/UiAutomation( 2753): Init UiAutomation@4e3e6[id=-1, flags=0]
+12-18 14:00:25.510 D/AndroidRuntime( 2753): Shutting down VM
+--------- beginning of kernel
+12-18 14:00:26.332 D/logd    (    0): logdr: UID=0 GID=0 PID=2769 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-18 14:00:26.179 D/AndroidRuntime( 2777): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:26.180 I/AndroidRuntime( 2777): Using default boot image
+12-18 14:00:26.180 I/AndroidRuntime( 2777): Leaving lock profiling enabled
+12-18 14:00:26.181 I/app_process( 2777): Core platform API reporting enabled, enforcing=false
+12-18 14:00:26.221 D/app_process( 2777): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:26.221 D/app_process( 2777): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:26.223 W/app_process( 2777): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:26.224 I/app_process( 2777): The ClassLoaderContext is a special shared library.
+12-18 14:00:26.229 W/app_process( 2777): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:26.232 D/AndroidRuntime( 2777): Calling main entry com.android.commands.input.Input
+12-18 14:00:26.235 D/AndroidRuntime( 2777): Shutting down VM
+12-18 14:00:27.188 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 14:00:27.195 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:00:27.195 I/Gralloc4( 2792): mapper 4.x is not supported
+12-18 14:00:27.198 D/HostConnection( 2792): createUnique: call
+12-18 14:00:27.199 D/HostConnection( 2792): HostConnection::get() New Host Connection established 0x7df2acb6c7d0, tid 2792
+12-18 14:00:27.199 D/goldfish-address-space( 2792): allocate: Ask for block of size 0x100
+12-18 14:00:27.199 D/goldfish-address-space( 2792): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:00:27.210 D/HostConnection( 2792): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:00:29.298 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 14:00:29.305 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:00:29.306 I/Gralloc4( 2796): mapper 4.x is not supported
+12-18 14:00:29.309 D/HostConnection( 2796): createUnique: call
+12-18 14:00:29.309 D/HostConnection( 2796): HostConnection::get() New Host Connection established 0x7383b562af90, tid 2796
+12-18 14:00:29.310 D/goldfish-address-space( 2796): allocate: Ask for block of size 0x100
+12-18 14:00:29.310 D/goldfish-address-space( 2796): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:00:29.320 D/HostConnection( 2796): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:00:30.160 I/Dialer  ( 1540): VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@3e13d06
+12-18 14:00:30.161 I/Dialer  ( 1540): PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-18 14:00:30.170 I/VoicemailNotifier( 1682): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-18 14:00:30.171 I/Dialer  ( 1540): VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-18 14:00:30.171 I/Dialer  ( 1540): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-18 14:00:30.174 I/VoicemailNotifier( 1682): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-18 14:00:30.178 D/SmsNumberUtils( 1028): enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-18 14:00:30.179 D/SmsNumberUtils( 1028): destAddr is not formatted.
+12-18 14:00:30.179 D/SmsNumberUtils( 1028): leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-18 14:00:31.413 D/AndroidRuntime( 2798): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:31.415 I/AndroidRuntime( 2798): Using default boot image
+12-18 14:00:31.415 I/AndroidRuntime( 2798): Leaving lock profiling enabled
+12-18 14:00:31.416 I/app_process( 2798): Core platform API reporting enabled, enforcing=false
+12-18 14:00:31.458 D/app_process( 2798): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:31.458 D/app_process( 2798): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:31.461 W/app_process( 2798): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:31.461 I/app_process( 2798): The ClassLoaderContext is a special shared library.
+12-18 14:00:31.462 I/app_process( 2798): The ClassLoaderContext is a special shared library.
+12-18 14:00:31.468 W/app_process( 2798): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:31.470 D/AndroidRuntime( 2798): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:00:31.475 V/UiAutomation( 2798): Init UiAutomation@519b72e[id=7, flags=0]
+12-18 14:00:35.605 W/AccessibilityNodeInfoDumper( 2798): Fetch time: 2ms
+12-18 14:00:35.605 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@2c58484
+12-18 14:00:35.606 V/UiAutomation( 2798): Init UiAutomation@519b72e[id=-1, flags=0]
+12-18 14:00:35.608 D/AndroidRuntime( 2798): Shutting down VM
+12-18 14:00:36.455 D/logd    (    0): logdr: UID=0 GID=0 PID=2818 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

@@ -1,0 +1,3 @@
+cb91ebcf8c04a0ab9e310c225f4e36e05aca70ef13144be6bd9a8150042cea97  out/battery.apk
+ae4e670624bcdcb47c0bef884ecebcf5e5277585341480d32b93aced103cbbb1  out/parent.apk
+80a63a9c75f9661c730c5be24d0b8806a8227a3d7b96c085d156e40b927119da  out/teacher.apk

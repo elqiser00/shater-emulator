@@ -1,0 +1,24 @@
+== submit on k1-c ==
+focus:   mCurrentFocus=Window{56894c3 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+ime: mInputShown=false
+--- button node ---
+NONE
+focus after submit:   mCurrentFocus=Window{56894c3 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+== submit on k2-c ==
+focus:   mCurrentFocus=Window{8152cdf u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+ime: mInputShown=false
+--- button node ---
+NONE
+focus after submit:   mCurrentFocus=Window{8152cdf u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+== submit on k3-c ==
+focus:   mCurrentFocus=Window{98d15bf u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+ime: mInputShown=false
+--- button node ---
+NONE
+focus after submit:   mCurrentFocus=Window{98d15bf u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+== submit on k4-c ==
+focus:   mCurrentFocus=Window{db30143 u0 com.shater.parent/com.shater.parent.PermissionsActivity}
+ime: mInputShown=false
+--- button node ---
+NONE
+focus after submit:   mCurrentFocus=Window{db30143 u0 com.shater.parent/com.shater.parent.PermissionsActivity}

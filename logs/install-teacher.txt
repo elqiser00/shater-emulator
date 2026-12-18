@@ -1,0 +1,17 @@
+Performing Streamed Install
+Success
+--- versionName/versionCode ---
+    versionCode=137 minSdk=26 targetSdk=33
+    versionName=1.0.1
+    firstInstallTime=2026-12-18 13:59:28
+    lastUpdateTime=2026-12-18 13:59:28
+--- ShOtp strings in the dex ---
+ShOtp
+ShOtpBoxes$1;
+ShOtpBoxes$1;":"3c154e5","Lcom/shater/teacher
+ShOtpBoxes.java
+ShOtpBoxes;
+ShOtpBoxes;":"eb4720fa","Lcom/shater/teacher/
+ShOtpGuard.java
+ShOtpGuard;
+ShOtpGuard;":"4137ec0b","Lcom/shater/teacher/

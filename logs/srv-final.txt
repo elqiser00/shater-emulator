@@ -1,0 +1,32 @@
+=== /tmp/srv.log (all lines: 28) ===
+Serving HTTP on 0.0.0.0 port 8080 (http://0.0.0.0:8080/) ...
+127.0.0.1 - - [18/Dec/2026 14:00:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 14:00:41] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:00:41] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:00:41] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:00:41] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:00:41] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:00:41] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:00:41] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:00:41] "GET /api/index.php?r=app-config HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:00:51] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:00:51] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:13] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:13] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:13] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:13] "GET /api/index.php?r=app-version&app=parent HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:13] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:13] "GET /api/index.php?r=ping HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:14] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:14] "GET /api/index.php?r=ping HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:14] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:14] "GET /api/index.php?r=app-version&app=parent HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:14] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:14] "GET /api/index.php?r=app-config HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:15] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:15] "GET /api/security-policy HTTP/1.1" 404 -
+127.0.0.1 - - [18/Dec/2026 14:01:15] code 404, message File not found
+127.0.0.1 - - [18/Dec/2026 14:01:15] "GET /api/index.php?r=app-config HTTP/1.1" 404 -
+=== requests seen: 14 ===
+=== bad-request (TLS or garbage) lines: 0
+0 ===

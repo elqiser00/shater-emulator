@@ -1,0 +1,2 @@
+--- email required flag strings ---
+--- phone regex inside the apk dex ---

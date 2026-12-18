@@ -1,0 +1,21 @@
+--- error-looking nodes on 25-after-tap1 ---
+NONE
+NONE
+NONE
+NONE
+<node index="4" text="مفيش اتصال بالسيرفر" resource-id="com.shater.teacher:id/error" class="android.widget.TextView" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[219,332][420,368]" />
+--- end ---
+--- error-looking nodes on 29-after-tap2 ---
+NONE
+NONE
+NONE
+NONE
+<node index="4" text="مفيش اتصال بالسيرفر" resource-id="com.shater.teacher:id/error" class="android.widget.TextView" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[219,332][420,368]" />
+--- end ---
+--- error-looking nodes on 30-double-tap ---
+NONE
+NONE
+NONE
+NONE
+<node index="4" text="مفيش اتصال بالسيرفر" resource-id="com.shater.teacher:id/error" class="android.widget.TextView" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[219,332][420,368]" />
+--- end ---

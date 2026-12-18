@@ -1,0 +1,7 @@
+(189, 320, 450, 374)	TextView	click=false	scroll=false		'أدخل كود التفعيل'	''
+(202, 394, 437, 430)	TextView	click=false	scroll=false	com.shater.teacher:id/sub	'بعّتنا كود من ٦ أرقام على '	''
+(489, 470, 592, 504)	TextView	click=false	scroll=false		'كود التحقق'	''
+(48, 516, 592, 636)	EditText	click=true	scroll=false	com.shater.teacher:id/code	''	'كود التحقق'
+(48, 664, 592, 760)	Button	click=true	scroll=false	com.shater.teacher:id/verify	'تأكيد'	''
+(168, 768, 471, 864)	Button	click=true	scroll=false	com.shater.teacher:id/resend	'إعادة الإرسال بعد ٤٩ ثانية'	''
+(232, 864, 408, 960)	Button	click=true	scroll=false	com.shater.teacher:id/editEmail	'عدّل الإيميل'	''

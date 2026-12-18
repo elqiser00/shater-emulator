@@ -1,0 +1,4 @@
+server pid=3440
+self-check http_code=200
+Serving HTTP on 0.0.0.0 port 8080 (http://0.0.0.0:8080/) ...
+127.0.0.1 - - [18/Dec/2026 14:00:40] "GET / HTTP/1.1" 200 -

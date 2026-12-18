@@ -1,0 +1,3 @@
+android 11
+Physical size: 320x640
+Override size: 640x1280

@@ -1,0 +1,4 @@
+--- logcat lines mentioning the routing target or network errors ---
+none
+--- total logcat lines: 2511 ---
+--- lines mentioning com.shater.parent: 42 ---

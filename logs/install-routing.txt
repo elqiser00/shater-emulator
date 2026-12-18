@@ -1,0 +1,11 @@
+Performing Streamed Install
+Success
+package=com.shater.parent
+--- build facts ---
+    versionCode=261 minSdk=26 targetSdk=33
+    versionName=1.0.1
+      android.permission.INTERNET
+      android.permission.INTERNET: granted=true
+--- routing strings in the dex ---
+SH_API_BASE
+http://10.0.2.2:8080/

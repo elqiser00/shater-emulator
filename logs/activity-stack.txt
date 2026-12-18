@@ -1,0 +1,4 @@
+    mResumedActivity: ActivityRecord{2298be6 u0 com.shater.teacher/.OtpActivity t9}
+      * Hist #0: ActivityRecord{2298be6 u0 com.shater.teacher/.OtpActivity t9}
+      * Hist #0: ActivityRecord{6f46956 u0 com.android.launcher3/.uioverrides.QuickstepLauncher t8}
+  mFocusedApp=ActivityRecord{2298be6 u0 com.shater.teacher/.OtpActivity t9}

@@ -1,0 +1,119 @@
+--------- beginning of main
+12-18 13:59:55.487 W/AccessibilityNodeInfoDumper( 2512): Fetch time: 8ms
+--------- beginning of system
+12-18 13:59:55.487 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@46d8fe3
+12-18 13:59:55.491 D/AndroidRuntime( 2512): Shutting down VM
+12-18 13:59:55.989 I/.shater.teache( 2362): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:55.990 I/putmethod.lati( 1301): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:56.092 D/AndroidRuntime( 2538): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 13:59:56.094 I/AndroidRuntime( 2538): Using default boot image
+12-18 13:59:56.094 I/AndroidRuntime( 2538): Leaving lock profiling enabled
+12-18 13:59:56.095 I/app_process( 2538): Core platform API reporting enabled, enforcing=false
+12-18 13:59:56.135 D/app_process( 2538): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 13:59:56.135 D/app_process( 2538): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 13:59:56.137 W/app_process( 2538): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 13:59:56.138 I/app_process( 2538): The ClassLoaderContext is a special shared library.
+12-18 13:59:56.143 W/app_process( 2538): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 13:59:56.146 D/AndroidRuntime( 2538): Calling main entry com.android.commands.input.Input
+12-18 13:59:56.150 D/AndroidRuntime( 2538): Shutting down VM
+12-18 13:59:56.163 I/ShOtp   ( 2362): verify tapped, digits=6
+12-18 13:59:56.167 W/AudioFlinger(  362): createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+12-18 13:59:56.168 D/AF::TrackHandle(  362): OpPlayAudio: track:55 usage:13 not muted
+12-18 13:59:56.169 D/AudioTrack(  509): createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST denied by server; frameCount 0 -> 4512
+12-18 13:59:56.171 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:56.174 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:56.220 E/FMQ     (  287): grantorIdx must be less than 3
+12-18 13:59:56.220 E/FMQ     (  287): grantorIdx must be less than 3
+12-18 13:59:56.221 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:56.222 E/FMQ     (  362): grantorIdx must be less than 3
+12-18 13:59:56.222 E/FMQ     (  362): grantorIdx must be less than 3
+12-18 13:59:56.356 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 13:59:56.847 W/ShHttp  ( 2362): route=otp/verify code=404 body=<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>
+12-18 13:59:56.908 D/ConnectivityService(  509): handleLingerComplete for [100 CELLULAR]
+12-18 13:59:57.003 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 13:59:57.010 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 13:59:57.010 I/Gralloc4( 2559): mapper 4.x is not supported
+12-18 13:59:57.013 D/HostConnection( 2559): createUnique: call
+12-18 13:59:57.013 D/HostConnection( 2559): HostConnection::get() New Host Connection established 0x7a499e9e9450, tid 2559
+12-18 13:59:57.014 D/goldfish-address-space( 2559): allocate: Ask for block of size 0x100
+12-18 13:59:57.014 D/goldfish-address-space( 2559): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 13:59:57.023 D/HostConnection( 2559): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): Error inserting format=12289 owner_package_name=null parent=-1 volume_name=internal date_modified=1683213674 _display_name=ringtones _data=/product/media/audio/ringtones is_download=0 relative_path=null
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): android.database.sqlite.SQLiteDatabaseLockedException: database is locked (code 5 SQLITE_BUSY)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:938)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:88)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1701)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.database.sqlite.SQLiteDatabase.insert(SQLiteDatabase.java:1570)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.insertDirectory(MediaProvider.java:2773)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.getParent(MediaProvider.java:2794)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14(MediaProvider.java:3060)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$14$MediaProvider(Unknown Source:0)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.-$$Lambda$MediaProvider$FjHWs2-fjgG761OzVFzdTX4EWZg.apply(Unknown Source:13)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:555)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:3056)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:3038)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:3470)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:3198)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2422)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:3522)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2413)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2186)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:699)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:689)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:649)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:272)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:366)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:329)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:226)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1111)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:148)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:117)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:108)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:71)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:391)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:382)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-18 13:59:57.091 E/SQLiteDatabase( 1401): 	at java.lang.Thread.run(Thread.java:923)
+12-18 13:59:58.708 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 13:59:58.716 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 13:59:58.716 I/Gralloc4( 2563): mapper 4.x is not supported
+12-18 13:59:58.719 D/HostConnection( 2563): createUnique: call
+12-18 13:59:58.719 D/HostConnection( 2563): HostConnection::get() New Host Connection established 0x7bbcd8ff5690, tid 2563
+12-18 13:59:58.720 D/goldfish-address-space( 2563): allocate: Ask for block of size 0x100
+12-18 13:59:58.720 D/goldfish-address-space( 2563): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 13:59:58.730 D/HostConnection( 2563): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 13:59:59.322 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:00.001 D/KeyguardClockSwitch(  719): Updating clock: 200
+12-18 14:00:01.816 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 14:00:01.825 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:00:01.825 I/Gralloc4( 2567): mapper 4.x is not supported
+12-18 14:00:01.828 D/HostConnection( 2567): createUnique: call
+12-18 14:00:01.829 D/HostConnection( 2567): HostConnection::get() New Host Connection established 0x7abad11e9cd0, tid 2567
+12-18 14:00:01.829 D/goldfish-address-space( 2567): allocate: Ask for block of size 0x100
+12-18 14:00:01.829 D/goldfish-address-space( 2567): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:00:01.840 D/HostConnection( 2567): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:00:01.934 D/AndroidRuntime( 2569): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:01.935 I/AndroidRuntime( 2569): Using default boot image
+12-18 14:00:01.935 I/AndroidRuntime( 2569): Leaving lock profiling enabled
+12-18 14:00:01.937 I/app_process( 2569): Core platform API reporting enabled, enforcing=false
+12-18 14:00:01.977 D/app_process( 2569): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:01.977 D/app_process( 2569): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:01.979 W/app_process( 2569): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:01.980 I/app_process( 2569): The ClassLoaderContext is a special shared library.
+12-18 14:00:01.980 I/app_process( 2569): The ClassLoaderContext is a special shared library.
+12-18 14:00:01.986 W/app_process( 2569): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:01.988 D/AndroidRuntime( 2569): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:00:01.992 V/UiAutomation( 2569): Init UiAutomation@60b9ee0[id=3, flags=0]
+12-18 14:00:05.507 W/AccessibilityNodeInfoDumper( 2569): Fetch time: 1ms
+12-18 14:00:05.508 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@39f8c40
+12-18 14:00:05.508 V/UiAutomation( 2569): Init UiAutomation@60b9ee0[id=-1, flags=0]
+12-18 14:00:05.516 D/AndroidRuntime( 2569): Shutting down VM

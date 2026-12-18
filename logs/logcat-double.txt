@@ -1,0 +1,170 @@
+--------- beginning of main
+12-18 14:00:15.676 E/netmgr  (  465): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-18 14:00:15.676 E/netmgr  (  465): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-18 14:00:15.742 E/wifi_forwarder(  483): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-18 14:00:15.742 E/wifi_forwarder(  483): RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-18 14:00:16.199 D/AndroidRuntime( 2668): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:16.201 I/AndroidRuntime( 2668): Using default boot image
+12-18 14:00:16.201 I/AndroidRuntime( 2668): Leaving lock profiling enabled
+12-18 14:00:16.202 I/app_process( 2668): Core platform API reporting enabled, enforcing=false
+12-18 14:00:16.242 D/app_process( 2668): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:16.242 D/app_process( 2668): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:16.244 W/app_process( 2668): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:16.245 I/app_process( 2668): The ClassLoaderContext is a special shared library.
+12-18 14:00:16.246 I/app_process( 2668): The ClassLoaderContext is a special shared library.
+12-18 14:00:16.251 W/app_process( 2668): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:16.253 D/AndroidRuntime( 2668): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:00:16.259 V/UiAutomation( 2668): Init UiAutomation@d92ab07[id=5, flags=0]
+12-18 14:00:16.587 W/.shater.teache( 2362): Checksum mismatch for dex base.apk
+12-18 14:00:16.587 W/.shater.teache( 2362): Could not add methods to the existing profiler. Clearing the profile data.
+12-18 14:00:17.496 W/AccessibilityNodeInfoDumper( 2668): Fetch time: 1ms
+--------- beginning of system
+12-18 14:00:17.503 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@b2aadb8
+12-18 14:00:17.506 V/UiAutomation( 2668): Init UiAutomation@d92ab07[id=-1, flags=0]
+12-18 14:00:17.508 D/AndroidRuntime( 2668): Shutting down VM
+--------- beginning of kernel
+12-18 14:00:18.321 D/logd    (    0): logdr: UID=0 GID=0 PID=2685 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-18 14:00:18.037 I/.shater.teache( 2362): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.038 I/putmethod.lati( 1301): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.193 D/AndroidRuntime( 2700): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:18.194 I/AndroidRuntime( 2700): Using default boot image
+12-18 14:00:18.194 I/AndroidRuntime( 2700): Leaving lock profiling enabled
+12-18 14:00:18.195 I/app_process( 2700): Core platform API reporting enabled, enforcing=false
+12-18 14:00:18.235 D/app_process( 2700): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:18.235 D/app_process( 2700): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:18.238 W/app_process( 2700): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:18.238 I/app_process( 2700): The ClassLoaderContext is a special shared library.
+12-18 14:00:18.244 W/app_process( 2700): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:18.246 D/AndroidRuntime( 2700): Calling main entry com.android.commands.input.Input
+12-18 14:00:18.251 D/AndroidRuntime( 2700): Shutting down VM
+12-18 14:00:18.261 I/ShOtp   ( 2362): verify tapped, digits=6
+12-18 14:00:18.267 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.267 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.401 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.421 W/ShHttp  ( 2362): route=otp/verify code=404 body=<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>
+12-18 14:00:18.705 D/AndroidRuntime( 2715): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:18.706 I/AndroidRuntime( 2715): Using default boot image
+12-18 14:00:18.706 I/AndroidRuntime( 2715): Leaving lock profiling enabled
+12-18 14:00:18.707 I/app_process( 2715): Core platform API reporting enabled, enforcing=false
+12-18 14:00:18.747 D/app_process( 2715): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:18.747 D/app_process( 2715): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:18.749 W/app_process( 2715): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:18.750 I/app_process( 2715): The ClassLoaderContext is a special shared library.
+12-18 14:00:18.756 W/app_process( 2715): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:18.758 D/AndroidRuntime( 2715): Calling main entry com.android.commands.input.Input
+12-18 14:00:18.763 D/AndroidRuntime( 2715): Shutting down VM
+12-18 14:00:18.778 I/ShOtp   ( 2362): verify tapped, digits=6
+12-18 14:00:18.800 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.932 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:18.938 W/ShHttp  ( 2362): route=otp/verify code=404 body=<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>
+12-18 14:00:20.538 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.545 I/chatty  (  509): uid=1000(system) Binder:509_3 identical 10 lines
+12-18 14:00:20.546 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.546 I/PackageDexOptimizer(  509): Running dexopt (dexoptNeeded=1) on: /data/app/~~bMgrGcuEHGtggAD28LhC7Q==/com.shater.teacher-prJkNIVU9pb1u-8wLPjJ8Q==/base.apk pkg=com.shater.teacher isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/~~bMgrGcuEHGtggAD28LhC7Q==/com.shater.teacher-prJkNIVU9pb1u-8wLPjJ8Q==/oat classLoaderContext=PCL[]{}
+12-18 14:00:20.547 V/installd(  437): DexInv: --- BEGIN '/data/app/~~bMgrGcuEHGtggAD28LhC7Q==/com.shater.teacher-prJkNIVU9pb1u-8wLPjJ8Q==/base.apk' ---
+12-18 14:00:20.557 W/dex2oat32( 2730): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:20.558 I/dex2oat32( 2730): /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/~~bMgrGcuEHGtggAD28LhC7Q==/com.shater.teacher-prJkNIVU9pb1u-8wLPjJ8Q== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-18 14:00:20.559 I/dex2oat32( 2730): setting boot class path to /apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar
+12-18 14:00:20.569 D/WifiNl80211Manager(  509): Scan result ready event
+12-18 14:00:20.569 D/WifiNative(  509): Scan result ready event
+12-18 14:00:20.641 W/dex2oat32( 2730): Class androidx.appcompat.widget.k failed lock verification and will run slower.
+12-18 14:00:20.641 W/dex2oat32( 2730): Common causes for lock verification issues are non-optimized dex code
+12-18 14:00:20.641 W/dex2oat32( 2730): and incorrect proguard optimizations.
+12-18 14:00:20.643 W/dex2oat32( 2730): Class androidx.appcompat.widget.v0 failed lock verification and will run slower.
+12-18 14:00:20.649 W/dex2oat32( 2730): Class androidx.emoji2.text.g failed lock verification and will run slower.
+12-18 14:00:20.656 W/dex2oat32( 2730): Class b1.c failed lock verification and will run slower.
+12-18 14:00:20.665 W/dex2oat32( 2730): Class e6.a failed lock verification and will run slower.
+12-18 14:00:20.672 W/dex2oat32( 2730): Class n.d failed lock verification and will run slower.
+12-18 14:00:20.673 W/dex2oat32( 2730): Class n.h failed lock verification and will run slower.
+12-18 14:00:20.673 W/dex2oat32( 2730): Class n1.n failed lock verification and will run slower.
+12-18 14:00:20.675 W/dex2oat32( 2730): Class o1.h failed lock verification and will run slower.
+12-18 14:00:20.675 W/dex2oat32( 2730): Class org.maplibre.android.MapLibre failed lock verification and will run slower.
+12-18 14:00:20.677 W/dex2oat32( 2730): Class org.maplibre.android.net.b failed lock verification and will run slower.
+12-18 14:00:20.677 W/dex2oat32( 2730): Class org.maplibre.android.storage.FileSource failed lock verification and will run slower.
+12-18 14:00:20.680 W/dex2oat32( 2730): Class org.webrtc.Logging failed lock verification and will run slower.
+12-18 14:00:20.683 W/dex2oat32( 2730): Class org.webrtc.voiceengine.WebRtcAudioManager failed lock verification and will run slower.
+12-18 14:00:20.684 W/dex2oat32( 2730): Class org.webrtc.voiceengine.WebRtcAudioRecord failed lock verification and will run slower.
+12-18 14:00:20.684 W/dex2oat32( 2730): Class org.webrtc.voiceengine.WebRtcAudioTrack failed lock verification and will run slower.
+12-18 14:00:20.684 W/dex2oat32( 2730): Class org.webrtc.voiceengine.WebRtcAudioUtils failed lock verification and will run slower.
+12-18 14:00:20.686 W/dex2oat32( 2730): Class q1.d failed lock verification and will run slower.
+12-18 14:00:20.690 W/dex2oat32( 2730): Class r1.o failed lock verification and will run slower.
+12-18 14:00:20.716 W/dex2oat32( 2730): Class h4.n$a failed lock verification and will run slower.
+12-18 14:00:20.716 W/dex2oat32( 2730): Class h4.n failed lock verification and will run slower.
+12-18 14:00:20.717 W/dex2oat32( 2730): Class j.b failed lock verification and will run slower.
+12-18 14:00:20.721 W/dex2oat32( 2730): Class org.maplibre.android.maps.MapView failed lock verification and will run slower.
+12-18 14:00:20.722 W/dex2oat32( 2730): Class org.webrtc.Camera1Enumerator failed lock verification and will run slower.
+12-18 14:00:20.727 W/dex2oat32( 2730): Class s3.b failed lock verification and will run slower.
+12-18 14:00:20.750 I/dex2oat32( 2730): Explicit concurrent copying GC freed 17156(5494KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 41KB/1577KB, paused 18us total 4.438ms
+12-18 14:00:20.751 I/dex2oat32( 2730): Explicit concurrent copying GC freed 82(78KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 43KB/1579KB, paused 6us total 1.016ms
+12-18 14:00:20.754 I/dex2oat32( 2730): Explicit concurrent copying GC freed 242(162KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 44KB/1580KB, paused 5us total 1.212ms
+12-18 14:00:20.756 I/dex2oat32( 2730): Explicit concurrent copying GC freed 732(314KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 46KB/1582KB, paused 5us total 1.108ms
+12-18 14:00:20.770 I/dex2oat32( 2730): Explicit concurrent copying GC freed 2735(1117KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 48KB/1584KB, paused 5us total 1.443ms
+12-18 14:00:20.772 I/dex2oat32( 2730): Explicit concurrent copying GC freed 222(98KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 49KB/1585KB, paused 5us total 1.030ms
+12-18 14:00:20.774 I/dex2oat32( 2730): Explicit concurrent copying GC freed 41(14KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 51KB/1587KB, paused 5us total 1.093ms
+12-18 14:00:20.776 I/dex2oat32( 2730): Explicit concurrent copying GC freed 340(131KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 53KB/1589KB, paused 5us total 994us
+12-18 14:00:20.779 I/dex2oat32( 2730): Explicit concurrent copying GC freed 544(230KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 54KB/1590KB, paused 5us total 1.106ms
+12-18 14:00:20.782 I/dex2oat32( 2730): Explicit concurrent copying GC freed 471(248KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 56KB/1592KB, paused 5us total 1.067ms
+12-18 14:00:20.790 I/dex2oat32( 2730): Explicit concurrent copying GC freed 1722(800KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 58KB/1594KB, paused 6us total 1.365ms
+12-18 14:00:20.792 I/dex2oat32( 2730): Explicit concurrent copying GC freed 331(147KB) AllocSpace objects, 0(0B) LOS objects, 96% free, 59KB/1595KB, paused 5us total 1.009ms
+12-18 14:00:20.796 I/dex2oat32( 2730): dex2oat took 239.299ms (349.807ms cpu) (threads: 2) arena alloc=0B (0B) java alloc=59KB (61080B) native alloc=3778KB (3869072B) free=1691KB (1732032B)
+12-18 14:00:20.799 V/installd(  437): DexInv: --- END '/data/app/~~bMgrGcuEHGtggAD28LhC7Q==/com.shater.teacher-prJkNIVU9pb1u-8wLPjJ8Q==/base.apk' (success) ---
+12-18 14:00:20.801 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.806 I/chatty  (  509): uid=1000(system) Binder:509_3 identical 6 lines
+12-18 14:00:20.806 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.809 V/installd(  437): DexInv: --- BEGIN '/apex/com.android.os.statsd/javalib/service-statsd.jar' ---
+12-18 14:00:20.816 W/dex2oat32( 2745): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:20.816 I/dex2oat32( 2745): /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --classpath-dir=/apex/com.android.os.statsd/javalib --class-loader-context=PCL[];PCL[/system/framework/com.android.location.provider.jar:/system/framework/services.jar:/system/framework/ethernet-service.jar:/apex/com.android.permission/javalib/service-permission.jar:/apex/com.android.wifi/javalib/service-wifi.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-18 14:00:20.817 I/dex2oat32( 2745): setting boot class path to /apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar
+12-18 14:00:20.844 I/dex2oat32( 2745): dex2oat took 28.304ms (27.208ms cpu) (threads: 2) arena alloc=0B (0B) java alloc=33KB (34600B) native alloc=1006KB (1030384B) free=1504KB (1540608B)
+12-18 14:00:20.846 V/installd(  437): DexInv: --- END '/apex/com.android.os.statsd/javalib/service-statsd.jar' (success) ---
+12-18 14:00:20.847 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.899 I/chatty  (  509): uid=1000(system) Binder:509_3 identical 69 lines
+12-18 14:00:20.900 I/system_server(  509): The ClassLoaderContext is a special shared library.
+12-18 14:00:20.900 I/BackgroundDexOptService(  509): Pinning optimized code {com.shater.teacher, android}
+12-18 14:00:20.900 D/IorapForwardingService(  509): onPackagesUpdated: com.shater.teacher
+12-18 14:00:20.900 D/IorapForwardingService(  509): onPackagesUpdated: android
+12-18 14:00:20.901 I/ActivityManager(  509): Killing 2029:com.android.localtransport/1000 (adj 985): empty #17
+12-18 14:00:20.901 I/ActivityManager(  509): Killing 2035:com.android.contacts/u0a98 (adj 985): empty #18
+12-18 14:00:20.902 I/ActivityManager(  509): Killing 1283:com.android.cellbroadcastreceiver/u0a65 (adj 995): empty #19
+12-18 14:00:20.910 I/Zygote  (  281): Process 2029 exited due to signal 9 (Killed)
+12-18 14:00:21.234 I/binder  (    0): undelivered transaction 82396, process died.
+12-18 14:00:20.912 I/Zygote  (  281): Process 2035 exited due to signal 9 (Killed)
+12-18 14:00:20.913 I/Zygote  (  281): Process 1283 exited due to signal 9 (Killed)
+12-18 14:00:20.946 I/libprocessgroup(  509): Successfully killed process cgroup uid 1000 pid 2029 in 44ms
+12-18 14:00:20.946 I/libprocessgroup(  509): Successfully killed process cgroup uid 10098 pid 2035 in 0ms
+12-18 14:00:20.946 I/libprocessgroup(  509): Successfully killed process cgroup uid 10065 pid 1283 in 0ms
+12-18 14:00:21.897 I/system_server(  509): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:00:23.217 D/goldfish-address-space(  305): claimShared: Ask to claim region [0x3ff82c000 0x3ffb4c000]
+12-18 14:00:23.224 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:00:23.225 I/Gralloc4( 2751): mapper 4.x is not supported
+12-18 14:00:23.228 D/HostConnection( 2751): createUnique: call
+12-18 14:00:23.228 D/HostConnection( 2751): HostConnection::get() New Host Connection established 0x70f61bf175d0, tid 2751
+12-18 14:00:23.229 D/goldfish-address-space( 2751): allocate: Ask for block of size 0x100
+12-18 14:00:23.229 D/goldfish-address-space( 2751): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:00:23.240 D/HostConnection( 2751): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:00:23.329 D/AndroidRuntime( 2753): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:00:23.330 I/AndroidRuntime( 2753): Using default boot image
+12-18 14:00:23.330 I/AndroidRuntime( 2753): Leaving lock profiling enabled
+12-18 14:00:23.331 I/app_process( 2753): Core platform API reporting enabled, enforcing=false
+12-18 14:00:23.371 D/app_process( 2753): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:00:23.371 D/app_process( 2753): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:00:23.373 W/app_process( 2753): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:00:23.374 I/app_process( 2753): The ClassLoaderContext is a special shared library.
+12-18 14:00:23.374 I/app_process( 2753): The ClassLoaderContext is a special shared library.
+12-18 14:00:23.380 W/app_process( 2753): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:00:23.382 D/AndroidRuntime( 2753): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:00:23.388 V/UiAutomation( 2753): Init UiAutomation@4e3e6[id=6, flags=0]
+12-18 14:00:25.124 I/Dialer  ( 1540): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-18 14:00:25.124 I/Dialer  ( 1540): RetryPolicy - discarding deferred status: configuration_state=4
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskReceiver - task received
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskReceiver - TaskExecutor already running
+12-18 14:00:25.125 I/Dialer  ( 1540): Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-18 14:00:25.125 I/Dialer  ( 1540): RetryPolicy - retry #1 for com.android.voicemail.impl.ActivationTask@3e13d06 queued, executing in 5000
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@3e13d06 added
+12-18 14:00:25.125 I/Dialer  ( 1540): VvmTaskExecutor - minimal wait time:5000
+12-18 14:00:25.126 I/Dialer  ( 1540): VvmTaskExecutor - sleep for 5000 millis
+12-18 14:00:25.507 W/AccessibilityNodeInfoDumper( 2753): Fetch time: 3ms
+12-18 14:00:25.507 W/WindowManager(  509): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@5d36fa8
+12-18 14:00:25.507 V/UiAutomation( 2753): Init UiAutomation@4e3e6[id=-1, flags=0]
+12-18 14:00:25.510 D/AndroidRuntime( 2753): Shutting down VM
