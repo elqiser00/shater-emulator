@@ -77,25 +77,27 @@ if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present o
   if has 10b-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10b-nid"; LASTNID=10b-nid; else fail nid-screen; LASTNID=10-nid; fi
 fi
 
-echo "== FRAME 3: camera permission denied =="
-tapq "$LASTNID" 'صوّر البطاقة' 6 || echo "no capture button tap"
-step 11-after-capture-tap
-if has 11-after-capture-tap 'DENY' || has 11-after-capture-tap "DON'T ALLOW"; then
-  echo "OK: camera permission dialog appeared"
-  shot 12-camera-permission-dialog
-  tapq 11-after-capture-tap 'DENY' 4 || true
-  step 13-camera-denied
-  if has 13-camera-denied 'منتقي' || has 13-camera-denied 'المعرض'; then echo "WARN: a gallery/picker option is offered after denial"; fi
-else
-  echo "no camera permission dialog after tapping capture"
-fi
+echo "== FRAME 3: camera permission denied (permanently, no system dialog) =="
+adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
+adb shell pm set-permission-flags "$PKG" android.permission.CAMERA user-set user-fixed 2>&1 | tee -a out/logs/camera-perm.txt || true
+adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1
+sleep 6
+step 20-nid-denied
+tapq 20-nid-denied 'صوّر البطاقة' 1 || echo "no capture tap (denied)"
+shot 21-denied-immediate
+sleep 3
+step 22-denied-state
 
 echo "== FRAME 2: camera open (permission granted) =="
-adb shell pm grant "$PKG" android.permission.CAMERA || true
-adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA: granted' | tee -a out/logs/camera-perm.txt || true
-tapq 13-camera-denied 'صوّر البطاقة' 10 || tapq 13-camera-denied 'البطاقة' 10 || echo "capture button not found after grant"
+adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
+adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1
 sleep 6
-step 20-camera-open
+step 30-nid-granted
+tapq 30-nid-granted 'صوّر البطاقة' 2 || echo "no capture tap (granted)"
+shot 31-camera-open
+adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+sleep 3
+step 32-after-camera
 adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
 
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
