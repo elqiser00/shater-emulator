@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Walk the app with UI dumps: every step verifies the expected text, screenshots,
-# and stops on the first failure instead of continuing on the wrong screen.
+# Shater parent app screen capture on an Android emulator.
+# Every step dumps the UI tree, screenshots it, and checks the expected text.
 set -uo pipefail
 APK="${1:-out/app.apk}"
 PKG="${2:-com.shater.parent}"
@@ -11,13 +11,12 @@ shot(){ adb exec-out screencap -p > "out/$1.png"; echo "shot $1"; }
 dump(){ adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
         adb pull /sdcard/ui.xml "out/logs/ui-$1.xml" >/dev/null 2>&1 || true
         python3 scripts/ui.py texts "out/logs/ui-$1.xml" > "out/logs/texts-$1.txt" 2>/dev/null || true; }
-step(){ shot "$1"; dump "$1"; }
+step(){ shot "$1"; dump "$1"; echo "focus: $(adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tr -d '\r')"; }
 has(){ python3 scripts/ui.py find "out/logs/ui-$1.xml" "$2" >/dev/null 2>&1; }
 tapq(){ local xy; xy=$(python3 scripts/ui.py find "out/logs/ui-$1.xml" "$2" 2>/dev/null || echo NOTFOUND)
         if [ -n "$xy" ] && [ "$xy" != "NOTFOUND" ]; then adb shell input tap $xy; echo "tap '$2' -> $xy"; sleep "${3:-4}"; return 0; fi
         echo "no node '$2' on $1"; return 1; }
 tap_any(){ local f=$1; shift; local k; for k in "$@"; do if tapq "$f" "$k" "${TAPWAIT:-4}"; then return 0; fi; done; return 1; }
-swipe_up(){ adb shell input swipe 320 1050 320 350 250; sleep 2; }
 fail(){ FAIL="$1"; echo "FAIL: $1"; step "zz-fail-$1"; }
 
 echo "== device =="
@@ -26,38 +25,26 @@ for i in $(seq 1 150); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r'
 adb shell wm size 720x1280 || true
 adb shell wm density 320 || true
 sleep 2
-adb shell settings put global window_animation_scale 0 || true
-adb shell settings put global transition_animation_scale 0 || true
-adb shell settings put global animator_duration_scale 0 || true
+for s in window_animation_scale transition_animation_scale animator_duration_scale; do adb shell settings put global $s 0 || true; done
 adb shell wm size | tee out/logs/device.txt
 adb shell getprop ro.build.version.release | tee -a out/logs/device.txt
 
 echo "== install (no -g: camera stays ungranted) =="
 adb install -r "$APK" | tee out/logs/install.txt
-adb shell dumpsys package "$PKG" | grep -i camera | tee out/logs/camera-perm.txt || true
+echo "--- camera permission state ---" | tee out/logs/camera-perm.txt
+adb shell dumpsys package "$PKG" | grep -i camera | tee -a out/logs/camera-perm.txt || true
 echo "--- requested permissions ---" | tee -a out/logs/camera-perm.txt
-adb shell dumpsys package "$PKG" | grep -i -A 25 'requested permissions' | tee -a out/logs/camera-perm.txt || true
+adb shell dumpsys package "$PKG" | grep -i -A 22 'requested permissions' | tee -a out/logs/camera-perm.txt || true
 
-echo "== launch =="
+echo "== first run: language, permissions explainer, system dialogs =="
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 14
 step 01-language
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
-
-echo "== language =="
-if has 01-language 'اختار لغتك' || has 01-language 'Choose your language'; then
-  tap_any 01-language 'العربية' 'Arabic' || fail language-tap
-else
-  echo "language screen not shown (may already be set)"
-fi
-step 02-after-language
-
-echo "== permissions explainer =="
-step 03-explainer
-tap_any 03-explainer 'متابعة' 'استمرار' 'التالي' 'موافق' 'البدء' 'ابدأ' || echo "no continue button on explainer"
+tap_any 01-language 'العربية' 'Arabic' || fail language
+sleep 3
+step 02-explainer
+tap_any 02-explainer 'متابعة' 'استمرار' 'التالي' || echo "no continue button"
 sleep 4
-
-echo "== system permission dialogs (deny) =="
 for i in 1 2 3 4 5; do
   step "perm-$i"
   if tapq "perm-$i" 'DENY' 3; then continue; fi
@@ -65,42 +52,43 @@ for i in 1 2 3 4 5; do
   if tapq "perm-$i" 'ALLOW' 3; then continue; fi
   echo "no system dialog at perm-$i"; break
 done
-step 08-after-permissions
-if has 08-after-permissions 'بطاقة'; then echo "CARD-FIELD-FOUND"; else echo "no card field on 08"; fi
 
-echo "== go to registration =="
-tapq 08-after-permissions 'سجّل دلوقتي' 6 || tapq 08-after-permissions 'معندكش حساب' 6 || echo "no register button"
+echo "== FRAME 1: registration screen with the card number field =="
+step 05-login
+tap_any 05-login 'سجّل دلوقتي' 'معندكش حساب' || fail to-register
 sleep 3
-step 09-register
-if has 09-register 'بطاقة'; then echo "CARD-FIELD-FOUND"; else
-  echo "card field not on first register view - scrolling"
-  adb shell input swipe 320 1000 320 450 250; sleep 2
-  step 09b-register-scrolled
-  if has 09b-register-scrolled 'بطاقة'; then echo "CARD-FIELD-FOUND-AFTER-SCROLL"; fi
-fi
+step 06-register
+adb shell input swipe 320 1000 320 450 250; sleep 2
+step 07-register-card
+if has 07-register-card 'رقم البطاقة'; then echo "OK: card field visible on 07-register-card"; else fail card-field; fi
 
-echo "== probe card / camera controls =="
-LASTREG=09-register
-if has 09b-register-scrolled 'بطاقة'; then LASTREG=09b-register-scrolled; fi
-PROBEK=""
-for k in 'صوّر' 'تصوير' 'كاميرا' 'أضف صورة' 'ارفع' 'بطاقة' 'صورة'; do
-  if tapq "$LASTREG" "$k" 6; then PROBEK="$k"; echo "PROBEK=$k"; break; fi
-done
-step 10-after-card-tap
+echo "== card (national ID) screen =="
+adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1 || echo "am start NidActivity failed"
+sleep 8
+step 10-nid
+if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10-nid"; else fail nid-screen; fi
 
-if has 10-after-card-tap 'DENY' || has 10-after-card-tap "DON'T ALLOW"; then
-  echo "camera permission dialog appeared"
-  shot 11-camera-permission-dialog
-  tapq 10-after-card-tap 'DENY' 4 || true
-  step 12-camera-denied
-  adb shell pm grant "$PKG" android.permission.CAMERA || true
-  if [ -n "$PROBEK" ]; then tapq 12-camera-denied "$PROBEK" 10 || true; fi
-  step 13-camera-open
-  adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+echo "== FRAME 3: camera permission denied =="
+tapq 10-nid 'صوّر البطاقة' 6 || echo "no capture button tap"
+step 11-after-capture-tap
+if has 11-after-capture-tap 'DENY' || has 11-after-capture-tap "DON'T ALLOW"; then
+  echo "OK: camera permission dialog appeared"
+  shot 12-camera-permission-dialog
+  tapq 11-after-capture-tap 'DENY' 4 || true
+  step 13-camera-denied
+  if has 13-camera-denied 'منتقي' || has 13-camera-denied 'المعرض'; then echo "WARN: a gallery/picker option is offered after denial"; fi
 else
-  echo "no camera permission dialog after probe"
+  echo "no camera permission dialog after tapping capture"
 fi
 
-adb logcat -d -t 900 > out/logs/logcat.txt || true
-echo "== FAIL=$FAIL PROBEK=$PROBEK LASTREG=$LASTREG =="
+echo "== FRAME 2: camera open (permission granted) =="
+adb shell pm grant "$PKG" android.permission.CAMERA || true
+adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA: granted' | tee -a out/logs/camera-perm.txt || true
+tapq 13-camera-denied 'صوّر البطاقة' 10 || tapq 13-camera-denied 'البطاقة' 10 || echo "capture button not found after grant"
+sleep 6
+step 20-camera-open
+adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+
+adb logcat -d -t 1200 > out/logs/logcat.txt || true
+echo "== FAIL=$FAIL =="
 ls -l out | head -40
