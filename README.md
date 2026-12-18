@@ -40,15 +40,13 @@ script prints `OK:`/`FAIL:` per check so the log says which step broke.
 ### Known limit
 
 `NidActivity` renders without a session, but the app redirects to
-`LoginActivity` on the first interaction when no parent is logged in. The
-camera-open and permission-denied frames therefore need a logged-in parent
-account. Add it as repo secrets and export them in the emulator step, e.g.
+`LoginActivity` on the first interaction when no parent is logged in, so the
+camera-open and permission-denied frames need a logged-in session.
 
-```yaml
-- name: Log in as the CI parent
-  if: ${{ secrets.SHATER_CI_PARENT_USER != '' }}
-  run: bash scripts/login.sh "${{ secrets.SHATER_CI_PARENT_USER }}" "${{ secrets.SHATER_CI_PARENT_PASS }}"
-```
+No credential goes in this public repo. The plan is a debug-only test hook in
+the app: `NidActivity` opens with a fake session when the intent carries a
+specific extra, and only in `BuildConfig.DEBUG`. This workflow already accepts
+that extra:
 
-`scripts/login.sh` is not written yet; it should type the credentials into the
-login screen with `adb shell input text` and never echo them.
+Actions -> emulator-screens -> Run workflow -> `nid_extra` = `key=value`
+(passed to `NidActivity` with `am start --es key value`).

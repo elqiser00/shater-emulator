@@ -66,7 +66,11 @@ echo "== card (national ID) screen (NidActivity is not exported: start it as roo
 adb root >/dev/null 2>&1 || true
 sleep 3
 adb wait-for-device
-adb shell am start -n "$PKG/.NidActivity" 2>&1 | tee out/logs/nid-start.txt
+if [ -n "${NID_EXTRA:-}" ]; then
+  adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" 2>&1 | tee out/logs/nid-start.txt
+else
+  adb shell am start -n "$PKG/.NidActivity" 2>&1 | tee out/logs/nid-start.txt
+fi
 sleep 8
 step 10-nid
 if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10-nid"; LASTNID=10-nid; else
@@ -80,7 +84,7 @@ fi
 echo "== FRAME 3: camera permission denied (permanently, no system dialog) =="
 adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
 adb shell pm set-permission-flags "$PKG" android.permission.CAMERA user-set user-fixed 2>&1 | tee -a out/logs/camera-perm.txt || true
-adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1
+if [ -n "${NID_EXTRA:-}" ]; then adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" >/dev/null 2>&1; else adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1; fi
 sleep 6
 step 20-nid-denied
 tapq 20-nid-denied 'صوّر البطاقة' 1 || echo "no capture tap (denied)"
@@ -90,7 +94,7 @@ step 22-denied-state
 
 echo "== FRAME 2: camera open (permission granted) =="
 adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1
+if [ -n "${NID_EXTRA:-}" ]; then adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" >/dev/null 2>&1; else adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1; fi
 sleep 6
 step 30-nid-granted
 tapq 30-nid-granted 'صوّر البطاقة' 2 || echo "no capture tap (granted)"
