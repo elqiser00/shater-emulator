@@ -6,7 +6,7 @@ on:
       apk_url:
         description: "APK to install (direct download URL)"
         required: false
-        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-hook/app-x86_64-debug-vc261-hook.apk"
+        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-msg/app-x86_64-debug-vc261-msg.apk"
       api_level:
         description: "Android API level for the emulator"
         required: false
@@ -37,7 +37,7 @@ jobs:
 
       - name: Fetch APK
         env:
-          APK_URL: ${{ github.event.inputs.apk_url || 'https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-hook/app-x86_64-debug-vc261-hook.apk' }}
+          APK_URL: ${{ github.event.inputs.apk_url || 'https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-msg/app-x86_64-debug-vc261-msg.apk' }}
         run: |
           mkdir -p out/logs
           curl -fsSL -o out/app.apk "$APK_URL"
