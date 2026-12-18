@@ -6,7 +6,7 @@ on:
       apk_url:
         description: "APK to install (direct download URL)"
         required: false
-        default: "https://elqiser.alwaysdata.net/dl/shater-parent-latest.apk"
+        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261/app-x86_64-debug-vc261.apk"
       api_level:
         description: "Android API level for the emulator"
         required: false
@@ -33,7 +33,7 @@ jobs:
 
       - name: Fetch APK
         env:
-          APK_URL: ${{ github.event.inputs.apk_url || 'https://elqiser.alwaysdata.net/dl/shater-parent-latest.apk' }}
+          APK_URL: ${{ github.event.inputs.apk_url || 'https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261/app-x86_64-debug-vc261.apk' }}
         run: |
           mkdir -p out/logs
           curl -fsSL -o out/app.apk "$APK_URL"
