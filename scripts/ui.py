@@ -37,7 +37,7 @@ elif cmd == 'byid':
     print(f"{(n['b'][0]+n['b'][2])//2} {(n['b'][1]+n['b'][3])//2}")
 elif cmd in ('find', 'tap'):
     q = sys.argv[3]
-    c = [n for n in ns if q in n['text'] or q in n['desc']]
+    c = [n for n in ns if q in n['text'] or q in n['desc'] or q in n['id']]
     if not c:
         print('NOTFOUND'); sys.exit(2)
     c.sort(key=lambda n: (n['click'] != 'true', (n['b'][2]-n['b'][0])*(n['b'][3]-n['b'][1])))
