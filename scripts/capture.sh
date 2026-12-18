@@ -62,14 +62,23 @@ adb shell input swipe 320 1000 320 450 250; sleep 2
 step 07-register-card
 if has 07-register-card 'رقم البطاقة'; then echo "OK: card field visible on 07-register-card"; else fail card-field; fi
 
-echo "== card (national ID) screen =="
-adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1 || echo "am start NidActivity failed"
+echo "== card (national ID) screen (NidActivity is not exported: start it as root) =="
+adb root >/dev/null 2>&1 || true
+sleep 3
+adb wait-for-device
+adb shell am start -n "$PKG/.NidActivity" 2>&1 | tee out/logs/nid-start.txt
 sleep 8
 step 10-nid
-if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10-nid"; else fail nid-screen; fi
+if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10-nid"; LASTNID=10-nid; else
+  echo "retry with su"
+  adb shell su 0 am start -n "$PKG/.NidActivity" 2>&1 | tee -a out/logs/nid-start.txt
+  sleep 8
+  step 10b-nid
+  if has 10b-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10b-nid"; LASTNID=10b-nid; else fail nid-screen; LASTNID=10-nid; fi
+fi
 
 echo "== FRAME 3: camera permission denied =="
-tapq 10-nid 'صوّر البطاقة' 6 || echo "no capture button tap"
+tapq "$LASTNID" 'صوّر البطاقة' 6 || echo "no capture button tap"
 step 11-after-capture-tap
 if has 11-after-capture-tap 'DENY' || has 11-after-capture-tap "DON'T ALLOW"; then
   echo "OK: camera permission dialog appeared"
