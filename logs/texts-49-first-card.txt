@@ -1,0 +1,3 @@
+(96, 506, 544, 654)	TextView	click=false	scroll=false	com.android.permissioncontroller:id/permission_message	'Allow Android Keyboard (AOSP) to access your contacts?'	''
+(48, 704, 592, 816)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_button	'ALLOW'	''
+(48, 818, 592, 930)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_deny_button	'DENY'	''

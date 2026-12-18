@@ -1,0 +1,8 @@
+  'الرئيسية' not on 41-after-login
+  'بحث' not on 41-after-login
+  'الخريطة' not on 41-after-login
+  'الإشعارات' not on 41-after-login
+  'الإعدادات' not on 41-after-login
+  'الطلبات' not on 41-after-login
+  'حسابي' not on 41-after-login
+first card at: 320 664

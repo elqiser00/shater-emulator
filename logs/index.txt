@@ -1,0 +1,24 @@
+---- out/screens/30-otp.txt
+== 30-otp (30-otp) ==
+focus:   mCurrentFocus=Window{576a66e u0 com.shater.parent/com.shater.parent.OtpActivity}
+--- ids on screen ---
+---- out/screens/31-otp-refused.txt
+== 31-otp-refused (31-otp-refused) ==
+focus:   mCurrentFocus=Window{576a66e u0 com.shater.parent/com.shater.parent.OtpActivity}
+--- ids on screen ---
+---- out/screens/33-otp-no-network.txt
+== 33-otp-no-network (33-otp-no-network) ==
+focus:   mCurrentFocus=Window{cb1dc65 u0 com.shater.parent/com.shater.parent.OtpActivity}
+--- ids on screen ---
+---- out/screens/40-login.txt
+== 40-login (40-login) ==
+focus:   mCurrentFocus=Window{18d07f7 u0 com.shater.parent/com.shater.parent.LoginActivity}
+--- ids on screen ---
+---- out/screens/41-after-login.txt
+== 41-after-login (41-after-login) ==
+focus:   mCurrentFocus=Window{1e7a423 u0 com.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+--- ids on screen ---
+---- out/screens/49-first-card.txt
+== 49-first-card (49-first-card) ==
+focus:   mCurrentFocus=Window{1e7a423 u0 com.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+--- ids on screen ---

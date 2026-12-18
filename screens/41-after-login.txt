@@ -1,0 +1,9 @@
+== 41-after-login (41-after-login) ==
+focus:   mCurrentFocus=Window{1e7a423 u0 com.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}
+--- ids on screen ---
+permission_allow_button permission_deny_button permission_message 
+--- text ---
+(96, 506, 544, 654)	TextView	click=false	scroll=false	com.android.permissioncontroller:id/permission_message	'Allow Android Keyboard (AOSP) to access your contacts?'	''
+(48, 704, 592, 816)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_button	'ALLOW'	''
+(48, 818, 592, 930)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_deny_button	'DENY'	''
+login POSTs: 0
