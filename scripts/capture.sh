@@ -36,6 +36,11 @@ adb shell dumpsys package "$PKG" | grep -i camera | tee -a out/logs/camera-perm.
 echo "--- requested permissions ---" | tee -a out/logs/camera-perm.txt
 adb shell dumpsys package "$PKG" | grep -i -A 22 'requested permissions' | tee -a out/logs/camera-perm.txt || true
 
+echo "== clean-install state: wipe data, permission denied, nothing asked yet =="
+adb shell pm clear "$PKG" 2>&1 | tee -a out/logs/install.txt || true
+adb shell pm revoke "$PKG" android.permission.CAMERA 2>&1 | tee -a out/logs/camera-perm.txt || true
+adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA:' | tee -a out/logs/camera-perm.txt || true
+
 echo "== first run: language, permissions explainer, system dialogs =="
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 14
@@ -95,7 +100,7 @@ if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fak
 echo "== FRAME A: first request -> system dialog =="
 tapq 40-nid-hook 'صوّر البطاقة' 5 || echo "no capture tap"
 step 41-system-dialog
-if has 41-system-dialog 'permission_deny_button'; then echo "OK: system permission dialog shown on the first request"; else echo "WARN: no system dialog on the first request"; fi
+if has 41-system-dialog 'permission_deny_button'; then echo "OK: CLEAN-INSTALL PASS - the OS dialog appears on the first tap"; else echo "FAIL: CLEAN-INSTALL BROKEN - no OS dialog on the first tap after a clean install"; fi
 
 echo "== FRAME B: DENY -> in-app message =="
 tapq 41-system-dialog 'DENY' 5 || tapq 41-system-dialog "DON'T ALLOW" 5 || echo "no DENY button"
