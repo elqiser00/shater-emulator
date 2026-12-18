@@ -86,69 +86,55 @@ adb root >/dev/null 2>&1 || true
 sleep 2
 adb wait-for-device
 adb shell pm list packages 2>/dev/null | grep -i camera | tee out/logs/camera-packages.txt || true
-
-echo "== FRAME 2: camera open (permission granted, fake session) =="
-adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true 2>&1 | tee out/logs/nid-hook.txt
+NIDSTART() { adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true 2>&1; }
+NIDSTART | tee out/logs/nid-hook.txt
 sleep 8
 step 40-nid-hook
 if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fake session"; else fail nid-hook; fi
+
+echo "== FRAME A: first request -> system dialog =="
 tapq 40-nid-hook 'صوّر البطاقة' 5 || echo "no capture tap"
-shot 41-camera-open
+step 41-system-dialog
+if has 41-system-dialog 'permission_deny_button'; then echo "OK: system permission dialog shown on the first request"; else echo "WARN: no system dialog on the first request"; fi
+
+echo "== FRAME B: DENY -> in-app message =="
+tapq 41-system-dialog 'DENY' 5 || tapq 41-system-dialog "DON'T ALLOW" 5 || echo "no DENY button"
+step 42-message-after-deny
+if has 42-message-after-deny 'الكاميرا مطلوبة'; then echo "OK: in-app message after DENY"; else echo "WARN: no in-app message after DENY"; fi
+if has 42-message-after-deny 'افتح الإعدادات'; then echo "OK: settings button present"; fi
+if has 42-message-after-deny 'بعدين'; then echo "OK: later button present"; fi
+
+echo "== FRAME C: بعدين -> back on the card screen =="
+tapq 42-message-after-deny 'بعدين' 4 || echo "no later button"
+step 43-after-later
+if has 43-after-later 'توثيق الهوية'; then echo "OK: back on the card screen"; fi
+if has 43-after-later 'مش مرفوعة'; then echo "OK: verification still incomplete"; fi
+
+echo "== FRAME D: denied again -> same message, no system dialog =="
+tapq 43-after-later 'صوّر البطاقة' 5 || echo "no capture tap (second)"
+step 44-second-tap
+if has 44-second-tap 'permission_allow_foreground_only_button'; then echo "WARN: system dialog appeared again"; else echo "OK: no system dialog on the repeat tap"; fi
+if has 44-second-tap 'الكاميرا مطلوبة'; then echo "OK: in-app message shown directly"; fi
+
+echo "== FRAME E: افتح الإعدادات -> app info =="
+tapq 44-second-tap 'افتح الإعدادات' 5 || echo "no settings button"
+step 45-settings-opened
+if has 45-settings-opened 'App info' || has 45-settings-opened 'Permissions'; then echo "OK: app settings opened from the message"; else echo "WARN: app settings did not open"; fi
+adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+
+echo "== FRAME F: camera open after granting the permission =="
+adb shell input keyevent 4 || true
+sleep 2
+adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
+NIDSTART >/dev/null 2>&1
+sleep 7
+step 46-nid-granted
+tapq 46-nid-granted 'صوّر البطاقة' 5 || echo "no capture tap (granted)"
+shot 47-camera-open
 adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
 sleep 2
-step 42-camera-open-ui
+step 48-camera-open-ui
 adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
-echo "-- back out of the camera --"
-adb shell input keyevent 4 || true
-sleep 4
-step 43-back-to-nid
-
-echo "== FRAME 3a: in-app message after DENY =="
-adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true >/dev/null 2>&1
-sleep 7
-step 50-nid-for-deny
-tapq 50-nid-for-deny 'صوّر البطاقة' 4 || echo "no capture tap (deny path)"
-step 51-permission-dialog
-tapq 51-permission-dialog 'DENY' 5 || tapq 51-permission-dialog "DON'T ALLOW" 5 || echo "no DENY button"
-step 52-message-after-deny
-if has 52-message-after-deny 'الكاميرا'; then echo "OK: in-app message mentions the camera"; else echo "WARN: no camera message in app"; fi
-if has 52-message-after-deny 'افتح الإعدادات'; then echo "OK: settings button present"; else echo "WARN: no settings button"; fi
-if has 52-message-after-deny 'بعدين'; then echo "OK: later button present"; else echo "WARN: no later button"; fi
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
-
-echo "== FRAME 3b: tap بعدين -> back on the card screen =="
-tapq 52-message-after-deny 'بعدين' 4 || echo "no later button to tap"
-step 53-after-later
-if has 53-after-later 'توثيق الهوية'; then echo "OK: back on the card screen"; else echo "WARN: not on the card screen after بعدين"; fi
-if has 53-after-later 'مش مرفوعة'; then echo "OK: verification still incomplete"; else echo "note: status line not found"; fi
-
-echo "== FRAME 3c: permanently denied, no new system dialog =="
-adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-tapq 53-after-later 'صوّر البطاقة' 4 || echo "no capture tap (second)"
-step 54-second-dialog
-if has 54-second-dialog 'permission_deny_button' || has 54-second-dialog 'DENY'; then
-  echo "second system dialog shown; denying it"
-  tapq 54-second-dialog 'DENY' 5 || tapq 54-second-dialog "DON'T ALLOW" 5 || true
-  step 55-message-second
-else
-  echo "no second system dialog"
-  step 55-message-second
-fi
-tapq 55-message-second 'بعدين' 3 || echo "no later button (second)"
-step 56-back-again
-tapq 56-back-again 'صوّر البطاقة' 4 || echo "no capture tap (third)"
-step 57-third-tap
-if has 57-third-tap 'permission_allow_foreground_only_button'; then echo "WARN: system dialog appeared on the third tap"; else echo "OK: no system dialog on the third tap"; fi
-if has 57-third-tap 'الكاميرا' || has 57-third-tap 'افتح الإعدادات'; then echo "OK: in-app message shown directly (rationale path)"; else echo "WARN: no in-app message on the third tap"; fi
-adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
-
-echo "== settings button from the message =="
-tapq 57-third-tap 'افتح الإعدادات' 5 || echo "no settings button to tap"
-step 58-settings-opened
-if has 58-settings-opened 'App info' || has 58-settings-opened 'Permissions' || has 58-settings-opened 'permissions'; then echo "OK: app settings opened from the message"; else echo "WARN: app settings did not open"; fi
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
 
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
 echo "== FAIL=$FAIL =="
