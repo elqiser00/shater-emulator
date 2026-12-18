@@ -8,7 +8,8 @@ shot(){ adb exec-out screencap -p > "out/$1.png"; echo "shot $1"; }
 dump(){ adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
         adb pull /sdcard/ui.xml "out/logs/ui-$1.xml" >/dev/null 2>&1 || true
         python3 scripts/ui.py texts "out/logs/ui-$1.xml" > "out/logs/texts-$1.txt" 2>/dev/null || true; }
-step(){ shot "$1"; dump "$1"; }
+LAST="01-launch"
+step(){ LAST="$1"; shot "$1"; dump "$1"; }
 tapq(){ local xy
         xy=$(python3 scripts/ui.py find "out/logs/ui-$1.xml" "$2" 2>/dev/null || echo NOTFOUND)
         if [ "$xy" != "NOTFOUND" ] && [ -n "$xy" ]; then adb shell input tap $xy; echo "tapped '$2' at $xy"; sleep "${3:-4}"; return 0; fi
@@ -49,7 +50,7 @@ done
 
 echo "== look for card / camera =="
 for k in 'بطاقة' 'كاميرا' 'تصوير' 'صورة'; do
-  if tapq 03-step-* "$k" 5 2>/dev/null; then break; fi
+  if tapq "$LAST" "$k" 5; then break; fi
 done
 step 04-after-card-tap
 
