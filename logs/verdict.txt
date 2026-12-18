@@ -1,0 +1,3 @@
+referral field on the form: [ZQPRWJBT]
+register POSTs counted from the log: 0
+VERDICT: no registration request reached the server, so nothing was sent

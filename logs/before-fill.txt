@@ -1,0 +1,15 @@
+=== the referral field as the screen opens ===
+shRefCode = [NOTFOUND]
+=== the whole form ===
+(224, 64, 416, 256)	ImageView	click=false	scroll=false		''	'الشاطر لولي الأمر'
+(98, 352, 542, 428)	TextView	click=false	scroll=false		'حساب جديد لولي الأمر'	''
+(123, 436, 517, 480)	TextView	click=false	scroll=false		'دقيقة واحدة وتبدأ تدور على مدرس'	''
+(84, 520, 556, 628)	EditText	click=true	scroll=false	com.shater.parent:id/name	'الاسم بالكامل'	''
+(84, 628, 556, 736)	EditText	click=true	scroll=false	com.shater.parent:id/phone	'رقم الموبايل'	''
+(84, 744, 556, 788)	TextView	click=false	scroll=false		'مثال: ٠١xxxxxxxxx'	''
+(151, 796, 489, 892)	Button	click=true	scroll=false	com.shater.parent:id/simPick	'اختر رقمك من الشريحة'	''
+(84, 892, 556, 1000)	EditText	click=true	scroll=false	com.shater.parent:id/email	'الإيميل'	''
+(84, 1000, 556, 1108)	EditText	click=true	scroll=false	com.shater.parent:id/username	'اسم المستخدم'	''
+(84, 1116, 556, 1160)	TextView	click=false	scroll=false		'إنجليزي، بدون مسافات'	''
+(84, 1160, 556, 1268)	EditText	click=true	scroll=false	com.shater.parent:id/password	'كلمة السر'	''
+(84, 1276, 556, 1280)	TextView	click=false	scroll=false		'٨ حروف على الأقل'	''
