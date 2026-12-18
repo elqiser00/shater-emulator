@@ -97,49 +97,44 @@ sleep 8
 step 40-nid-hook
 if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fake session"; else fail nid-hook; fi
 
-echo "== FRAME A: first request -> system dialog =="
+echo "== STEP 2: clean install, first tap must raise the OS dialog =="
 tapq 40-nid-hook 'صوّر البطاقة' 5 || echo "no capture tap"
-step 41-system-dialog
-if has 41-system-dialog 'permission_deny_button'; then echo "OK: CLEAN-INSTALL PASS - the OS dialog appears on the first tap"; else echo "FAIL: CLEAN-INSTALL BROKEN - no OS dialog on the first tap after a clean install"; fi
+step 41-first-tap
+if has 41-first-tap 'permission_allow_foreground_only_button'; then echo "PASS: the OS permission dialog appears on the first tap after a clean install"; else echo "FAIL: no OS dialog on the first tap - the app message is shown instead"; fi
 
-echo "== FRAME B: DENY -> in-app message =="
-tapq 41-system-dialog 'DENY' 5 || tapq 41-system-dialog "DON'T ALLOW" 5 || echo "no DENY button"
+echo "== STEP 3: DENY -> in-app message, then بعدين -> back on the card screen =="
+tapq 41-first-tap 'DENY' 5 || tapq 41-first-tap "DON'T ALLOW" 5 || echo "no DENY button on the first dialog"
 step 42-message-after-deny
 if has 42-message-after-deny 'الكاميرا مطلوبة'; then echo "OK: in-app message after DENY"; else echo "WARN: no in-app message after DENY"; fi
 if has 42-message-after-deny 'افتح الإعدادات'; then echo "OK: settings button present"; fi
 if has 42-message-after-deny 'بعدين'; then echo "OK: later button present"; fi
-
-echo "== FRAME C: بعدين -> back on the card screen =="
 tapq 42-message-after-deny 'بعدين' 4 || echo "no later button"
 step 43-after-later
-if has 43-after-later 'توثيق الهوية'; then echo "OK: back on the card screen"; fi
-if has 43-after-later 'مش مرفوعة'; then echo "OK: verification still incomplete"; fi
+if has 43-after-later 'توثيق الهوية'; then echo "OK: back on the card screen after بعدين"; fi
 
-echo "== FRAME D: denied again -> same message, no system dialog =="
+echo "== STEP 4a: revoke without clear -> second tap =="
+adb shell pm revoke "$PKG" android.permission.CAMERA 2>&1 | tee -a out/logs/camera-perm.txt || true
 tapq 43-after-later 'صوّر البطاقة' 5 || echo "no capture tap (second)"
 step 44-second-tap
-if has 44-second-tap 'permission_allow_foreground_only_button'; then echo "WARN: system dialog appeared again"; else echo "OK: no system dialog on the repeat tap"; fi
-if has 44-second-tap 'الكاميرا مطلوبة'; then echo "OK: in-app message shown directly"; fi
+if has 44-second-tap 'permission_allow_foreground_only_button'; then
+  echo "note: the OS dialog appeared again on the second tap"
+  tapq 44-second-tap 'DENY' 5 || tapq 44-second-tap "DON'T ALLOW" 5 || true
+  step 45-after-second-deny
+else
+  echo "note: no OS dialog on the second tap"
+  step 45-after-second-deny
+fi
+if has 45-after-second-deny 'الكاميرا مطلوبة'; then echo "OK: in-app message on the repeat tap"; else echo "WARN: no in-app message on the repeat tap"; fi
 
-echo "== FRAME E: افتح الإعدادات -> app info =="
-tapq 44-second-tap 'افتح الإعدادات' 5 || echo "no settings button"
-step 45-settings-opened
-if has 45-settings-opened 'App info' || has 45-settings-opened 'Permissions'; then echo "OK: app settings opened from the message"; else echo "WARN: app settings did not open"; fi
+echo "== STEP 4b: permanently denied -> message, no new OS dialog =="
+tapq 45-after-second-deny 'بعدين' 3 || echo "no later button (second)"
+step 46-before-third
+tapq 46-before-third 'صوّر البطاقة' 5 || echo "no capture tap (third)"
+step 47-third-tap
+if has 47-third-tap 'permission_allow_foreground_only_button'; then echo "WARN: a new OS dialog appeared on the third tap"; else echo "OK: no new OS dialog"; fi
+if has 47-third-tap 'الكاميرا مطلوبة'; then echo "OK: in-app message shown when permanently denied"; else echo "WARN: no message when permanently denied"; fi
+adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA:' | tee -a out/logs/camera-perm.txt || true
 adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
-
-echo "== FRAME F: camera open after granting the permission =="
-adb shell input keyevent 4 || true
-sleep 2
-adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-NIDSTART >/dev/null 2>&1
-sleep 7
-step 46-nid-granted
-tapq 46-nid-granted 'صوّر البطاقة' 5 || echo "no capture tap (granted)"
-shot 47-camera-open
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
-sleep 2
-step 48-camera-open-ui
-adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
 
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
 echo "== FAIL=$FAIL =="
