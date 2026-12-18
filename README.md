@@ -43,10 +43,8 @@ script prints `OK:`/`FAIL:` per check so the log says which step broke.
 `LoginActivity` on the first interaction when no parent is logged in, so the
 camera-open and permission-denied frames need a logged-in session.
 
-No credential goes in this public repo. The plan is a debug-only test hook in
-the app: `NidActivity` opens with a fake session when the intent carries a
-specific extra, and only in `BuildConfig.DEBUG`. This workflow already accepts
-that extra:
-
-Actions -> emulator-screens -> Run workflow -> `nid_extra` = `key=value`
-(passed to `NidActivity` with `am start --es key value`).
+No credential goes in this public repo. The screen that needs a session
+(`NidActivity`) opens with a debug-only test hook: the intent extra
+`qa_fake_session` (a boolean, honoured only in `BuildConfig.DEBUG`). The capture
+script starts it with `am start -n com.shater.parent/.NidActivity --ez
+qa_fake_session true`.
