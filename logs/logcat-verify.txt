@@ -1,0 +1,143 @@
+--------- beginning of main
+12-18 15:27:42.534 I/chatty  ( 2412): uid=10130(com.shater.parent) expire 3 lines
+12-18 15:27:43.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:44.525 W/AccessibilityNodeInfoDumper( 2954): Fetch time: 2ms
+--------- beginning of system
+12-18 15:27:44.526 W/WindowManager(  505): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1fa2f2f
+12-18 15:27:44.526 V/UiAutomation( 2954): Init UiAutomation@5c30f7a[id=-1, flags=0]
+12-18 15:27:44.527 D/AndroidRuntime( 2954): Shutting down VM
+12-18 15:27:44.536 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:45.069 D/AndroidRuntime( 2976): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:27:45.069 I/AndroidRuntime( 2976): Using default boot image
+12-18 15:27:45.069 I/AndroidRuntime( 2976): Leaving lock profiling enabled
+12-18 15:27:45.070 I/app_process( 2976): Core platform API reporting enabled, enforcing=false
+12-18 15:27:45.094 D/app_process( 2976): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:27:45.094 D/app_process( 2976): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:27:45.095 W/app_process( 2976): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:27:45.095 I/app_process( 2976): The ClassLoaderContext is a special shared library.
+12-18 15:27:45.100 W/app_process( 2976): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:27:45.101 D/AndroidRuntime( 2976): Calling main entry com.android.commands.input.Input
+12-18 15:27:45.107 D/AndroidRuntime( 2976): Shutting down VM
+12-18 15:27:45.119 I/ShWait  ( 2412): attempt gen=1 screen=OtpActivity
+12-18 15:27:45.121 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:45.121 I/chatty  (  505): uid=1000(system) Binder:505_6 identical 1 line
+12-18 15:27:45.121 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:45.136 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:45.137 I/ShWait  ( 2412): result gen=1 status=200 retryAfter=0 body={"error":"invalid_code","message":"الكود غير صحيح"}
+12-18 15:27:45.137 I/ShWait  ( 2412): result held gen=1 held ms=0 from=unpainted
+12-18 15:27:45.137 I/ShWait  ( 2412): hidden at=118446 why=result shown ms=n/a
+12-18 15:27:45.137 I/ShWait  ( 2412): result gen=1 text=invalid_code
+12-18 15:27:45.143 D/AudioFlinger(  354): mixer(0x7c02f570a040) throttle end: throttle time(11)
+12-18 15:27:45.151 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:45.255 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:45.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:46.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:46.549 D/goldfish-address-space(  299): claimShared: Ask to claim region [0x3ff5ec000 0x3ff90c000]
+12-18 15:27:46.558 I/hwservicemanager(  163): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 15:27:46.558 I/Gralloc4( 2994): mapper 4.x is not supported
+12-18 15:27:46.562 D/HostConnection( 2994): createUnique: call
+12-18 15:27:46.562 D/HostConnection( 2994): HostConnection::get() New Host Connection established 0x76a7b68c3650, tid 2994
+12-18 15:27:46.563 D/goldfish-address-space( 2994): allocate: Ask for block of size 0x100
+12-18 15:27:46.563 D/goldfish-address-space( 2994): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 15:27:46.571 D/HostConnection( 2994): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 15:27:47.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:48.220 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:48.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:49.534 I/chatty  ( 2412): uid=10130(com.shater.parent) identical 1 line
+12-18 15:27:50.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:50.639 D/goldfish-address-space(  299): claimShared: Ask to claim region [0x3ff5ec000 0x3ff90c000]
+12-18 15:27:50.642 I/hwservicemanager(  163): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 15:27:50.643 I/Gralloc4( 2998): mapper 4.x is not supported
+12-18 15:27:50.645 D/HostConnection( 2998): createUnique: call
+12-18 15:27:50.646 D/HostConnection( 2998): HostConnection::get() New Host Connection established 0x798d7e631490, tid 2998
+12-18 15:27:50.646 D/goldfish-address-space( 2998): allocate: Ask for block of size 0x100
+12-18 15:27:50.646 D/goldfish-address-space( 2998): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 15:27:50.654 D/HostConnection( 2998): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 15:27:50.723 D/AndroidRuntime( 3000): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:27:50.724 I/AndroidRuntime( 3000): Using default boot image
+12-18 15:27:50.724 I/AndroidRuntime( 3000): Leaving lock profiling enabled
+12-18 15:27:50.725 I/app_process( 3000): Core platform API reporting enabled, enforcing=false
+12-18 15:27:50.752 D/app_process( 3000): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:27:50.753 D/app_process( 3000): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:27:50.755 W/app_process( 3000): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:27:50.755 I/app_process( 3000): The ClassLoaderContext is a special shared library.
+12-18 15:27:50.755 I/app_process( 3000): The ClassLoaderContext is a special shared library.
+12-18 15:27:50.760 W/app_process( 3000): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:27:50.762 D/AndroidRuntime( 3000): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 15:27:50.765 V/UiAutomation( 3000): Init UiAutomation@2bfb1fd[id=12, flags=0]
+12-18 15:27:51.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:53.534 I/chatty  ( 2412): uid=10130(com.shater.parent) identical 2 lines
+12-18 15:27:54.533 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:54.541 W/AccessibilityNodeInfoDumper( 3000): Fetch time: 1ms
+12-18 15:27:54.546 W/WindowManager(  505): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1c59cc3
+12-18 15:27:54.546 V/UiAutomation( 3000): Init UiAutomation@2bfb1fd[id=-1, flags=0]
+12-18 15:27:54.548 D/AndroidRuntime( 3000): Shutting down VM
+12-18 15:27:55.136 D/AndroidRuntime( 3020): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:27:55.137 I/AndroidRuntime( 3020): Using default boot image
+12-18 15:27:55.137 I/AndroidRuntime( 3020): Leaving lock profiling enabled
+12-18 15:27:55.137 I/app_process( 3020): Core platform API reporting enabled, enforcing=false
+12-18 15:27:55.164 D/app_process( 3020): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:27:55.164 D/app_process( 3020): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:27:55.166 W/app_process( 3020): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:27:55.167 I/app_process( 3020): The ClassLoaderContext is a special shared library.
+12-18 15:27:55.171 W/app_process( 3020): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:27:55.173 D/AndroidRuntime( 3020): Calling main entry com.android.commands.input.Input
+12-18 15:27:55.176 D/AndroidRuntime( 3020): Shutting down VM
+12-18 15:27:55.188 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:55.189 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:55.322 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:55.536 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:55.820 D/AndroidRuntime( 3035): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:27:55.820 I/AndroidRuntime( 3035): Using default boot image
+12-18 15:27:55.820 I/AndroidRuntime( 3035): Leaving lock profiling enabled
+12-18 15:27:55.821 I/app_process( 3035): Core platform API reporting enabled, enforcing=false
+12-18 15:27:55.847 D/app_process( 3035): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:27:55.847 D/app_process( 3035): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:27:55.849 W/app_process( 3035): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:27:55.849 I/app_process( 3035): The ClassLoaderContext is a special shared library.
+12-18 15:27:55.854 W/app_process( 3035): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:27:55.856 D/AndroidRuntime( 3035): Calling main entry com.android.commands.input.Input
+12-18 15:27:55.859 D/AndroidRuntime( 3035): Shutting down VM
+12-18 15:27:55.875 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:56.008 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:56.535 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+--------- beginning of kernel
+12-18 15:27:58.876 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-18 15:27:57.534 I/chatty  ( 2412): uid=10130(com.shater.parent) identical 1 line
+12-18 15:27:58.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:58.974 I/system_server(  505): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 15:27:59.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:27:59.750 E/wifi_forwarder(  490): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-18 15:27:59.750 E/wifi_forwarder(  490): RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-18 15:27:59.766 E/netmgr  (  485): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-18 15:27:59.766 E/netmgr  (  485): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-18 15:28:00.001 D/KeyguardClockSwitch(  706): Updating clock: 328
+12-18 15:28:00.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:28:01.300 D/goldfish-address-space(  299): claimShared: Ask to claim region [0x3ff5ec000 0x3ff90c000]
+12-18 15:28:01.305 I/hwservicemanager(  163): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 15:28:01.305 I/Gralloc4( 3050): mapper 4.x is not supported
+12-18 15:28:01.308 D/HostConnection( 3050): createUnique: call
+12-18 15:28:01.309 D/HostConnection( 3050): HostConnection::get() New Host Connection established 0x70c006fb0190, tid 3050
+12-18 15:28:01.309 D/goldfish-address-space( 3050): allocate: Ask for block of size 0x100
+12-18 15:28:01.309 D/goldfish-address-space( 3050): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 15:28:01.315 D/HostConnection( 3050): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 15:28:01.386 D/AndroidRuntime( 3052): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:28:01.387 I/AndroidRuntime( 3052): Using default boot image
+12-18 15:28:01.387 I/AndroidRuntime( 3052): Leaving lock profiling enabled
+12-18 15:28:01.388 I/app_process( 3052): Core platform API reporting enabled, enforcing=false
+12-18 15:28:01.415 D/app_process( 3052): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:28:01.416 D/app_process( 3052): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:28:01.417 W/app_process( 3052): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:28:01.418 I/app_process( 3052): The ClassLoaderContext is a special shared library.
+12-18 15:28:01.418 I/app_process( 3052): The ClassLoaderContext is a special shared library.
+12-18 15:28:01.423 W/app_process( 3052): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:28:01.424 D/AndroidRuntime( 3052): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 15:28:01.427 V/UiAutomation( 3052): Init UiAutomation@fbc5480[id=13, flags=0]
+12-18 15:28:01.534 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:28:02.533 I/chatty  ( 2412): uid=10130(com.shater.parent) identical 1 line
+12-18 15:28:03.551 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493
+12-18 15:28:04.539 W/AccessibilityNodeInfoDumper( 3052): Fetch time: 1ms
+12-18 15:28:04.540 W/WindowManager(  505): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@57ef5b1
+12-18 15:28:04.540 V/UiAutomation( 3052): Init UiAutomation@fbc5480[id=-1, flags=0]
+12-18 15:28:04.542 D/AndroidRuntime( 3052): Shutting down VM
+12-18 15:28:04.553 I/ShKeyboard( 2412): frame: screenH=1280 visibleBottom=787 ime=493 last=493

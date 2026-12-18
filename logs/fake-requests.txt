@@ -1,0 +1,111 @@
+### fake server up on 8080
+=== GET /
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+=== GET /api/index.php?r=otp/verify
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-config
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-version&app=parent
+    H User-Agent: ShaterApp/v1.0.1 Â· 261 (Android; parent)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=ping
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Cache-Control: no-cache
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=ping
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Cache-Control: no-cache
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-version&app=parent
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-config
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-config
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/security-policy
+    H User-Agent: Dalvik/2.1.0 (Linux; U; Android 11; Android SDK built for x86_64 Build/RSR1.210722.013.A2)
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== GET /api/index.php?r=app-config
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+=== POST /api/index.php?r=otp/verify
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+    H Content-Length: 36
+    BODY b'{"code":"[REDACTED]","purpose":"signup"}'
+=== POST /api/index.php?r=otp/verify
+    H User-Agent: ShaterApp/1.55.3 (Android; parent)
+    H X-Shater-Key: [REDACTED]
+    H Content-Type: application/json; charset=utf-8
+    H Host: 10.0.2.2:8080
+    H Connection: Keep-Alive
+    H Accept-Encoding: gzip
+    H Content-Length: 36
+    BODY b'{"code":"[REDACTED]","purpose":"signup"}'
