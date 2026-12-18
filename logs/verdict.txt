@@ -1,0 +1,3 @@
+--- referral field before submit ---
+--- request bodies that reached the server ---
+VERDICT: a register request was sent and it carried no referral code
