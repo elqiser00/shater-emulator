@@ -1,0 +1,4 @@
+Performing Streamed Install
+adb: failed to install out/parent.apk: Failure [INSTALL_FAILED_OLDER_SDK: Failed parse during installPackageLI: /data/app/vmdl1383202077.tmp/base.apk (at Binary XML file line #11): Requires newer sdk version #26 (current version is #25)]
+
+package=
