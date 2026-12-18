@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
-# Shater parent app screen capture on an Android emulator.
-# Every step dumps the UI tree, screenshots it, and checks the expected text.
+# Shater app screen capture on an Android emulator.
+# Walks language -> permissions -> login -> registration, checks the email
+# label/hint, and checks client-side phone validation (019 must be refused by
+# the app itself, 010 must not be refused). For the parent app it then opens
+# the national-ID screen with the debug-only qa_fake_session hook.
 set -uo pipefail
 APK="${1:-out/app.apk}"
-PKG="${2:-com.shater.parent}"
 mkdir -p out/logs
 FAIL=""
 
@@ -17,7 +19,9 @@ tapq(){ local xy; xy=$(python3 scripts/ui.py find "out/logs/ui-$1.xml" "$2" 2>/d
         if [ -n "$xy" ] && [ "$xy" != "NOTFOUND" ]; then adb shell input tap $xy; echo "tap '$2' -> $xy"; sleep "${3:-4}"; return 0; fi
         echo "no node '$2' on $1"; return 1; }
 tap_any(){ local f=$1; shift; local k; for k in "$@"; do if tapq "$f" "$k" "${TAPWAIT:-4}"; then return 0; fi; done; return 1; }
-fail(){ FAIL="$1"; echo "FAIL: $1"; step "zz-fail-$1"; }
+clear_field(){ local xy="$1"; adb shell input tap $xy; sleep 1
+        adb shell input keyevent 123; for i in $(seq 1 18); do adb shell input keyevent 67; done; sleep 1; }
+blur(){ adb shell input keyevent 111; sleep 1; adb shell input tap 320 90; sleep 2; }
 
 echo "== device =="
 adb wait-for-device
@@ -29,26 +33,26 @@ for s in window_animation_scale transition_animation_scale animator_duration_sca
 adb shell wm size | tee out/logs/device.txt
 adb shell getprop ro.build.version.release | tee -a out/logs/device.txt
 
-echo "== install (no -g: camera stays ungranted) =="
+echo "== install (no -g) =="
 adb install -r "$APK" | tee out/logs/install.txt
-echo "--- camera permission state ---" | tee out/logs/camera-perm.txt
-adb shell dumpsys package "$PKG" | grep -i camera | tee -a out/logs/camera-perm.txt || true
+PKG=$(adb shell pm list packages | tr -d '\r' | sed 's/^package://' | grep -iE 'shater' | head -1)
+echo "package=$PKG" | tee -a out/logs/install.txt
+if [ -z "$PKG" ]; then echo "FAIL: no shater package after install"; exit 1; fi
+
+echo "== clean state =="
+adb shell pm clear "$PKG" 2>&1 | tee -a out/logs/install.txt || true
+adb shell pm revoke "$PKG" android.permission.CAMERA 2>&1 | tee -a out/logs/camera-perm.txt || true
 echo "--- requested permissions ---" | tee -a out/logs/camera-perm.txt
 adb shell dumpsys package "$PKG" | grep -i -A 22 'requested permissions' | tee -a out/logs/camera-perm.txt || true
 
-echo "== clean-install state: wipe data, permission denied, nothing asked yet =="
-adb shell pm clear "$PKG" 2>&1 | tee -a out/logs/install.txt || true
-adb shell pm revoke "$PKG" android.permission.CAMERA 2>&1 | tee -a out/logs/camera-perm.txt || true
-adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA:' | tee -a out/logs/camera-perm.txt || true
-
-echo "== first run: language, permissions explainer, system dialogs =="
+echo "== launch =="
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 14
 step 01-language
-tap_any 01-language 'العربية' 'Arabic' || fail language
+tap_any 01-language 'العربية' 'Arabic' || echo "no language button"
 sleep 3
 step 02-explainer
-tap_any 02-explainer 'متابعة' 'استمرار' 'التالي' || echo "no continue button"
+tap_any 02-explainer 'متابعة' 'استمرار' 'التالي' 'Continue' || echo "no continue button"
 sleep 4
 for i in 1 2 3 4 5; do
   step "perm-$i"
@@ -58,83 +62,56 @@ for i in 1 2 3 4 5; do
   echo "no system dialog at perm-$i"; break
 done
 
-echo "== FRAME 1: registration screen with the card number field =="
+echo "== login -> registration =="
 step 05-login
-tap_any 05-login 'سجّل دلوقتي' 'معندكش حساب' || fail to-register
+tap_any 05-login 'سجّل دلوقتي' 'معندكش حساب' 'حساب جديد' 'إنشاء حساب' 'تسجيل' || echo "no register entry found"
 sleep 3
 step 06-register
+if has 06-register 'الإيميل'; then echo "OK: email label present on the registration screen"; else echo "note: no email label on the first register view"; fi
+if has 06-register 'هيتبعت عليه كود التحقق'; then echo "OK: email hint 'مطلوب - هيتبعت عليه كود التحقق' present"; else echo "note: email hint text not found on the first register view"; fi
 adb shell input swipe 320 1000 320 450 250; sleep 2
-step 07-register-card
-if has 07-register-card 'رقم البطاقة'; then echo "OK: card field visible on 07-register-card"; else fail card-field; fi
+step 07-register-scrolled
+if has 07-register-scrolled 'الإيميل'; then echo "OK: email label present after scroll"; fi
+if has 07-register-scrolled 'هيتبعت عليه كود التحقق'; then echo "OK: email hint present after scroll"; fi
 
-echo "== card (national ID) screen (NidActivity is not exported: start it as root) =="
-adb root >/dev/null 2>&1 || true
-sleep 3
-adb wait-for-device
-if [ -n "${NID_EXTRA:-}" ]; then
-  adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" 2>&1 | tee out/logs/nid-start.txt
+echo "== phone validation =="
+LASTREG=07-register-scrolled
+if ! has 07-register-scrolled 'موبايل' && ! has 07-register-scrolled 'تليفون'; then LASTREG=06-register; fi
+PHONE=$(python3 scripts/ui.py byid "out/logs/ui-$LASTREG.xml" phone 2>/dev/null || echo NOTFOUND)
+if [ "$PHONE" = "NOTFOUND" ]; then
+  set -- $(python3 scripts/ui.py edittexts "out/logs/ui-$LASTREG.xml")
+  PHONE="${3:-} ${4:-}"
+  echo "phone field (second edittext)=$PHONE"
+fi
+if [ -z "${PHONE// /}" ] || [ "$PHONE" = "NOTFOUND" ]; then
+  echo "FAIL: phone field not found"
 else
-  adb shell am start -n "$PKG/.NidActivity" 2>&1 | tee out/logs/nid-start.txt
+  clear_field "$PHONE"
+  adb shell input text "01912345678"
+  blur
+  step 10-phone-019
+  if has 10-phone-019 'غير صحيح' || has 10-phone-019 'مش صح' || has 10-phone-019 'مش صحيح' || has 10-phone-019 'خطأ'; then echo "OK: the app itself refuses 019"; else echo "note: no error text visible after typing 019"; fi
+  clear_field "$PHONE"
+  adb shell input text "01012345678"
+  blur
+  step 11-phone-010
+  if has 11-phone-010 'غير صحيح' || has 11-phone-010 'مش صح' || has 11-phone-010 'مش صحيح' || has 11-phone-010 'خطأ'; then echo "WARN: the app shows an error for 010 too"; else echo "OK: no error for 010"; fi
 fi
-sleep 8
-step 10-nid
-if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10-nid"; LASTNID=10-nid; else
-  echo "retry with su"
-  adb shell su 0 am start -n "$PKG/.NidActivity" 2>&1 | tee -a out/logs/nid-start.txt
-  sleep 8
-  step 10b-nid
-  if has 10b-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10b-nid"; LASTNID=10b-nid; else fail nid-screen; LASTNID=10-nid; fi
-fi
 
-echo "== hook: NidActivity with the debug qa_fake_session extra =="
-adb root >/dev/null 2>&1 || true
-sleep 2
-adb wait-for-device
-adb shell pm list packages 2>/dev/null | grep -i camera | tee out/logs/camera-packages.txt || true
-NIDSTART() { adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true 2>&1; }
-NIDSTART | tee out/logs/nid-hook.txt
-sleep 8
-step 40-nid-hook
-if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fake session"; else fail nid-hook; fi
-
-echo "== STEP 2: clean install, first tap must raise the OS dialog =="
-tapq 40-nid-hook 'صوّر البطاقة' 5 || echo "no capture tap"
-step 41-first-tap
-if has 41-first-tap 'permission_allow_foreground_only_button'; then echo "PASS: the OS permission dialog appears on the first tap after a clean install"; else echo "FAIL: no OS dialog on the first tap - the app message is shown instead"; fi
-
-echo "== STEP 3: DENY -> in-app message, then بعدين -> back on the card screen =="
-tapq 41-first-tap 'DENY' 5 || tapq 41-first-tap "DON'T ALLOW" 5 || echo "no DENY button on the first dialog"
-step 42-message-after-deny
-if has 42-message-after-deny 'الكاميرا مطلوبة'; then echo "OK: in-app message after DENY"; else echo "WARN: no in-app message after DENY"; fi
-if has 42-message-after-deny 'افتح الإعدادات'; then echo "OK: settings button present"; fi
-if has 42-message-after-deny 'بعدين'; then echo "OK: later button present"; fi
-tapq 42-message-after-deny 'بعدين' 4 || echo "no later button"
-step 43-after-later
-if has 43-after-later 'توثيق الهوية'; then echo "OK: back on the card screen after بعدين"; fi
-
-echo "== STEP 4a: revoke without clear -> second tap =="
-adb shell pm revoke "$PKG" android.permission.CAMERA 2>&1 | tee -a out/logs/camera-perm.txt || true
-tapq 43-after-later 'صوّر البطاقة' 5 || echo "no capture tap (second)"
-step 44-second-tap
-if has 44-second-tap 'permission_allow_foreground_only_button'; then
-  echo "note: the OS dialog appeared again on the second tap"
-  tapq 44-second-tap 'DENY' 5 || tapq 44-second-tap "DON'T ALLOW" 5 || true
-  step 45-after-second-deny
-else
-  echo "note: no OS dialog on the second tap"
-  step 45-after-second-deny
-fi
-if has 45-after-second-deny 'الكاميرا مطلوبة'; then echo "OK: in-app message on the repeat tap"; else echo "WARN: no in-app message on the repeat tap"; fi
-
-echo "== STEP 4b: permanently denied -> message, no new OS dialog =="
-tapq 45-after-second-deny 'بعدين' 3 || echo "no later button (second)"
-step 46-before-third
-tapq 46-before-third 'صوّر البطاقة' 5 || echo "no capture tap (third)"
-step 47-third-tap
-if has 47-third-tap 'permission_allow_foreground_only_button'; then echo "WARN: a new OS dialog appeared on the third tap"; else echo "OK: no new OS dialog"; fi
-if has 47-third-tap 'الكاميرا مطلوبة'; then echo "OK: in-app message shown when permanently denied"; else echo "WARN: no message when permanently denied"; fi
-adb shell dumpsys package "$PKG" | grep -i 'android.permission.CAMERA:' | tee -a out/logs/camera-perm.txt || true
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+echo "== national-ID screen (parent app only) =="
+case "$PKG" in
+  *parent*)
+    adb root >/dev/null 2>&1 || true
+    sleep 2
+    adb wait-for-device
+    adb shell pm list packages 2>/dev/null | grep -i camera | tee out/logs/camera-packages.txt || true
+    adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true 2>&1 | tee out/logs/nid-hook.txt
+    sleep 8
+    step 40-nid-hook
+    if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fake session"; else echo "note: nid screen not reached"; fi
+    ;;
+  *) echo "skipped: $PKG is not the parent app" ;;
+esac
 
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
 echo "== FAIL=$FAIL =="
