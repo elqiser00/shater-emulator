@@ -1,0 +1,53 @@
+ShOtp lines:
+12-18 14:36:02.101 I/ShOtp   ( 2426): verify tapped, digits=6
+== screen state: 45-after-verify ==
+focus:   mCurrentFocus=Window{c8528e8 u0 com.shater.teacher/com.shater.teacher.OtpActivity}
+--- id/error ---
+<node index="4" text="مفيش اتصال بالسيرفر" resource-id="com.shater.teacher:id/error" class="android.widget.TextView" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[219,332][420,368]" />
+--- invalid/code msg ---
+NONE
+NONE
+NONE
+NONE
+--- full screen ---
+(189, 0, 450, 54)	TextView	click=false	scroll=false		'أدخل كود التفعيل'	''
+(202, 74, 437, 110)	TextView	click=false	scroll=false	com.shater.teacher:id/sub	'بعّتنا كود من ٦ أرقام على '	''
+(489, 150, 592, 184)	TextView	click=false	scroll=false		'كود التحقق'	''
+(48, 196, 592, 316)	EditText	click=true	scroll=false	com.shater.teacher:id/code	'123456'	'كود التحقق'
+(515, 196, 592, 316)	TextView	click=false	scroll=false		'١'	''
+(422, 196, 499, 316)	TextView	click=false	scroll=false		'٢'	''
+(329, 196, 406, 316)	TextView	click=false	scroll=false		'٣'	''
+(236, 196, 313, 316)	TextView	click=false	scroll=false		'٤'	''
+(142, 196, 220, 316)	TextView	click=false	scroll=false		'٥'	''
+(48, 196, 126, 316)	TextView	click=false	scroll=false		'٦'	''
+(219, 332, 420, 368)	TextView	click=false	scroll=false	com.shater.teacher:id/error	'مفيش اتصال بالسيرفر'	''
+(48, 396, 592, 492)	Button	click=true	scroll=false	com.shater.teacher:id/verify	'تأكيد'	''
+(166, 500, 473, 596)	Button	click=true	scroll=false	com.shater.teacher:id/resend	'إعادة الإرسال بعد ٢٩ ثانية'	''
+(232, 596, 408, 692)	Button	click=true	scroll=false	com.shater.teacher:id/editEmail	'عدّل الإيميل'	''
+ShOtp lines after the second tap:
+12-18 14:36:02.101 I/ShOtp   ( 2426): verify tapped, digits=6
+12-18 14:36:12.247 I/ShOtp   ( 2426): verify tapped, digits=6
+== screen state: 47-after-second ==
+focus:   mCurrentFocus=Window{c8528e8 u0 com.shater.teacher/com.shater.teacher.OtpActivity}
+--- id/error ---
+<node index="4" text="مفيش اتصال بالسيرفر" resource-id="com.shater.teacher:id/error" class="android.widget.TextView" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[219,332][420,368]" />
+--- invalid/code msg ---
+NONE
+NONE
+NONE
+NONE
+--- full screen ---
+(189, 0, 450, 54)	TextView	click=false	scroll=false		'أدخل كود التفعيل'	''
+(202, 74, 437, 110)	TextView	click=false	scroll=false	com.shater.teacher:id/sub	'بعّتنا كود من ٦ أرقام على '	''
+(489, 150, 592, 184)	TextView	click=false	scroll=false		'كود التحقق'	''
+(48, 196, 592, 316)	EditText	click=true	scroll=false	com.shater.teacher:id/code	'123456'	'كود التحقق'
+(515, 196, 592, 316)	TextView	click=false	scroll=false		'١'	''
+(422, 196, 499, 316)	TextView	click=false	scroll=false		'٢'	''
+(329, 196, 406, 316)	TextView	click=false	scroll=false		'٣'	''
+(236, 196, 313, 316)	TextView	click=false	scroll=false		'٤'	''
+(142, 196, 220, 316)	TextView	click=false	scroll=false		'٥'	''
+(48, 196, 126, 316)	TextView	click=false	scroll=false		'٦'	''
+(219, 332, 420, 368)	TextView	click=false	scroll=false	com.shater.teacher:id/error	'مفيش اتصال بالسيرفر'	''
+(48, 396, 592, 492)	Button	click=true	scroll=false	com.shater.teacher:id/verify	'تأكيد'	''
+(168, 500, 472, 596)	Button	click=true	scroll=false	com.shater.teacher:id/resend	'إعادة الإرسال بعد ١٩ ثانية'	''
+(232, 596, 408, 692)	Button	click=true	scroll=false	com.shater.teacher:id/editEmail	'عدّل الإيميل'	''

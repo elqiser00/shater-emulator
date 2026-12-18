@@ -1,0 +1,10 @@
+== 40-otp ==
+focus:   mCurrentFocus=Window{c8528e8 u0 com.shater.teacher/com.shater.teacher.OtpActivity}
+ime: mInputShown=false
+--- verify ---
+<node index="4" text="تأكيد" resource-id="com.shater.teacher:id/verify" class="android.widget.Button" package="com.shater.teacher" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[48,664][592,760]" />
+--- code ---
+<node index="0" text="" resource-id="com.shater.teacher:id/code" class="android.widget.EditText" package="com.shater.teacher" content-desc="كود التحقق" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[48,516][592,636]" />
+verify center: 320 392
+tapped verify at 320 392
+tapped verify again at 320 444

@@ -1,0 +1,2 @@
+VERDICT: the app shows an invalid-code message to the user
+1

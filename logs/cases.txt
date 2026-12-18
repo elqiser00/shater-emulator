@@ -1,0 +1,16 @@
+CASE k1 LAUNCH focus=  mCurrentFocus=Window{bbda5c0 u0 com.shater.parent/com.shater.parent.LanguageActivity}
+CASE k1 BEFORE_REGISTER focus=  mCurrentFocus=Window{c47fcae u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k1 AFTER_REGISTER focus=  mCurrentFocus=Window{84910a0 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k1 FORM_OK (name field present) focus=  mCurrentFocus=Window{84910a0 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k2 LAUNCH focus=  mCurrentFocus=Window{6808997 u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k2 BEFORE_REGISTER focus=  mCurrentFocus=Window{6808997 u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k2 AFTER_REGISTER focus=  mCurrentFocus=Window{757c40c u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k2 FORM_OK (name field present) focus=  mCurrentFocus=Window{757c40c u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k3 LAUNCH focus=  mCurrentFocus=Window{6ab18c7 u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k3 BEFORE_REGISTER focus=  mCurrentFocus=Window{6ab18c7 u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k3 AFTER_REGISTER focus=  mCurrentFocus=Window{8789638 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k3 FORM_OK (name field present) focus=  mCurrentFocus=Window{8789638 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k4 LAUNCH focus=  mCurrentFocus=Window{2d9d22d u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k4 BEFORE_REGISTER focus=  mCurrentFocus=Window{2d9d22d u0 com.shater.parent/com.shater.parent.LoginActivity}
+CASE k4 AFTER_REGISTER focus=  mCurrentFocus=Window{244cd46 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+CASE k4 FORM_OK (name field present) focus=  mCurrentFocus=Window{244cd46 u0 com.shater.parent/com.shater.parent.RegisterActivity}

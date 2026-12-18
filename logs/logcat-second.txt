@@ -1,0 +1,125 @@
+--------- beginning of system
+12-18 14:35:59.589 D/ConnectivityService(  507): handleLingerComplete for [100 CELLULAR]
+--------- beginning of main
+12-18 14:36:00.001 D/KeyguardClockSwitch(  708): Updating clock: 236
+12-18 14:36:00.014 D/KeyguardClockSwitch(  708): Updating clock: 236
+12-18 14:36:01.508 W/AccessibilityNodeInfoDumper( 2556): Fetch time: 2ms
+12-18 14:36:01.508 W/WindowManager(  507): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@41582e4
+12-18 14:36:01.509 V/UiAutomation( 2556): Init UiAutomation@4d570c3[id=-1, flags=0]
+12-18 14:36:01.512 D/AndroidRuntime( 2556): Shutting down VM
+12-18 14:36:02.038 D/AndroidRuntime( 2574): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:36:02.039 I/AndroidRuntime( 2574): Using default boot image
+12-18 14:36:02.039 I/AndroidRuntime( 2574): Leaving lock profiling enabled
+12-18 14:36:02.040 I/app_process( 2574): Core platform API reporting enabled, enforcing=false
+12-18 14:36:02.074 D/app_process( 2574): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:36:02.074 D/app_process( 2574): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:36:02.076 W/app_process( 2574): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:36:02.076 I/app_process( 2574): The ClassLoaderContext is a special shared library.
+12-18 14:36:02.082 W/app_process( 2574): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:36:02.084 D/AndroidRuntime( 2574): Calling main entry com.android.commands.input.Input
+12-18 14:36:02.089 D/AndroidRuntime( 2574): Shutting down VM
+12-18 14:36:02.101 I/ShOtp   ( 2426): verify tapped, digits=6
+12-18 14:36:02.107 W/AudioFlinger(  358): createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+12-18 14:36:02.107 D/AF::TrackHandle(  358): OpPlayAudio: track:55 usage:13 not muted
+12-18 14:36:02.108 D/AudioTrack(  507): createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST denied by server; frameCount 0 -> 4512
+12-18 14:36:02.111 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:02.111 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:02.159 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:02.161 E/FMQ     (  288): grantorIdx must be less than 3
+12-18 14:36:02.161 E/FMQ     (  288): grantorIdx must be less than 3
+12-18 14:36:02.163 E/FMQ     (  358): grantorIdx must be less than 3
+12-18 14:36:02.163 E/FMQ     (  358): grantorIdx must be less than 3
+12-18 14:36:02.297 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:02.484 W/ShHttp  ( 2426): route=otp/verify code=404 body=<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>
+12-18 14:36:03.153 D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fedd1000 0x3ff0f1000]
+12-18 14:36:03.162 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:36:03.162 I/Gralloc4( 2595): mapper 4.x is not supported
+12-18 14:36:03.165 D/HostConnection( 2595): createUnique: call
+12-18 14:36:03.166 D/HostConnection( 2595): HostConnection::get() New Host Connection established 0x7f4831f35fd0, tid 2595
+12-18 14:36:03.166 D/goldfish-address-space( 2595): allocate: Ask for block of size 0x100
+12-18 14:36:03.166 D/goldfish-address-space( 2595): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:36:03.174 D/HostConnection( 2595): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:36:04.673 D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fedd1000 0x3ff0f1000]
+12-18 14:36:04.681 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:36:04.681 I/Gralloc4( 2599): mapper 4.x is not supported
+12-18 14:36:04.685 D/HostConnection( 2599): createUnique: call
+12-18 14:36:04.685 D/HostConnection( 2599): HostConnection::get() New Host Connection established 0x7043f1047f10, tid 2599
+12-18 14:36:04.686 D/goldfish-address-space( 2599): allocate: Ask for block of size 0x100
+12-18 14:36:04.686 D/goldfish-address-space( 2599): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:36:04.694 D/HostConnection( 2599): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:36:05.263 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:07.791 D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fedd1000 0x3ff0f1000]
+12-18 14:36:07.799 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:36:07.799 I/Gralloc4( 2603): mapper 4.x is not supported
+12-18 14:36:07.803 D/HostConnection( 2603): createUnique: call
+12-18 14:36:07.803 D/HostConnection( 2603): HostConnection::get() New Host Connection established 0x72282bbc46d0, tid 2603
+12-18 14:36:07.803 D/goldfish-address-space( 2603): allocate: Ask for block of size 0x100
+12-18 14:36:07.804 D/goldfish-address-space( 2603): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:36:07.811 D/HostConnection( 2603): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:36:07.912 D/AndroidRuntime( 2605): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:36:07.913 I/AndroidRuntime( 2605): Using default boot image
+12-18 14:36:07.913 I/AndroidRuntime( 2605): Leaving lock profiling enabled
+12-18 14:36:07.914 I/app_process( 2605): Core platform API reporting enabled, enforcing=false
+12-18 14:36:07.947 D/app_process( 2605): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:36:07.947 D/app_process( 2605): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:36:07.949 W/app_process( 2605): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:36:07.950 I/app_process( 2605): The ClassLoaderContext is a special shared library.
+12-18 14:36:07.950 I/app_process( 2605): The ClassLoaderContext is a special shared library.
+12-18 14:36:07.956 W/app_process( 2605): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:36:07.958 D/AndroidRuntime( 2605): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:36:07.966 V/UiAutomation( 2605): Init UiAutomation@1d21346[id=3, flags=0]
+12-18 14:36:11.528 W/AccessibilityNodeInfoDumper( 2605): Fetch time: 1ms
+12-18 14:36:11.529 W/WindowManager(  507): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@6f4437b
+12-18 14:36:11.529 V/UiAutomation( 2605): Init UiAutomation@1d21346[id=-1, flags=0]
+12-18 14:36:11.536 D/AndroidRuntime( 2605): Shutting down VM
+--------- beginning of kernel
+12-18 14:36:12.203 D/logd    (    0): logdr: UID=0 GID=0 PID=2622 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-18 14:36:12.186 D/AndroidRuntime( 2628): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:36:12.187 I/AndroidRuntime( 2628): Using default boot image
+12-18 14:36:12.187 I/AndroidRuntime( 2628): Leaving lock profiling enabled
+12-18 14:36:12.188 I/app_process( 2628): Core platform API reporting enabled, enforcing=false
+12-18 14:36:12.222 D/app_process( 2628): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:36:12.222 D/app_process( 2628): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:36:12.224 W/app_process( 2628): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:36:12.225 I/app_process( 2628): The ClassLoaderContext is a special shared library.
+12-18 14:36:12.231 W/app_process( 2628): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:36:12.233 D/AndroidRuntime( 2628): Calling main entry com.android.commands.input.Input
+12-18 14:36:12.238 D/AndroidRuntime( 2628): Shutting down VM
+12-18 14:36:12.247 I/ShOtp   ( 2426): verify tapped, digits=6
+12-18 14:36:12.255 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:12.255 I/chatty  (  507): uid=1000(system) Binder:507_5 identical 1 line
+12-18 14:36:12.255 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:12.340 W/ShHttp  ( 2426): route=otp/verify code=404 body=<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL was not found on this server.</p></body></html>
+12-18 14:36:12.388 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:13.690 D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fedd1000 0x3ff0f1000]
+12-18 14:36:13.696 I/hwservicemanager(  160): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 14:36:13.697 I/Gralloc4( 2646): mapper 4.x is not supported
+12-18 14:36:13.701 D/HostConnection( 2646): createUnique: call
+12-18 14:36:13.701 D/HostConnection( 2646): HostConnection::get() New Host Connection established 0x7ec5f49b2b10, tid 2646
+12-18 14:36:13.701 D/goldfish-address-space( 2646): allocate: Ask for block of size 0x100
+12-18 14:36:13.702 D/goldfish-address-space( 2646): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 14:36:13.710 D/HostConnection( 2646): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 14:36:14.998 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-18 14:36:15.354 I/system_server(  507): oneway function results will be dropped but finished with status OK and parcel size 4
+12-18 14:36:16.178 E/wifi_forwarder(  484): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-18 14:36:16.178 E/wifi_forwarder(  484): RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-18 14:36:16.209 E/netmgr  (  465): qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-18 14:36:16.210 E/netmgr  (  465): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-18 14:36:16.813 D/AndroidRuntime( 2649): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 14:36:16.814 I/AndroidRuntime( 2649): Using default boot image
+12-18 14:36:16.814 I/AndroidRuntime( 2649): Leaving lock profiling enabled
+12-18 14:36:16.815 I/app_process( 2649): Core platform API reporting enabled, enforcing=false
+12-18 14:36:16.848 D/app_process( 2649): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 14:36:16.848 D/app_process( 2649): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 14:36:16.850 W/app_process( 2649): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 14:36:16.851 I/app_process( 2649): The ClassLoaderContext is a special shared library.
+12-18 14:36:16.851 I/app_process( 2649): The ClassLoaderContext is a special shared library.
+12-18 14:36:16.857 W/app_process( 2649): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 14:36:16.859 D/AndroidRuntime( 2649): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 14:36:16.868 V/UiAutomation( 2649): Init UiAutomation@98980f7[id=4, flags=0]
+12-18 14:36:19.381 W/.shater.teache( 2426): Checksum mismatch for dex base.apk
+12-18 14:36:19.381 W/.shater.teache( 2426): Could not add methods to the existing profiler. Clearing the profile data.
+12-18 14:36:21.531 W/AccessibilityNodeInfoDumper( 2649): Fetch time: 6ms
+12-18 14:36:21.536 W/WindowManager(  507): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@495bf4f
+12-18 14:36:21.536 V/UiAutomation( 2649): Init UiAutomation@98980f7[id=-1, flags=0]
+12-18 14:36:21.539 D/AndroidRuntime( 2649): Shutting down VM

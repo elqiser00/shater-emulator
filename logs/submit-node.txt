@@ -1,0 +1,24 @@
+== submit on k1-c ==
+focus:   mCurrentFocus=Window{84910a0 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+ime: mInputShown=false
+--- button node ---
+<node index="16" text="إنشاء الحساب" resource-id="com.shater.parent:id/register" class="android.widget.Button" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[147,956][493,1052]" />
+focus after submit:   mCurrentFocus=Window{84910a0 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+== submit on k2-c ==
+focus:   mCurrentFocus=Window{757c40c u0 com.shater.parent/com.shater.parent.RegisterActivity}
+ime: mInputShown=false
+--- button node ---
+<node index="16" text="إنشاء الحساب" resource-id="com.shater.parent:id/register" class="android.widget.Button" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[147,956][493,1052]" />
+focus after submit:   mCurrentFocus=Window{757c40c u0 com.shater.parent/com.shater.parent.RegisterActivity}
+== submit on k3-c ==
+focus:   mCurrentFocus=Window{8789638 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+ime: mInputShown=false
+--- button node ---
+<node index="16" text="إنشاء الحساب" resource-id="com.shater.parent:id/register" class="android.widget.Button" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[147,956][493,1052]" />
+focus after submit:   mCurrentFocus=Window{8789638 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+== submit on k4-c ==
+focus:   mCurrentFocus=Window{244cd46 u0 com.shater.parent/com.shater.parent.RegisterActivity}
+ime: mInputShown=false
+--- button node ---
+<node index="16" text="إنشاء الحساب" resource-id="com.shater.parent:id/register" class="android.widget.Button" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[147,956][493,1052]" />
+focus after submit:   mCurrentFocus=Window{244cd46 u0 com.shater.parent/com.shater.parent.RegisterActivity}
