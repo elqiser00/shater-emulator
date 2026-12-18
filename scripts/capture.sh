@@ -81,28 +81,40 @@ if has 10-nid 'صوّر البطاقة'; then echo "OK: capture button present o
   if has 10b-nid 'صوّر البطاقة'; then echo "OK: capture button present on 10b-nid"; LASTNID=10b-nid; else fail nid-screen; LASTNID=10-nid; fi
 fi
 
-echo "== FRAME 3: camera permission denied (permanently, no system dialog) =="
-adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-adb shell pm set-permission-flags "$PKG" android.permission.CAMERA user-set user-fixed 2>&1 | tee -a out/logs/camera-perm.txt || true
-if [ -n "${NID_EXTRA:-}" ]; then adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" >/dev/null 2>&1; else adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1; fi
-sleep 6
-step 20-nid-denied
-tapq 20-nid-denied 'صوّر البطاقة' 1 || echo "no capture tap (denied)"
-shot 21-denied-immediate
-sleep 3
-step 22-denied-state
+echo "== hook: NidActivity with the debug qa_fake_session extra =="
+adb root >/dev/null 2>&1 || true
+sleep 2
+adb wait-for-device
+adb shell pm list packages 2>/dev/null | grep -i camera | tee out/logs/camera-packages.txt || true
 
-echo "== FRAME 2: camera open (permission granted) =="
+echo "== FRAME 2: camera open (permission granted, fake session) =="
 adb shell pm grant "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
-if [ -n "${NID_EXTRA:-}" ]; then adb shell am start -n "$PKG/.NidActivity" --es "${NID_EXTRA%%=*}" "${NID_EXTRA#*=}" >/dev/null 2>&1; else adb shell am start -n "$PKG/.NidActivity" >/dev/null 2>&1; fi
-sleep 6
-step 30-nid-granted
-tapq 30-nid-granted 'صوّر البطاقة' 2 || echo "no capture tap (granted)"
-shot 31-camera-open
+adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true 2>&1 | tee out/logs/nid-hook.txt
+sleep 8
+step 40-nid-hook
+if has 40-nid-hook 'صوّر البطاقة'; then echo "OK: nid screen with fake session"; else fail nid-hook; fi
+tapq 40-nid-hook 'صوّر البطاقة' 5 || echo "no capture tap"
+shot 41-camera-open
 adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
-sleep 3
-step 32-after-camera
-adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tee -a out/logs/install.txt || true
+sleep 2
+step 42-camera-open-ui
+adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
+echo "-- back out of the camera --"
+adb shell input keyevent 4 || true
+sleep 4
+step 43-back-to-nid
+
+echo "== FRAME 3: permission denied (fake session) =="
+adb shell pm revoke "$PKG" android.permission.CAMERA >/dev/null 2>&1 || true
+adb shell am start -n "$PKG/.NidActivity" --ez qa_fake_session true >/dev/null 2>&1
+sleep 7
+step 44-nid-for-deny
+tapq 44-nid-for-deny 'صوّر البطاقة' 4 || echo "no capture tap (deny path)"
+step 45-permission-dialog
+tapq 45-permission-dialog 'DENY' 4 || tapq 45-permission-dialog "DON'T ALLOW" 4 || echo "no DENY button"
+step 46-denied-state
+if has 46-denied-state 'منتقي' || has 46-denied-state 'المعرض' || has 46-denied-state 'معرض'; then echo "WARN: gallery/picker text present after denial"; else echo "OK: no gallery/picker text after denial"; fi
+adb shell dumpsys package "$PKG" | grep -i -A2 camera | tee -a out/logs/camera-perm.txt || true
 
 adb logcat -d -t 1200 > out/logs/logcat.txt || true
 echo "== FAIL=$FAIL =="
