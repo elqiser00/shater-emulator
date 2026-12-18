@@ -1,0 +1,5 @@
+1) after typing six digits: error_node=absent
+2) after one tap with a refused code: error_text=[الكود غير صحيح]
+3) after deleting one digit: error_node=absent / after the new digit: error_node=absent
+4) double tap: 1 otp/verify request(s)
+5) five digits and a tap: error_text=[اكتب الكود المكوّن من ٦ أرقام], 0 request(s)

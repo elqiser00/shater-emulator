@@ -1,0 +1,4 @@
+== check 2 ==
+error_text=[الكود غير صحيح]
+code=[123456]
+otp/verify POSTs: 1, before the tap: 0

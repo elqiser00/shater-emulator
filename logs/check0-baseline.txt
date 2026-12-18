@@ -1,0 +1,10 @@
+== baseline ==
+error_node=absent
+code=[]
+(161, 317, 478, 387)	TextView	click=false	scroll=false		'أدخل كود التفعيل'	''
+(48, 387, 592, 431)	TextView	click=false	scroll=false	com.shater.parent:id/sub	'بعّتنا كود من ٦ أرقام على '	''
+(48, 667, 592, 763)	Button	click=true	scroll=false	com.shater.parent:id/verify	'تأكيد'	''
+(143, 771, 496, 867)	Button	click=true	scroll=false	com.shater.parent:id/resend	'إعادة الإرسال بعد ٤٦ ثانية'	''
+(322, 867, 509, 963)	Button	click=true	scroll=false	com.shater.parent:id/editEmail	'عدّل الإيميل'	''
+(130, 867, 306, 963)	Button	click=true	scroll=false	com.shater.parent:id/exitOtp	'خروج'	''
+code field: 320 487 / verify: 320 715

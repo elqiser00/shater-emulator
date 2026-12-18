@@ -1,0 +1,7 @@
+== check 3 (right after the delete, before typing the new digit) ==
+error_node=absent
+code=[12345]
+== check 3 (after typing the new digit) ==
+error_node=absent
+code=[changed, see dump]
+otp/verify POSTs: 1
