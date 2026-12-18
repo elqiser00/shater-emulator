@@ -1,0 +1,8 @@
+--- name field after typing ---
+<node index="2" text="QA" resource-id="com.shater.parent:id/name" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[84,520][556,628]" />
+--- name field after typing ---
+<node index="2" text="QA" resource-id="com.shater.parent:id/name" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[84,520][556,628]" />
+--- name field after typing ---
+<node index="2" text="QA" resource-id="com.shater.parent:id/name" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[84,520][556,628]" />
+--- name field after typing ---
+<node index="2" text="QA" resource-id="com.shater.parent:id/name" class="android.widget.EditText" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="true" password="false" selected="false" bounds="[84,520][556,628]" />
