@@ -1,0 +1,4 @@
+(96, 424, 544, 574)	TextView	click=false	scroll=false	com.android.permissioncontroller:id/permission_message	'Allow \u200e\u202bالشاطر لولي الأمر\u202c\u200e to access this device’s location?'	''
+(48, 624, 592, 736)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_foreground_only_button	'WHILE USING THE APP'	''
+(48, 738, 592, 850)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_one_time_button	'ONLY THIS TIME'	''
+(48, 852, 592, 964)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_deny_button	'DENY'	''

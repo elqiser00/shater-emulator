@@ -1,0 +1,14 @@
+=== check 3: card number field ===
+NONE
+NONE
+=== check 4: referral code field ===
+NONE
+NONE
+=== whole scrolled screen ===
+(56, 443, 584, 502)	TextView	click=false	scroll=false		'السيرفر عليه ضغط دلوقتي'	''
+(56, 502, 584, 644)	TextView	click=false	scroll=false		'الخدمة مش متاحة للحظة. جرّب تاني بعد شوية.'	''
+(56, 644, 584, 740)	Button	click=true	scroll=false		'حاول تاني'	''
+(56, 740, 584, 836)	Button	click=true	scroll=false		'كمّل'	''
+---
+CHECK 3: the card field was not on screen
+CHECK 4: the referral field was not on screen

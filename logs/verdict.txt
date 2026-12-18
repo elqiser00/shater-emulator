@@ -1,0 +1,9 @@
+after tap 1 (code 123456): 1
+after a fast second tap, same code: 1
+after a different code (654321): 2
+CHECK 2: PASS - one request per code, and a new code still goes out
+CHECK 3: the card field was not on screen
+CHECK 4: the referral field was not on screen
+verify requests after tap 1: 1
+verify requests after the double tap: 1
+verify requests after a different code: 2

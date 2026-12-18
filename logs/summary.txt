@@ -1,0 +1,45 @@
+=== check 1: what the screen shows ===
+--- id/error ---
+<node index="0" text="الكود غير صحيح" resource-id="com.shater.parent:id/error" class="android.widget.TextView" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[48,559][592,636]" />
+--- Arabic wording present? ---
+<node index="0" text="الكود غير صحيح" resource-id="com.shater.parent:id/error" class="android.widget.TextView" package="com.shater.parent" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[48,559][592,636]" />
+--- raw code visible? ---
+NONE
+--- whole screen ---
+(161, 317, 478, 387)	TextView	click=false	scroll=false		'أدخل كود التفعيل'	''
+(48, 387, 592, 431)	TextView	click=false	scroll=false	com.shater.parent:id/sub	'بعّتنا كود من ٦ أرقام على '	''
+(48, 431, 592, 543)	EditText	click=true	scroll=false	com.shater.parent:id/code	'123456'	''
+(515, 431, 592, 543)	TextView	click=false	scroll=false		'١'	''
+(422, 431, 499, 543)	TextView	click=false	scroll=false		'٢'	''
+(329, 431, 406, 543)	TextView	click=false	scroll=false		'٣'	''
+(236, 431, 313, 543)	TextView	click=false	scroll=false		'٤'	''
+(142, 431, 220, 543)	TextView	click=false	scroll=false		'٥'	''
+(48, 431, 126, 543)	TextView	click=false	scroll=false		'٦'	''
+(48, 559, 592, 636)	TextView	click=false	scroll=false	com.shater.parent:id/error	'الكود غير صحيح'	''
+(48, 667, 592, 763)	Button	click=true	scroll=false	com.shater.parent:id/verify	'تأكيد'	''
+(144, 771, 495, 867)	Button	click=true	scroll=false	com.shater.parent:id/resend	'إعادة الإرسال بعد ٢٦ ثانية'	''
+(322, 867, 509, 963)	Button	click=true	scroll=false	com.shater.parent:id/editEmail	'عدّل الإيميل'	''
+(130, 867, 306, 963)	Button	click=true	scroll=false	com.shater.parent:id/exitOtp	'خروج'	''
+=== check 2: the latch ===
+after tap 1 (code 123456): 1
+after a fast second tap, same code: 1
+after a different code (654321): 2
+CHECK 2: PASS - one request per code, and a new code still goes out
+=== check 3: card number field ===
+NONE
+NONE
+=== check 4: referral code field ===
+NONE
+NONE
+=== whole scrolled screen ===
+(56, 443, 584, 502)	TextView	click=false	scroll=false		'السيرفر عليه ضغط دلوقتي'	''
+(56, 502, 584, 644)	TextView	click=false	scroll=false		'الخدمة مش متاحة للحظة. جرّب تاني بعد شوية.'	''
+(56, 644, 584, 740)	Button	click=true	scroll=false		'حاول تاني'	''
+(56, 740, 584, 836)	Button	click=true	scroll=false		'كمّل'	''
+---
+CHECK 3: the card field was not on screen
+CHECK 4: the referral field was not on screen
+verify requests after tap 1: 1
+verify requests after the double tap: 1
+verify requests after a different code: 2
+13
