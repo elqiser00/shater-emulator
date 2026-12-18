@@ -1,0 +1,4 @@
+(96, 425, 544, 573)	TextView	click=false	scroll=false	com.android.permissioncontroller:id/permission_message	'Allow Shater for Teachers to access this device’s location?'	''
+(48, 623, 592, 735)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_foreground_only_button	'WHILE USING THE APP'	''
+(48, 737, 592, 849)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_one_time_button	'ONLY THIS TIME'	''
+(48, 851, 592, 963)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_deny_button	'DENY'	''

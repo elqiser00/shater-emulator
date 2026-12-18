@@ -1,0 +1,5 @@
+(96, 329, 544, 443)	TextView	click=false	scroll=false		'الأذونات اللي التطبيق محتاجها'	''
+(96, 471, 544, 576)	TextView	click=false	scroll=false		'الموقع - عشان نظهرلك أقرب مدرسين ونحدد نقطة الالتقاء'	''
+(96, 596, 544, 701)	TextView	click=false	scroll=false		'الإشعارات - عشان توصلك حالة الطلب أول بأول'	''
+(96, 729, 544, 822)	TextView	click=false	scroll=false		'التطبيق هيشتغل حتى لو رفضت، بس بعض المميزات هتقل.'	''
+(200, 854, 439, 950)	Button	click=true	scroll=false	com.shater.teacher:id/go	'متابعة'	''

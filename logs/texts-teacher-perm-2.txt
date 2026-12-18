@@ -1,0 +1,4 @@
+(129, 334, 544, 399)	TextView	click=false	scroll=false	com.shater.teacher:id/alertTitle	'وصول الطلبات في وقتها'	''
+(48, 431, 592, 829)	TextView	click=false	scroll=false	android:id/message	'عشان توصلك الطلبات الجديدة فورًا حتى والتطبيق مقفول، محتاجين إذنين من النظام: ١- الظهور فوق التطبيقات: يخلي الطلب الجديد يبان فوق أي تطبيق مفتوح. ٢- استثناء توفير البطارية: يمنع النظام من تأخير التطبيق أو قفله في الخلفية. لو موبايلك شاومي أو هونر أو انفينيكس: فعّل كمان «التشغيل التلقائي» (Autostart) للشاطر من إعدادات التطبيق.'	''
+(374, 857, 544, 953)	Button	click=true	scroll=false	android:id/button3	'إذن البطارية'	''
+(96, 857, 224, 953)	Button	click=true	scroll=false	android:id/button2	'لاحقًا'	''

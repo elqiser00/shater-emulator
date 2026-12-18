@@ -1,0 +1,5 @@
+Performing Streamed Install
+Success
+package=com.shater.teacher
+    versionCode=137 minSdk=26 targetSdk=33
+    versionName=1.0.1

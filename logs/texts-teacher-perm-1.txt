@@ -1,0 +1,3 @@
+(96, 482, 544, 630)	TextView	click=false	scroll=false	com.android.permissioncontroller:id/permission_message	'Allow Shater for Teachers to make and manage phone calls?'	''
+(48, 680, 592, 792)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_allow_button	'ALLOW'	''
+(48, 794, 592, 906)	Button	click=true	scroll=false	com.android.permissioncontroller:id/permission_deny_button	'DENY'	''
