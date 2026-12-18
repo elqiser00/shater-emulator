@@ -1,0 +1,8 @@
+== 40-otp ==
+focus:   mCurrentFocus=Window{85199ef u0 com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}
+ime: mInputShown=false
+--- verify ---
+NONE
+--- code ---
+NONE
+verify center: NONE

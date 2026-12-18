@@ -1,0 +1,93 @@
+--------- beginning of system
+12-18 15:24:22.916 I/ActivityManager(  512): Killing 1683:com.android.calendar/u0a108 (adj 975): empty #17
+--------- beginning of main
+12-18 15:24:22.940 I/Zygote  (  282): Process 1683 exited due to signal 9 (Killed)
+12-18 15:24:22.957 I/libprocessgroup(  512): Successfully killed process cgroup uid 10108 pid 1683 in 40ms
+12-18 15:24:23.309 E/TaskPersister(  512): File error accessing recents directory (directory doesn't exist?).
+12-18 15:24:23.861 D/goldfish-address-space(  302): claimShared: Ask to claim region [0x3ff45d000 0x3ff77d000]
+12-18 15:24:23.868 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 15:24:23.868 I/Gralloc4( 2432): mapper 4.x is not supported
+12-18 15:24:23.872 D/HostConnection( 2432): createUnique: call
+12-18 15:24:23.872 D/HostConnection( 2432): HostConnection::get() New Host Connection established 0x74310d652790, tid 2432
+12-18 15:24:23.873 D/goldfish-address-space( 2432): allocate: Ask for block of size 0x100
+12-18 15:24:23.873 D/goldfish-address-space( 2432): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 15:24:23.883 D/HostConnection( 2432): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 15:24:23.974 D/AndroidRuntime( 2434): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:24:23.976 I/AndroidRuntime( 2434): Using default boot image
+12-18 15:24:23.976 I/AndroidRuntime( 2434): Leaving lock profiling enabled
+12-18 15:24:23.977 I/app_process( 2434): Core platform API reporting enabled, enforcing=false
+12-18 15:24:24.016 D/app_process( 2434): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:24:24.016 D/app_process( 2434): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:24:24.018 W/app_process( 2434): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:24:24.019 I/app_process( 2434): The ClassLoaderContext is a special shared library.
+12-18 15:24:24.019 I/app_process( 2434): The ClassLoaderContext is a special shared library.
+12-18 15:24:24.023 E/WifiHealthMonitor(  512):  Hit PackageManager exception
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:545)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:477)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:468)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at com.android.server.wifi.WifiHealthMonitor.access$200(WifiHealthMonitor.java:70)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:163)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:239)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.os.Looper.loop(Looper.java:223)
+12-18 15:24:24.023 E/WifiHealthMonitor(  512): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-18 15:24:24.027 W/app_process( 2434): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:24:24.029 D/AndroidRuntime( 2434): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 15:24:24.034 V/UiAutomation( 2434): Init UiAutomation@144d716[id=2, flags=0]
+12-18 15:24:24.051 D/goldfish-address-space(  302): claimShared: Ask to claim region [0x3ff45d000 0x3ff77d000]
+12-18 15:24:24.061 D/WifiNl80211Manager(  512): Scan result ready event
+12-18 15:24:24.061 D/WifiNative(  512): Scan result ready event
+12-18 15:24:25.041 W/AccessibilityNodeInfoDumper( 2434): Fetch time: 1ms
+12-18 15:24:25.041 W/WindowManager(  512): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@7750eba
+12-18 15:24:25.042 V/UiAutomation( 2434): Init UiAutomation@144d716[id=-1, flags=0]
+12-18 15:24:25.044 D/AndroidRuntime( 2434): Shutting down VM
+12-18 15:24:25.280 I/perfetto(  427): probes_producer.cc:329  Producer stop (id=4)
+12-18 15:24:25.280 I/perfetto(  430): ng_service_impl.cc:1948 Tracing session 4 ended, total sessions:0
+12-18 15:24:25.282 I/perfetto(  427): ftrace_procfs.cc:183    disabled ftrace
+--------- beginning of kernel
+12-18 15:24:25.603 W/perfetto(    0): disabled ftrace
+12-18 15:24:25.591 D/AndroidRuntime( 2453): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:24:25.592 I/AndroidRuntime( 2453): Using default boot image
+12-18 15:24:25.592 I/AndroidRuntime( 2453): Leaving lock profiling enabled
+12-18 15:24:25.593 I/app_process( 2453): Core platform API reporting enabled, enforcing=false
+12-18 15:24:25.634 D/app_process( 2453): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:24:25.634 D/app_process( 2453): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:24:25.636 W/app_process( 2453): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:24:25.637 I/app_process( 2453): The ClassLoaderContext is a special shared library.
+12-18 15:24:25.637 I/app_process( 2453): The ClassLoaderContext is a special shared library.
+12-18 15:24:25.643 W/app_process( 2453): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:24:25.645 D/AndroidRuntime( 2453): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 15:24:25.651 V/UiAutomation( 2453): Init UiAutomation@68a0be8[id=3, flags=0]
+12-18 15:24:26.654 W/AccessibilityNodeInfoDumper( 2453): Fetch time: 1ms
+12-18 15:24:26.654 W/WindowManager(  512): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@95a399
+12-18 15:24:26.655 V/UiAutomation( 2453): Init UiAutomation@68a0be8[id=-1, flags=0]
+12-18 15:24:26.657 D/AndroidRuntime( 2453): Shutting down VM
+12-18 15:24:27.474 D/logd    (    0): logdr: UID=0 GID=0 PID=2470 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+12-18 15:24:28.302 D/goldfish-address-space(  302): claimShared: Ask to claim region [0x3ff77d000 0x3ffa9d000]
+12-18 15:24:28.312 I/hwservicemanager(  162): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-18 15:24:28.313 I/Gralloc4( 2479): mapper 4.x is not supported
+12-18 15:24:28.317 D/HostConnection( 2479): createUnique: call
+12-18 15:24:28.317 D/HostConnection( 2479): HostConnection::get() New Host Connection established 0x7544764e7510, tid 2479
+12-18 15:24:28.318 D/goldfish-address-space( 2479): allocate: Ask for block of size 0x100
+12-18 15:24:28.318 D/goldfish-address-space( 2479): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-18 15:24:28.328 D/HostConnection( 2479): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-18 15:24:31.421 D/AndroidRuntime( 2481): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 15:24:31.423 I/AndroidRuntime( 2481): Using default boot image
+12-18 15:24:31.423 I/AndroidRuntime( 2481): Leaving lock profiling enabled
+12-18 15:24:31.424 I/app_process( 2481): Core platform API reporting enabled, enforcing=false
+12-18 15:24:31.467 D/app_process( 2481): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-18 15:24:31.467 D/app_process( 2481): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-18 15:24:31.470 W/app_process( 2481): Unexpected CPU variant for X86 using defaults: x86_64
+12-18 15:24:31.470 I/app_process( 2481): The ClassLoaderContext is a special shared library.
+12-18 15:24:31.470 I/app_process( 2481): The ClassLoaderContext is a special shared library.
+12-18 15:24:31.476 W/app_process( 2481): JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-18 15:24:31.478 D/AndroidRuntime( 2481): Calling main entry com.android.commands.uiautomator.Launcher
+12-18 15:24:31.485 V/UiAutomation( 2481): Init UiAutomation@8ca5e3f[id=4, flags=0]
+12-18 15:24:32.489 W/AccessibilityNodeInfoDumper( 2481): Fetch time: 2ms
+12-18 15:24:32.489 W/WindowManager(  512): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@79a509
+12-18 15:24:32.489 V/UiAutomation( 2481): Init UiAutomation@8ca5e3f[id=-1, flags=0]
+12-18 15:24:32.497 D/AndroidRuntime( 2481): Shutting down VM

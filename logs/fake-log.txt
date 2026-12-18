@@ -1,0 +1,30 @@
+--- fake server log so far (9 lines) ---
+### fake server up on 8080
+=== GET /
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+=== GET /api/otp/verify
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+--- fake server log so far (9 lines) ---
+### fake server up on 8080
+=== GET /
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+=== GET /api/otp/verify
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+--- fake server log so far (9 lines) ---
+### fake server up on 8080
+=== GET /
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*
+=== GET /api/otp/verify
+    H Host: 127.0.0.1:8080
+    H User-Agent: curl/8.18.0
+    H Accept: */*

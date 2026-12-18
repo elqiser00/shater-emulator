@@ -1,0 +1,24 @@
+ShOtp lines:
+== screen state: 45-after-verify ==
+focus:   mCurrentFocus=Window{51b5d87 u0 com.android.quicksearchbox/com.android.quicksearchbox.SearchActivity}
+--- id/error ---
+NONE
+--- invalid/code msg ---
+NONE
+NONE
+NONE
+NONE
+--- full screen ---
+(0, 61, 545, 148)	EditText	click=true	scroll=false	com.android.quicksearchbox:id/search_src_text	'3456'	''
+ShOtp lines after the second tap:
+== screen state: 47-after-second ==
+focus:   mCurrentFocus=Window{51b5d87 u0 com.android.quicksearchbox/com.android.quicksearchbox.SearchActivity}
+--- id/error ---
+NONE
+--- invalid/code msg ---
+NONE
+NONE
+NONE
+NONE
+--- full screen ---
+(0, 61, 545, 148)	EditText	click=true	scroll=false	com.android.quicksearchbox:id/search_src_text	'3456'	''

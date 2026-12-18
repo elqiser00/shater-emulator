@@ -1,0 +1,3 @@
+server pid=2983
+self-check http_code=200
+{"status": false, "ok": false, "success": false, "valid": false, "code": "invalid_code", "error": "invalid_code", "error_code": "invalid_code", "message": "الكود غير صحيح", "msg": "الكود غير صحيح", "data": {"valid": false, "code": "invalid_code", "message": "الكود غير صحيح"}, "errors": {"code": ["الكود غير صحيح"]}}

@@ -1,0 +1,1 @@
+(0, 61, 545, 148)	EditText	click=true	scroll=false	com.android.quicksearchbox:id/search_src_text	'3456'	''

@@ -1,0 +1,1 @@
+34d01ba2e938bc36674afb74fb4f4c8561f7408342264491e4bd922afc0f7fa5  out/battery.apk

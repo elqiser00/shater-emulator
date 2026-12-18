@@ -1,0 +1,3 @@
+Starting: Intent { cmp=com.shater.teacher/.OtpActivity }
+Error type 3
+Error: Activity class {com.shater.teacher/com.shater.teacher.OtpActivity} does not exist.
