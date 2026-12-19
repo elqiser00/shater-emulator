@@ -1,0 +1,1304 @@
+--------- beginning of main
+12-19 11:50:33.165 11272 11272 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:33.167 11272 11272 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:33.168 11272 11272 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:33.168 11272 11272 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:33.173 11272 11272 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:33.174 11272 11272 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:50:33.179 11272 11286 V UiAutomation: Init UiAutomation@e9faa48[id=33, flags=0]
+12-19 11:50:34.183 11272 11272 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+--------- beginning of system
+12-19 11:50:34.183   506   844 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d9f01a9
+12-19 11:50:34.183 11272 11286 V UiAutomation: Init UiAutomation@e9faa48[id=-1, flags=0]
+12-19 11:50:34.186 11272 11272 D AndroidRuntime: Shutting down VM
+12-19 11:50:34.711 11291 11291 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:34.713 11291 11291 I AndroidRuntime: Using default boot image
+12-19 11:50:34.713 11291 11291 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:34.713 11291 11291 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:34.745 11291 11291 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:34.745 11291 11291 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:34.747 11291 11291 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:34.747 11291 11291 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:34.752 11291 11291 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:34.754 11291 11291 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 11:50:34.758 11291 11291 D AndroidRuntime: Shutting down VM
+12-19 11:50:34.776   506  2643 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:34.776   506  2643 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:34.776   506   844 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:34.796   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fdcd5000 0x3fde77000]
+12-19 11:50:34.797   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fde77000 0x3fe019000]
+12-19 11:50:34.798   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fe019000 0x3fe1bb000]
+12-19 11:50:34.910   506   632 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:35.200   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fe1bb000 0x3fe4db000]
+12-19 11:50:35.207   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:35.207 11307 11307 I Gralloc4: mapper 4.x is not supported
+12-19 11:50:35.210 11307 11307 D HostConnection: createUnique: call
+12-19 11:50:35.211 11307 11307 D HostConnection: HostConnection::get() New Host Connection established 0x7797b696e3d0, tid 11307
+12-19 11:50:35.211 11307 11307 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:35.211 11307 11307 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:35.219 11307 11307 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:35.300 11309 11309 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:35.301 11309 11309 I AndroidRuntime: Using default boot image
+12-19 11:50:35.301 11309 11309 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:35.302 11309 11309 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:35.333 11309 11309 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:35.333 11309 11309 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:35.334 11309 11309 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:35.335 11309 11309 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:35.335 11309 11309 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:35.340 11309 11309 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:35.342 11309 11309 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:50:35.346 11309 11323 V UiAutomation: Init UiAutomation@3e4df1a[id=34, flags=0]
+12-19 11:50:36.351 11309 11309 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-19 11:50:36.352   506  1635 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@4f52051
+12-19 11:50:36.352 11309 11323 V UiAutomation: Init UiAutomation@3e4df1a[id=-1, flags=0]
+12-19 11:50:36.354 11309 11309 D AndroidRuntime: Shutting down VM
+12-19 11:50:36.885 11328 11328 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:36.886 11328 11328 I AndroidRuntime: Using default boot image
+12-19 11:50:36.886 11328 11328 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:36.886 11328 11328 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:36.917 11328 11328 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:36.917 11328 11328 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:36.919 11328 11328 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:36.919 11328 11328 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:36.924 11328 11328 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:36.926 11328 11328 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 11:50:36.929 11328 11328 D AndroidRuntime: Shutting down VM
+12-19 11:50:36.941   506   539 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+12-19 11:50:36.944   506  1028 I ActivityTaskManager: START u0 {act=android.settings.APPLICATION_DETAILS_SETTINGS dat=package:com.shater.parent cmp=com.android.settings/.applications.InstalledAppDetails} from uid 10130
+12-19 11:50:36.946   506  1635 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:36.951   506  1635 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (19088)
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.951   506  1635 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:36.962  1088  1088 D SettingsActivity: Starting onCreate
+12-19 11:50:36.986  1088  1088 D SettingsActivity: Starting to set activity title
+12-19 11:50:36.986  1088  1088 D SettingsActivity: Done setting title
+12-19 11:50:36.986  1088  1088 D SettingsActivity: Switching to fragment com.android.settings.applications.appinfo.AppInfoDashboardFragment
+12-19 11:50:37.003  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppNotificationPreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppPermissionPreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppStoragePreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.InstantAppDomainsPreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppDataUsagePreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.TimeSpentInAppPreferenceController
+12-19 11:50:37.004  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppOpenByDefaultPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AdvancedAppInfoPreferenceCategoryController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.DrawOverlayDetailPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.WriteSystemSettingsPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureDetailPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.ExternalSourceDetailPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesDetailsPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppInstallerPreferenceCategoryController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppInstallerInfoPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppSettingPreferenceController
+12-19 11:50:37.005  1088  1088 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.AppVersionPreferenceController
+12-19 11:50:37.006  1088  1088 E Settings: Unable to find info for package: null
+12-19 11:50:37.011  1088  1088 W InstrumentedPrefFrag: Screen title missing for fragment com.android.settings.applications.appinfo.AppInfoDashboardFragment
+12-19 11:50:37.017  1088  1088 D AppInfoDashboard: NO dashboard tiles for AppInfoDashboard
+12-19 11:50:37.017  1088  1088 D AppInfoDashboard: All preferences added, reporting fully drawn
+12-19 11:50:37.018  1088  1088 D SettingsActivity: Executed frag manager pendingTransactions
+12-19 11:50:37.031   506  1635 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.031   506  1635 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.031  1088  1088 W AppButtonsPrefCtl: App is not explicitly stopped
+12-19 11:50:37.031   506  1635 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.031   506  1635 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.032  1088  1123 I TetheringManager: registerTetheringEventCallback:com.android.settings
+12-19 11:50:37.032   506  1028 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.032   506  1028 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.033   506  1635 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.033   506  1635 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.033  1088  1112 D TelephonyRegistryManager: onSubscriptionsChangedListener callback received.
+12-19 11:50:37.033   506  1635 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.033   506  1635 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.034   506  1635 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.034   506  1635 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.041   202   205 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup32: Permission denied
+12-19 11:50:37.043   202   205 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup33: Permission denied
+12-19 11:50:37.045  1088  1088 W UnsafeUtil: platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+12-19 11:50:37.046   506   632 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.046   506   632 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.040   202   202 W Binder:202_2: type=1400 audit(0.0:2523): avc: denied { read } for name="wakeup32" dev="sysfs" ino=18830 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-19 11:50:37.068   506  1297 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-19 11:50:37.068   506  1297 D PackageManager: Clear ephemeral installer activity
+12-19 11:50:37.068  1088 11347 D SettingsActivity: Enabled state changed for some tiles, reloading all categories {com.android.settings/com.android.settings.Settings$WifiSettingsActivity},{com.android.settings/com.android.settings.Settings$BluetoothSettingsActivity},{com.android.settings/com.android.settings.Settings$DataUsageSummaryActivity},{com.android.settings/com.android.settings.Settings$ConnectedDeviceDashboardActivity},{com.android.settings/com.android.settings.Settings$PowerUsageSummaryActivity},{com.android.settings/com.android.settings.Settings$UserSettingsActivity},{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity},{com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity},
+12-19 11:50:37.040   202   202 W Binder:202_2: type=1400 audit(0.0:2524): avc: denied { read } for name="wakeup33" dev="sysfs" ino=18893 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-19 11:50:37.073   506   551 D KernelCpuUidUserSysTimeReader: Removing uids 1037-1037
+12-19 11:50:37.079   506  1635 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:37.085  1088  1088 D AppUtils: Have 0 number of activities in preferred list
+12-19 11:50:37.106  1088  1114 I ndroid.setting: Waiting for a blocking GC ProfileSaver
+12-19 11:50:37.117  1088  1088 W AppButtonsPrefCtl: App is not explicitly stopped
+12-19 11:50:37.073   506   551 D KernelCpuUidUserSysTimeReader: Removing uids 1037-1037
+12-19 11:50:37.121   506  1635 D CompatibilityChangeReporter: Compat change id reported: 136274596; UID 1000; state: ENABLED
+12-19 11:50:37.126  1088  1088 D AppUtils: Have 0 number of activities in preferred list
+12-19 11:50:37.131  1088  1118 D HostConnection: HostConnection::get() New Host Connection established 0x70869949c3d0, tid 1118
+12-19 11:50:37.133  1088  1118 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:37.134  1088  1118 D EGL_emulation: eglCreateContext: 0x7086894b0830: maj 3 min 0 rcv 3
+12-19 11:50:37.135  1088  1118 D EGL_emulation: eglMakeCurrent: 0x7086894b0830: ver 3 0 (tinfo 0x7086294c6de0) (first time)
+12-19 11:50:37.149   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fdcd5000 0x3fdff5000]
+12-19 11:50:37.151   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fdff5000 0x3fe315000]
+12-19 11:50:37.152   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fe315000 0x3fe635000]
+12-19 11:50:37.516   506   539 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+12-19 11:50:37.517  1088  1088 D AppInfoDashboard: Package change irrelevant, skipping
+12-19 11:50:37.518  1088  1088 I chatty  : uid=1000(system) com.android.settings identical 46 lines
+12-19 11:50:37.518  1088  1088 D AppInfoDashboard: Package change irrelevant, skipping
+12-19 11:50:37.520   737  2553 W Role    : com.shater.parent not qualified for android.app.role.HOME due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.MAIN', mCategories='[android.intent.category.HOME]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-19 11:50:37.522   737  2553 W Role    : com.shater.parent not qualified for android.app.role.DIALER due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.intent.action.DIAL', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='null'}
+12-19 11:50:37.535   737  2553 W Role    : com.shater.parent not qualified for android.app.role.SMS due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.provider.Telephony.SMS_DELIVER', mCategories='[]', mDataScheme='null', mDataType='null'}, mPermission='android.permission.BROADCAST_SMS'}
+12-19 11:50:37.535  1088  1088 D AppUtils: Have 0 number of activities in preferred list
+12-19 11:50:37.538   506   544 D ArtManagerInternalImpl: /data/misc/iorapd/com.android.settings/30/com.android.settings.applications.InstalledAppDetails/compiled_traces/compiled_trace.pb doesn't exist
+12-19 11:50:37.539  1088  1088 W AppButtonsPrefCtl: App is not explicitly stopped
+12-19 11:50:37.539  1088  1088 D AppInfoDashboard: Package change irrelevant, skipping
+12-19 11:50:37.540  1088  1088 I chatty  : uid=1000(system) com.android.settings identical 112 lines
+12-19 11:50:37.540  1088  1088 D AppInfoDashboard: Package change irrelevant, skipping
+12-19 11:50:37.542   506   544 I ActivityTaskManager: Displayed com.android.settings/.applications.InstalledAppDetails: +572ms
+12-19 11:50:37.542   506   544 I ActivityTaskManager: Fully drawn com.android.settings/.applications.InstalledAppDetails: +572ms
+12-19 11:50:37.578   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3feceb000 0x3ff00b000]
+12-19 11:50:37.587   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fe635000 0x3fe955000]
+12-19 11:50:37.598   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fe955000 0x3fec75000]
+12-19 11:50:38.065   506   536 I RoleManagerService: Granting default roles...
+12-19 11:50:38.067   506   595 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-19 11:50:38.067   694   694 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-19 11:50:38.067   694   694 D AvrcpMediaPlayerList: Name of package changed: com.android.settings
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f080271.
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f1212ec.
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f080270.
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f120592.
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f08026f.
+12-19 11:50:38.071   506   544 E system_server: No package ID 7f found for ID 0x7f120c2b.
+12-19 11:50:38.074   506   506 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJY
+12-19 11:50:38.075  1030  1030 D CarrierSvcBindHelper: No carrier app for: 0
+12-19 11:50:38.078  1088  1088 D AppUtils: Have 0 number of activities in preferred list
+12-19 11:50:38.082  1088  1088 W AppButtonsPrefCtl: App is not explicitly stopped
+12-19 11:50:38.083  1088  1088 W AppButtonsPrefCtl: App is not explicitly stopped
+12-19 11:50:38.084  1088  1088 D AppInfoDashboard: Package change irrelevant, skipping
+12-19 11:50:38.101   737  2553 I PermissionControllerServiceImpl: Updating user sensitive for uid 1000
+12-19 11:50:38.102   506   544 W VoiceInteractionManager: no available voice interaction services found for user 0
+12-19 11:50:39.986   506  1406 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-19 11:50:40.044   506  1635 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:42.396   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fd695000 0x3fd9b5000]
+12-19 11:50:42.401   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:42.402 11358 11358 I Gralloc4: mapper 4.x is not supported
+12-19 11:50:42.404 11358 11358 D HostConnection: createUnique: call
+12-19 11:50:42.405 11358 11358 D HostConnection: HostConnection::get() New Host Connection established 0x789e96425890, tid 11358
+12-19 11:50:42.405 11358 11358 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:42.405 11358 11358 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:42.413 11358 11358 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:42.495 11360 11360 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:42.496 11360 11360 I AndroidRuntime: Using default boot image
+12-19 11:50:42.496 11360 11360 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:42.497 11360 11360 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:42.529 11360 11360 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:42.529 11360 11360 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:42.531 11360 11360 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:42.532 11360 11360 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:42.532 11360 11360 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:42.537 11360 11360 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:42.539 11360 11360 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:50:42.543 11360 11374 V UiAutomation: Init UiAutomation@65717f9[id=35, flags=0]
+12-19 11:50:42.579  2473  2488 W System  : A resource failed to call release. 
+12-19 11:50:42.580  2473  2488 W System  : A resource failed to call release. 
+12-19 11:50:43.549 11360 11360 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@116a2; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(608, 283 - 608, 283); packageName: com.android.settings; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-19 11:50:43.551 11360 11360 W AccessibilityNodeInfoDumper: Fetch time: 2ms
+12-19 11:50:43.551   506  1635 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@c61f4ff
+12-19 11:50:43.552 11360 11374 V UiAutomation: Init UiAutomation@65717f9[id=-1, flags=0]
+12-19 11:50:43.553 11360 11360 D AndroidRuntime: Shutting down VM
+12-19 11:50:44.089 11384 11384 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:44.090 11384 11384 I AndroidRuntime: Using default boot image
+12-19 11:50:44.090 11384 11384 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:44.090 11384 11384 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:44.122 11384 11384 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:44.122 11384 11384 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:44.124 11384 11384 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:44.124 11384 11384 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:44.129 11384 11384 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:44.131 11384 11384 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 11:50:44.133   506   537 D AutofillManagerService: onBackKeyPressed()
+12-19 11:50:44.134   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3fd695000 0x3fd9b5000]
+12-19 11:50:44.141 11384 11384 D AndroidRuntime: Shutting down VM
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.142   506   912 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:44.167  2473  2473 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=0
+12-19 11:50:44.168   300   323 D goldfish-address-space: claimShared: Ask to claim region [0x3ff844000 0x3ffb64000]
+12-19 11:50:44.169   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3ffb64000 0x3ffe84000]
+12-19 11:50:44.170   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fd9b5000 0x3fdcd5000]
+12-19 11:50:44.183  2473  2473 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=0
+12-19 11:50:47.241   506  1406 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-19 11:50:44.198  2473  2473 I ShKeyboard: frame: screenH=1280 visibleBottom=1280 ime=0 last=0
+12-19 11:50:47.617 11400 11402 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:47.628   506   539 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+12-19 11:50:47.629   506  2643 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.shater.parent/.NidActivity (has extras)} from uid 0
+12-19 11:50:47.629   415   415 I perfetto: ing_service_impl.cc:758 Configured tracing session 8, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+12-19 11:50:47.629   400   400 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=8)
+12-19 11:50:47.631   506   539 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+12-19 11:50:47.632 11405 11407 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:47.632   506  2643 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (499533)
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.632   506  2643 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:47.638  2473  2473 I ShKeyboard: attach: activity=NidActivity root=DecorView
+12-19 11:50:47.645  2473  2473 E m.shater.paren: No implementation found for org.maplibre.android.util.TileServerOptions org.maplibre.android.util.TileServerOptions.mapLibreConfiguration() (tried Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration and Java_org_maplibre_android_util_TileServerOptions_mapLibreConfiguration__)
+12-19 11:50:47.646   400   400 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+--------- beginning of kernel
+12-19 11:50:47.833     0     0 W perfetto: enabled ftrace
+12-19 11:50:47.681   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3feceb000 0x3ff00b000]
+12-19 11:50:47.682   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fdcd5000 0x3fdff5000]
+12-19 11:50:47.688   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fdff5000 0x3fe315000]
+12-19 11:50:47.696   506   544 I ActivityTaskManager: Displayed com.shater.parent/.NidActivity: +64ms
+12-19 11:50:50.654   506  1406 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-19 11:50:52.634   400   400 I perfetto: probes_producer.cc:329  Producer stop (id=8)
+12-19 11:50:52.636   415   415 I perfetto: ng_service_impl.cc:1948 Tracing session 8 ended, total sessions:0
+12-19 11:50:52.636   400   400 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+12-19 11:50:52.824     0     0 W perfetto: disabled ftrace
+12-19 11:50:54.672   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fd9b5000 0x3fdcd5000]
+12-19 11:50:54.676   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:54.676 11417 11417 I Gralloc4: mapper 4.x is not supported
+12-19 11:50:54.679 11417 11417 D HostConnection: createUnique: call
+12-19 11:50:54.680 11417 11417 D HostConnection: HostConnection::get() New Host Connection established 0x7cf979f0e510, tid 11417
+12-19 11:50:54.680 11417 11417 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:54.680 11417 11417 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:54.689 11417 11417 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:54.769 11419 11419 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:54.770 11419 11419 I AndroidRuntime: Using default boot image
+12-19 11:50:54.770 11419 11419 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:54.771 11419 11419 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:54.802 11419 11419 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:54.802 11419 11419 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:54.804 11419 11419 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:54.805 11419 11419 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:54.805 11419 11419 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:54.810 11419 11419 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:54.812 11419 11419 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:50:54.815 11419 11433 V UiAutomation: Init UiAutomation@5f654e5[id=36, flags=0]
+12-19 11:50:55.820 11419 11419 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-19 11:50:55.821   506   844 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1803b8e
+12-19 11:50:55.821 11419 11433 V UiAutomation: Init UiAutomation@5f654e5[id=-1, flags=0]
+12-19 11:50:55.824 11419 11419 D AndroidRuntime: Shutting down VM
+12-19 11:50:56.334 11438 11438 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:50:56.335 11438 11438 I AndroidRuntime: Using default boot image
+12-19 11:50:56.335 11438 11438 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:50:56.336 11438 11438 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:50:56.367 11438 11438 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:50:56.367 11438 11438 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:50:56.369 11438 11438 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:56.369 11438 11438 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:50:56.374 11438 11438 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:50:56.376 11438 11438 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-19 11:50:56.379 11438 11438 D AndroidRuntime: Shutting down VM
+12-19 11:50:56.392   506  1297 I ActivityTaskManager: START u0 {act=android.media.action.IMAGE_CAPTURE flg=0x3 cmp=com.android.camera2/com.android.camera.CaptureActivity clip={text/uri-list {...}} (has extras)} from uid 10130
+12-19 11:50:56.392   506   539 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+12-19 11:50:56.396   506   632 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:56.397   506   539 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10112; state: DISABLED
+12-19 11:50:56.397   506   546 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10112; state: DISABLED
+12-19 11:50:56.396   506   632 I chatty  : uid=1000(system) Binder:506_4 identical 1 line
+12-19 11:50:56.397   506   632 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:56.399   415   415 I perfetto: ing_service_impl.cc:758 Configured tracing session 9, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+12-19 11:50:56.399   400   400 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=9)
+12-19 11:50:56.411   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fd9b5000 0x3fdcd5000]
+12-19 11:50:56.412   400   400 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+12-19 11:50:56.599     0     0 W perfetto: enabled ftrace
+12-19 11:50:56.413   280   280 D Zygote  : Forked child process 11457
+12-19 11:50:56.417   506   546 I ActivityManager: Start proc 11457:com.android.camera2/u0a112 for pre-top-activity {com.android.camera2/com.android.camera.CaptureActivity}
+12-19 11:50:56.417 11457 11457 W android.camera: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:50:56.419 11121 11127 I adbd    : jdwp connection from 11457
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.422   506  1297 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.425 11457 11457 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-19 11:50:56.426 11457 11457 I android.camera: The ClassLoaderContext is a special shared library.
+12-19 11:50:56.427 11457 11457 I android.camera: The ClassLoaderContext is a special shared library.
+12-19 11:50:56.427 11457 11457 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/Camera2/lib/x86_64:/product/app/Camera2/Camera2.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-19 11:50:56.430 11457 11457 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-19 11:50:56.430 11457 11457 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-19 11:50:56.431 11457 11457 V CAM_Profiler: [  0.000ms][ui] GUARD: CameraApp onCreate() - START
+12-19 11:50:56.431 11457 11457 V CAM_Profiler: [  0.000ms][ui] GUARD: FirstRunDetector getTimeOfFirstRun - START
+12-19 11:50:56.431 11457 11457 V CAM_Profiler: [  0.225ms][ui] GUARD: FirstRunDetector getTimeOfFirstRun - [ 0.225ms] PreferenceManager.getDefaultSharedPreferences
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  0.824ms][ui] GUARD: FirstRunDetector getTimeOfFirstRun - [ 0.599ms] preferences.getLong
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  0.874ms][ui] GUARD: FirstRunDetector getTimeOfFirstRun - STOP
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  1.139ms][ui] GUARD: CameraApp onCreate() - [ 1.139ms] initializeTimeOfFirstRun
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  1.174ms][ui] GUARD: CameraApp onCreate() - [ 0.035ms] UsageStatistics.initialize
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  1.384ms][ui] GUARD: CameraApp onCreate() - [ 0.210ms] clearNotifications
+12-19 11:50:56.432 11457 11457 V CAM_Profiler: [  1.384ms][ui] GUARD: CameraApp onCreate() - STOP
+12-19 11:50:56.435 11457 11480 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-19 11:50:56.436 11457 11480 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-19 11:50:56.437 11457 11457 V CAM_QuickActivity: START onCreate: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.437 11457 11457 V CAM_Profiler: [  0.000ms][ui] GUARD: CameraActivity.onCreateTasks - START
+12-19 11:50:56.438 11457 11480 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-19 11:50:56.438 11457 11457 D CAM_LocationManager: Using NoOpLocationProvider
+12-19 11:50:56.451 11457 11457 D CAM_MemoryManagerImpl: Max native memory: 358 MB
+12-19 11:50:56.454 11457 11457 I CAM_OneCamFtrCnfgCrtr: CaptureModule? true
+12-19 11:50:56.456 11457 11457 V CAM_Profiler: [ 18.600ms][ui] GUARD: CameraActivity.onCreateTasks - [ 1.975ms] Glide.setup
+12-19 11:50:56.456 11457 11457 D CAM_Camera2OneCamMgr: Getting First BACK Camera
+12-19 11:50:56.456 11457 11457 I CameraManagerGlobal: Connecting to camera service
+12-19 11:50:56.457   431   734 W ServiceManager: Permission failure: android.permission.CAMERA_OPEN_CLOSE_LISTENER from uid=10112 pid=11457
+12-19 11:50:56.461 11457 11457 D CAM_Camera2OneCamMgr: Getting First FRONT Camera
+12-19 11:50:56.461 11457 11457 V CAM_Profiler: [ 24.007ms][ui] GUARD: CameraActivity.onCreateTasks - [ 5.407ms] OneCameraManager.get
+12-19 11:50:56.465   431   734 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.467   431   734 I chatty  : uid=1047(cameraserver) Binder:431_2 identical 11 lines
+12-19 11:50:56.467   431   734 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.467 11457 11486 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-19 11:50:56.467   431   734 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.468   431   734 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.468   431   734 I CameraService: CameraService::connect call (PID -1 "com.android.camera2", camera ID 1) for HAL version default and Camera API version 1
+12-19 11:50:56.469 11457 11486 I Codec2Client: Available Codec2 services: "software"
+12-19 11:50:56.469   431   734 I Camera2ClientBase: Camera 1: Opened. Client: com.android.camera2 (PID 11457, UID 10112)
+12-19 11:50:56.469   431   734 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=0
+12-19 11:50:56.470   458   846 V C2Store : in init
+12-19 11:50:56.470   458   846 V C2Store : loading dll
+12-19 11:50:56.471 11457 11486 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-19 11:50:56.471 11457 11486 D CCodecConfig: read media type: audio/vorbis
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-19 11:50:56.471 11457 11486 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-19 11:50:56.472 11457 11486 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-19 11:50:56.472 11457 11486 D CCodecConfig: c2 config diff is Dict {
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-19 11:50:56.472 11457 11486 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-19 11:50:56.472 11457 11486 D CCodecConfig: }
+12-19 11:50:56.472   293   340 E libc    : Access denied finding property "persist.camera.profiler.open_close"
+12-19 11:50:56.473 11457 11486 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-19 11:50:56.473 11457 11486 D CCodecConfig: no c2 equivalents for durationUs
+12-19 11:50:56.473 11457 11486 D CCodecConfig: no c2 equivalents for track-id
+12-19 11:50:56.473 11457 11486 D CCodecConfig: no c2 equivalents for csd-1
+12-19 11:50:56.473 11457 11486 D CCodecConfig: no c2 equivalents for channel-mask
+12-19 11:50:56.473 11457 11486 D CCodecConfig: no c2 equivalents for flags
+12-19 11:50:56.473 11457 11486 W Codec2Client: query -- param skipped: index = 1107298332.
+12-19 11:50:56.473 11457 11486 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t channel-count = 1
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t max-input-size = 32768
+12-19 11:50:56.473 11457 11486 D CCodec  :   string mime = "audio/vorbis"
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t sample-rate = 48000
+12-19 11:50:56.473 11457 11486 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t channel-count = 1
+12-19 11:50:56.473 11457 11486 D CCodec  :   string mime = "audio/raw"
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t sample-rate = 48000
+12-19 11:50:56.473 11457 11486 D CCodec  :   int32_t channel-mask = 1
+12-19 11:50:56.473 11457 11486 D CCodec  : }
+12-19 11:50:56.473 11457 11486 W Codec2Client: query -- param skipped: index = 1342179345.
+12-19 11:50:56.473 11457 11486 W Codec2Client: query -- param skipped: index = 2415921170.
+12-19 11:50:56.473 11457 11486 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.473 11457 11486 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.468   293   293 W HwBinder:293_1: type=1400 audit(0.0:2525): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=8555 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-19 11:50:56.473 11457 11486 D CCodecBufferChannel: [c2.android.vorbis.decoder#474] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-19 11:50:56.473   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.473   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.473   444  2765 D BufferPoolAccessor2.0: bufferpool2 0xf2dc6628 : 0(0 size) total buffers - 0(0 size) used buffers - 1/6 (recycle/alloc) - 1/2 (fetch/transfer)
+12-19 11:50:56.473   444  2765 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xf2dc6628 cached: 0/0M, 0/0% in use; allocs: 6, 17% recycled; transfers: 2, 50% unfetched
+12-19 11:50:56.473 11457 11486 I CCodecBufferChannel: [c2.android.vorbis.decoder#474] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-19 11:50:56.473 11457 11486 D CCodecBufferChannel: [c2.android.vorbis.decoder#474] Configured output block pool ids 27 => OK
+12-19 11:50:56.474 11457 11486 E ion     : ioctl c0044901 failed with code -1: Inappropriate ioctl for device
+12-19 11:50:56.482   506 11493 I HidlSensorManager: hidl_ssvc_poll started.
+12-19 11:50:56.483   506   552 E JavaBinder: *** Uncaught remote exception!  (Exceptions are not yet supported across processes.)
+12-19 11:50:56.483   506   552 E JavaBinder: java.lang.RuntimeException: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.483   506   552 E JavaBinder: 	at android.os.Parcel.writeException(Parcel.java:2158)
+12-19 11:50:56.483   506   552 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1178)
+12-19 11:50:56.483   506   552 E JavaBinder: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-19 11:50:56.483   506   552 E JavaBinder: Caused by: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.483   506   552 E JavaBinder: 	at com.android.server.pm.PackageManagerService$PackageManagerNative.getTargetSdkVersionForPackage(PackageManagerService.java:23980)
+12-19 11:50:56.483   506   552 E JavaBinder: 	at android.content.pm.IPackageManagerNative$Stub.onTransact(IPackageManagerNative.java:255)
+12-19 11:50:56.483   506   552 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1159)
+12-19 11:50:56.483   506   552 E JavaBinder: 	... 1 more
+12-19 11:50:56.484   293   340 W EmulatedRequestState: InitializeControlDefaults: No available post RAW boost! Setting default!
+12-19 11:50:56.484   293   340 I chatty  : uid=1000(system) HwBinder:293_1 identical 2 lines
+12-19 11:50:56.484   293   340 W EmulatedRequestState: InitializeControlDefaults: No available post RAW boost! Setting default!
+12-19 11:50:56.484   431   734 I CameraProviderManager: Camera device device@3.5/internal/1 torch status is now NOT_AVAILABLE
+12-19 11:50:56.484   431   734 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=0
+12-19 11:50:56.484   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.675     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.678     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.485   458 11492 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
+12-19 11:50:56.485 11457 11486 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.485   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.489   293   340 D HostConnection: createUnique: call
+12-19 11:50:56.489   293   340 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b3850, tid 340
+12-19 11:50:56.489   293   340 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.489   293   340 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.497   293   340 D GCH_CameraDeviceSession: FindLibraryPaths: Unable to open directory /vendor/lib64/camera/capture_sessions/ (No such file or directory)
+12-19 11:50:56.497   293   340 I GCH_CameraDeviceSession: Create: Created a device session for camera 1 with 3 physical cameras: 24 25 26 
+12-19 11:50:56.497   293   340 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.498   293   340 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.498   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.498   293   340 D HostConnection: createUnique: call
+12-19 11:50:56.498   293   340 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b5950, tid 340
+12-19 11:50:56.498   293   340 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.498   293   340 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.692     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.695     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655fc000-0x655fcfff], got write-back
+12-19 11:50:56.698     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x78ffb000-0x78ffbfff], got write-back
+12-19 11:50:56.701     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.701     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6a823000-0x6a823fff], got write-back
+12-19 11:50:56.705     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.708     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.711     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.713     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.718     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.723     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.723     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.502   158   158 E SELinux : avc:  denied  { find } for interface=android.hardware.thermal::IThermal sid=u:r:hal_camera_default:s0 pid=293 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:hal_thermal_hwservice:s0 tclass=hwservice_manager permissive=0
+12-19 11:50:56.506   293   340 E GCH_HidlCameraDeviceSession: Initialize: Getting thermal failed.
+12-19 11:50:56.506   293   340 E GCH_HidlCameraDeviceSession: RegisterThermalChangedCallback: thermal was not initialized.
+12-19 11:50:56.506   293   340 W GCH_CameraDeviceSession: SetSessionCallback: Registering thermal callback failed: No such device(-19)
+12-19 11:50:56.509   458 11492 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.509 11457 11491 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.529   431   734 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.529   431   734 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.534   506  1297 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:50:56.730     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655fc000-0x655fcfff], got write-back
+12-19 11:50:56.733     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.736     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x78ffb000-0x78ffbfff], got write-back
+12-19 11:50:56.739     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.550   431   734 I Camera2-Parameters: initialize: allowZslMode: 0 slowJpegMode 0
+12-19 11:50:56.743     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6a823000-0x6a823fff], got write-back
+12-19 11:50:56.746     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.560   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.751     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.760     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.763     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.763     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.766     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.769     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.773     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655fc000-0x655fcfff], got write-back
+12-19 11:50:56.775     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.561   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.583   431   734 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.583   431   734 I CameraProviderManager: Camera device device@3.5/internal/1 torch status is now AVAILABLE_OFF
+12-19 11:50:56.583   431   734 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=1
+12-19 11:50:56.779     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x78ffb000-0x78ffbfff], got write-back
+12-19 11:50:56.781     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.784     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6a823000-0x6a823fff], got write-back
+12-19 11:50:56.787     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.793     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.793     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.799     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.803     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.806     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.808     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.817     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.826     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.829     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.829     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.832     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.835     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.838     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655fc000-0x655fcfff], got write-back
+12-19 11:50:56.841     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.847     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x78ffb000-0x78ffbfff], got write-back
+12-19 11:50:56.659   431   734 I Camera3-Device: disconnectImpl: X
+12-19 11:50:56.659   431   734 I CameraService: disconnect: Disconnected client for camera 1 for PID 11457
+12-19 11:50:56.659   431   734 I Camera2Client: Camera 1: Closed
+12-19 11:50:56.659   431   734 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.659   431   734 I Camera2ClientBase: Closed Camera 1. Client was: com.android.camera2 (PID 11457, UID 10112)
+12-19 11:50:56.659   431   484 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.850     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.851     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6a823000-0x6a823fff], got write-back
+12-19 11:50:56.853     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.859     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.859     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.865     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.679   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.679   431  1651 I CameraService: CameraService::connect call (PID -1 "com.android.camera2", camera ID 0) for HAL version default and Camera API version 1
+12-19 11:50:56.679   431  1651 I Camera2ClientBase: Camera 0: Opened. Client: com.android.camera2 (PID 11457, UID 10112)
+12-19 11:50:56.680   431  1651 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+12-19 11:50:56.680   293 11498 E libc    : Access denied finding property "persist.camera.profiler.open_close"
+12-19 11:50:56.681   506   992 E JavaBinder: *** Uncaught remote exception!  (Exceptions are not yet supported across processes.)
+12-19 11:50:56.681   506   992 E JavaBinder: java.lang.RuntimeException: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.681   506   992 E JavaBinder: 	at android.os.Parcel.writeException(Parcel.java:2158)
+12-19 11:50:56.681   506   992 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1178)
+12-19 11:50:56.681   506   992 E JavaBinder: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-19 11:50:56.681   506   992 E JavaBinder: Caused by: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.681   506   992 E JavaBinder: 	at com.android.server.pm.PackageManagerService$PackageManagerNative.getTargetSdkVersionForPackage(PackageManagerService.java:23980)
+12-19 11:50:56.681   506   992 E JavaBinder: 	at android.content.pm.IPackageManagerNative$Stub.onTransact(IPackageManagerNative.java:255)
+12-19 11:50:56.681   506   992 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1159)
+12-19 11:50:56.681   506   992 E JavaBinder: 	... 1 more
+12-19 11:50:56.681   293 11498 W EmulatedRequestState: InitializeControlDefaults: No available post RAW boost! Setting default!
+12-19 11:50:56.681   431  1651 I CameraProviderManager: Camera device device@3.5/internal/0 torch status is now NOT_AVAILABLE
+12-19 11:50:56.681   431  1651 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+12-19 11:50:56.681   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.681   293 11498 D HostConnection: createUnique: call
+12-19 11:50:56.682   293 11498 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b5950, tid 11498
+12-19 11:50:56.682   293 11498 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.682   293 11498 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.866     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.877     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.882     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.884     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.886     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.890     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655fc000-0x655fcfff], got write-back
+12-19 11:50:56.703   293 11498 D GCH_CameraDeviceSession: FindLibraryPaths: Unable to open directory /vendor/lib64/camera/capture_sessions/ (No such file or directory)
+12-19 11:50:56.703   293 11498 I GCH_CameraDeviceSession: Create: Created a device session for camera 0 with 0 physical cameras
+12-19 11:50:56.703   293 11498 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.703   293 11498 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.703   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.703   293 11498 D HostConnection: createUnique: call
+12-19 11:50:56.704   293 11498 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b3850, tid 11498
+12-19 11:50:56.704   293 11498 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.704   293 11498 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.899     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.900     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x78ffb000-0x78ffbfff], got write-back
+12-19 11:50:56.902     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.676   293   293 W HwBinder:293_2: type=1400 audit(0.0:2526): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=8555 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-19 11:50:56.718   158   158 E SELinux : avc:  denied  { find } for interface=android.hardware.thermal::IThermal sid=u:r:hal_camera_default:s0 pid=293 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:hal_thermal_hwservice:s0 tclass=hwservice_manager permissive=0
+12-19 11:50:56.718   293 11498 E GCH_HidlCameraDeviceSession: Initialize: Getting thermal failed.
+12-19 11:50:56.718   293 11498 E GCH_HidlCameraDeviceSession: RegisterThermalChangedCallback: thermal was not initialized.
+12-19 11:50:56.718   293 11498 W GCH_CameraDeviceSession: SetSessionCallback: Registering thermal callback failed: No such device(-19)
+12-19 11:50:56.719   431  1651 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.910     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.910     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6a823000-0x6a823fff], got write-back
+12-19 11:50:56.719   431  1651 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.721   431  1651 E Camera2-Parameters: Error finding static metadata entry 'android.distortionCorrection.availableModes' (1b0001)
+12-19 11:50:56.721   431  1651 I Camera2-Parameters: initialize: allowZslMode: 1 slowJpegMode 0
+12-19 11:50:56.726   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.917     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x6563f000-0x6563ffff], got write-back
+12-19 11:50:56.920     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.920     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x7abff000-0x7abfffff], got write-back
+12-19 11:50:56.923     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.927     0     0 W x86/PAT : .vorbis.decoder:11492 map pfn RAM range req write-combining for [mem 0x655be000-0x655befff], got write-back
+12-19 11:50:56.930     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:56.726   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.747   431  1651 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.747   431  1651 I CameraProviderManager: Camera device device@3.5/internal/0 torch status is now AVAILABLE_OFF
+12-19 11:50:56.747   431  1651 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=1
+12-19 11:50:56.937     0     0 W x86/PAT : NDK MediaCodec_:11486 map pfn RAM range req write-combining for [mem 0x6ba1b000-0x6ba1bfff], got write-back
+12-19 11:50:56.751 11457 11486 D CCodecBufferChannel: [c2.android.vorbis.decoder#474] MediaCodec discarded an unknown buffer
+12-19 11:50:56.751   458   846 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:56.751 11457 11486 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:56.752   458   846 V C2Store : in ~ComponentModule
+12-19 11:50:56.752   458   846 V C2Store : unloading dll
+12-19 11:50:56.793   431  1651 I Camera3-Device: disconnectImpl: X
+12-19 11:50:56.794   431  1651 I CameraService: disconnect: Disconnected client for camera 0 for PID 11457
+12-19 11:50:56.794   431  1651 I Camera2Client: Camera 0: Closed
+12-19 11:50:56.794   431  1651 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.794   431  1651 I Camera2ClientBase: Closed Camera 0. Client was: com.android.camera2 (PID 11457, UID 10112)
+12-19 11:50:56.794   431  1651 I Camera3-Device: disconnectImpl: E
+12-19 11:50:56.794 11457 11457 W CAM_SettingsUtil: Exactly three supported resolutions.
+12-19 11:50:56.797   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.798   431  1651 I chatty  : uid=1047(cameraserver) Binder:431_6 identical 5 lines
+12-19 11:50:56.798   431  1651 W ServiceManager: Permission failure: android.permission.SYSTEM_CAMERA from uid=10112 pid=11457
+12-19 11:50:56.799 11457 11457 V CAM_Profiler: [361.664ms][ui] GUARD: CameraActivity.onCreateTasks - [ 1.691ms] computePictureSizes
+12-19 11:50:56.805 11457 11457 W CAM_Log : Tag RoundedThumbnailView is 1 chars longer than limit.
+12-19 11:50:56.820 11457 11457 I CAM_Profiler: [382.904ms][ui] GUARD: CameraActivity.onCreateTasks - [20.939ms] setContentView()
+12-19 11:50:56.822 11457 11457 V CAM_Profiler: [385.148ms][ui] GUARD: CameraActivity.onCreateTasks - [ 2.244ms] Configure Camera UI
+12-19 11:50:56.823 11457 11457 I TetheringManager: registerTetheringEventCallback:com.android.camera2
+12-19 11:50:56.825 11457 11457 V CAM_CameraController: Closing camera
+12-19 11:50:56.825 11457 11481 W CAM2PORT_AndCamAgntImp: Releasing camera without any camera opened.
+12-19 11:50:56.826 11457 11457 D CAM_Camera2OneCamMgr: Getting First BACK Camera
+12-19 11:50:56.826 11457 11457 D CAM_Camera2OneCamMgr: Getting First FRONT Camera
+12-19 11:50:56.827 11457 11457 D CAM_StateMachine: Change state : com.android.camera.captureintent.stateful.StateMachineImpl$StateUninitialized@f5e2ded => com.android.camera.captureintent.state.StateBackground@f65f422
+12-19 11:50:56.827 11457 11457 V CAM_SettingsManager: listeners: [com.android.camera.app.CameraAppUI@b0dac70]
+12-19 11:50:56.828 11457 11457 V CAM_SettingsManager: listeners: [com.android.camera.app.CameraAppUI@b0dac70, com.android.camera.ButtonManager@adc2da5]
+12-19 11:50:56.828 11457 11457 V CAM_SettingsManager: listeners: [com.android.camera.app.CameraAppUI@b0dac70, com.android.camera.ButtonManager@adc2da5, com.android.camera.widget.IndicatorIconController@80a112b]
+12-19 11:50:56.828 11457 11457 V CAM_Profiler: [390.837ms][ui] GUARD: CameraActivity.onCreateTasks - [ 0.827ms] Init Current Module UI
+12-19 11:50:56.828 11457 11457 V CAM_Profiler: [390.907ms][ui] GUARD: CameraActivity.onCreateTasks - [ 0.070ms] Init CurrentModule
+12-19 11:50:56.828 11457 11457 V NFC     : this device does not have NFC support
+12-19 11:50:56.829 11457 11457 I CAM_Profiler: [392.017ms][ui] GUARD: CameraActivity.onCreateTasks - STOP
+12-19 11:50:56.829 11457 11457 V CAM_QuickActivity: END onCreate: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.837 11457 11457 V CAM_QuickActivity: START onStart: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.837 11457 11457 V CAM_QuickActivity: END onStart: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.837 11457 11457 V CAM_QuickActivity: START onResume: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.837 11457 11457 V CAM_QuickActivity: onResume(): isKeyguardLocked() = false
+12-19 11:50:56.838 11457 11457 V CAM_QuickActivity: onResume --> onResumeTasks()
+12-19 11:50:56.838 11457 11457 V CAM_CameraActivity: in secure mode, skipping first run dialog check
+12-19 11:50:56.838 11457 11457 V CAM_Profiler: [  0.000ms][ui] GUARD: CameraActivity.resume - START
+12-19 11:50:56.838 11457 11457 V CAM_CameraActivity: Build info: sdk_phone_x86_64-userdebug 11 RSR1.210722.013.A2 10067904 test-keys
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.839   506  1297 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-19 11:50:56.840 11457 11532 D CAM_Storage: External storage state=mounted
+12-19 11:50:56.840 11457 11457 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventResume@1b36c5d
+12-19 11:50:56.840 11457 11457 D CAM_StateMachine: Change state : com.android.camera.captureintent.state.StateBackground@f65f422 => com.android.camera.captureintent.state.StateForeground@27d7aa3
+12-19 11:50:56.840 11457 11457 V CAM_Profiler: [  2.615ms][ui] GUARD: CameraActivity.resume - [ 0.181ms] mCurrentModule.resume
+12-19 11:50:56.840 11457 11457 V CAM_Profiler: [  2.727ms][ui] GUARD: CameraActivity.resume - [ 0.006ms] mPanoramaViewHelper.onResume()
+12-19 11:50:56.840 11457 11457 V CAM_Profiler: [  2.766ms][ui] GUARD: CameraActivity.resume - STOP
+12-19 11:50:56.840 11457 11457 V CAM_QuickActivity: END onResume: Activity = com.android.camera.CaptureActivity@45deda6
+12-19 11:50:56.842 11457 11457 V CAM_CameraActivity: ignoring storage callback after activity pause
+12-19 11:50:56.843 11457 11531 D CAM_MemoryQuery: timestamp=551191, availMem=1154, totalMem=1981, totalPSS=19, lastTrimLevel=0, largeMemoryClass=512, nativePSS=6, dalvikPSS=3, otherPSS=10,threshold=216, lowMemory=false
+12-19 11:50:56.864 11457 11457 V CAM_TexViewHelper: onLayoutChange
+12-19 11:50:56.864 11457 11457 V CAM_TexViewHelper: updateTransform
+12-19 11:50:56.864 11457 11457 V CAM_TexViewHelper: setAspectRatio: 0.0
+12-19 11:50:56.865 11457 11478 D HostConnection: HostConnection::get() New Host Connection established 0x70869949d510, tid 11478
+12-19 11:50:56.867 11457 11478 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:56.868   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+12-19 11:50:56.869 11457 11478 D EGL_emulation: eglCreateContext: 0x7086894b2930: maj 3 min 0 rcv 3
+12-19 11:50:56.869 11457 11478 D EGL_emulation: eglMakeCurrent: 0x7086894b2930: ver 3 0 (tinfo 0x7086294dc980) (first time)
+12-19 11:50:56.875   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fdcd5000 0x3fdff5000]
+12-19 11:50:56.883   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3ff844000 0x3ffb64000]
+12-19 11:50:56.959   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.959 11457 11478 I Gralloc4: mapper 4.x is not supported
+12-19 11:50:56.959 11457 11478 D HostConnection: createUnique: call
+12-19 11:50:56.959 11457 11478 D HostConnection: HostConnection::get() New Host Connection established 0x70869949ed10, tid 11478
+12-19 11:50:56.960 11457 11478 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.960 11457 11478 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.967 11457 11478 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:56.969   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3ffb64000 0x3ffe84000]
+12-19 11:50:56.970 11457 11457 V CAM_TexViewHelper: updateTransform
+12-19 11:50:56.970 11457 11457 V CAM_CameraAppUI: SurfaceTexture is available
+12-19 11:50:56.970 11457 11457 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventOnSurfaceTextureAvailable@eb49bfc
+12-19 11:50:56.970   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fe315000 0x3fe635000]
+12-19 11:50:56.970 11457 11457 D CAM_StateMachine: Change state : com.android.camera.captureintent.state.StateForeground@27d7aa3 => com.android.camera.captureintent.state.StateForegroundWithSurfaceTexture@b556285
+12-19 11:50:56.972 11457 11457 D CAM_StateMachine: Forward state : com.android.camera.captureintent.state.StateForegroundWithSurfaceTexture@b556285 => com.android.camera.captureintent.state.StateOpeningCamera@9ad7be8
+12-19 11:50:56.972 11457 11457 I CAM_OneCamera1Opnr: Opening Camera: CameraId{Api2='0',Api1:0}
+12-19 11:50:56.972 11457 11457 V CAM_ActvCamDevTrckr: Tracking active camera: null
+12-19 11:50:56.978   431  1651 I CameraService: CameraService::connect call (PID -1 "com.android.camera2", camera ID 0) for HAL version default and Camera API version 2
+12-19 11:50:56.978   431  1651 I Camera2ClientBase: Camera 0: Opened. Client: com.android.camera2 (PID 11457, UID 10112)
+12-19 11:50:56.978   431  1651 I CameraDeviceClient: CameraDeviceClient 0: Opened
+12-19 11:50:56.979   431  1651 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+12-19 11:50:56.979   293   340 E libc    : Access denied finding property "persist.camera.profiler.open_close"
+12-19 11:50:56.983   506   992 E JavaBinder: *** Uncaught remote exception!  (Exceptions are not yet supported across processes.)
+12-19 11:50:56.983   506   992 E JavaBinder: java.lang.RuntimeException: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.983   506   992 E JavaBinder: 	at android.os.Parcel.writeException(Parcel.java:2158)
+12-19 11:50:56.983   506   992 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1178)
+12-19 11:50:56.983   506   992 E JavaBinder: 	at android.os.Binder.execTransact(Binder.java:1123)
+12-19 11:50:56.983   506   992 E JavaBinder: Caused by: android.os.RemoteException: Couldn't get ApplicationInfo for package android.frameworks.sensorservice@1.0::ISensorManager
+12-19 11:50:56.983   506   992 E JavaBinder: 	at com.android.server.pm.PackageManagerService$PackageManagerNative.getTargetSdkVersionForPackage(PackageManagerService.java:23980)
+12-19 11:50:56.983   506   992 E JavaBinder: 	at android.content.pm.IPackageManagerNative$Stub.onTransact(IPackageManagerNative.java:255)
+12-19 11:50:56.983   506   992 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1159)
+12-19 11:50:56.983   506   992 E JavaBinder: 	... 1 more
+12-19 11:50:56.984   293   340 W EmulatedRequestState: InitializeControlDefaults: No available post RAW boost! Setting default!
+12-19 11:50:56.984   431  1651 I CameraProviderManager: Camera device device@3.5/internal/0 torch status is now NOT_AVAILABLE
+12-19 11:50:56.984   431  1651 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+12-19 11:50:56.984   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.984   293   340 D HostConnection: createUnique: call
+12-19 11:50:56.985   293   340 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b3850, tid 340
+12-19 11:50:56.985   293   340 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.985   293   340 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.987   293   340 D GCH_CameraDeviceSession: FindLibraryPaths: Unable to open directory /vendor/lib64/camera/capture_sessions/ (No such file or directory)
+12-19 11:50:56.987   293   340 I GCH_CameraDeviceSession: Create: Created a device session for camera 0 with 0 physical cameras
+12-19 11:50:56.987   293   340 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.987   293   340 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.988   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:56.988   293   340 D HostConnection: createUnique: call
+12-19 11:50:56.988   293   340 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b5950, tid 340
+12-19 11:50:56.988   293   340 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:56.988   293   340 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:56.990   158   158 E SELinux : avc:  denied  { find } for interface=android.hardware.thermal::IThermal sid=u:r:hal_camera_default:s0 pid=293 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:hal_thermal_hwservice:s0 tclass=hwservice_manager permissive=0
+12-19 11:50:56.991   293   340 E GCH_HidlCameraDeviceSession: Initialize: Getting thermal failed.
+12-19 11:50:56.991   293   340 E GCH_HidlCameraDeviceSession: RegisterThermalChangedCallback: thermal was not initialized.
+12-19 11:50:56.991   293   340 W GCH_CameraDeviceSession: SetSessionCallback: Registering thermal callback failed: No such device(-19)
+12-19 11:50:56.991   431  1651 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.991   431  1651 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:56.976   293   293 W HwBinder:293_1: type=1400 audit(0.0:2527): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=8555 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-19 11:50:56.994 11457 11457 I CAM_FocusRingView: Computing center via view bounds.
+12-19 11:50:56.995 11457 11530 I CAM_OneCamCreator: Camera support level: ZSL
+12-19 11:50:56.997 11457 11530 I CAM_OneCamCreator: Picture Size Configuration: PictureSizeCalculator.Configuration{native size=1856x1392, crop=Rect(0, 0 - 1856, 1392)}
+12-19 11:50:56.998 11457 11530 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventOnOpenCameraSucceeded@4587932
+12-19 11:50:56.998 11457 11530 D CAM_StateMachine: Change state : com.android.camera.captureintent.state.StateOpeningCamera@9ad7be8 => com.android.camera.captureintent.state.StateStartingPreview@ffc9039
+12-19 11:50:57.002   431  1651 W CameraDeviceClient: createSurfaceFromGbp: Camera 0 with consumer usage flag: 256: Forcing asynchronous mode for stream
+12-19 11:50:57.002   431  1651 W CameraDeviceClient: createSurfaceFromGbp: Camera 0: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+12-19 11:50:57.002   293   340 I GCH_HalUtils: ======== App stream configuration ========
+12-19 11:50:57.002   293   340 I GCH_HalUtils: == stream num: 2, operation_mode:0
+12-19 11:50:57.002   293   340 I GCH_HalUtils: ==== [0]stream_id 0, format 35, res 1856x1392, usage 3, is_phy 0, phy_cam_id 0
+12-19 11:50:57.002   293   340 I GCH_HalUtils: ==== [1]stream_id 1, format 34, res 640x480, usage 256, is_phy 0, phy_cam_id 0
+12-19 11:50:57.002   293   340 I GCH_HalUtils: ======== App stream configuration ========
+12-19 11:50:57.002   293   340 E libc    : Access denied finding property "persist.camera.hdrplus.disable"
+12-19 11:50:57.002   293   340 W GCH_HalUtils: IsStreamHdrplusCompatible: Getting kHdrplusPayloadFrames failed or number <= 0
+12-19 11:50:57.002   293   340 D GCH_RgbirdCaptureSession: IsStreamConfigurationSupported: RgbirdCaptureSession doesn't support 0 physical cameras
+12-19 11:50:57.002   293   340 D GCH_DualIrCaptureSession: IsStreamConfigurationSupported: Only support two IR cameras but there are 0 cameras.
+12-19 11:50:57.002   293   340 D GCH_BasicCaptureSession: IsStreamConfigurationSupported: BasicCaptureSession supports the stream config
+12-19 11:50:57.002   293   340 D GCH_BasicCaptureSession: IsStreamConfigurationSupported: BasicCaptureSession supports the stream config
+12-19 11:50:57.000   293   293 W HwBinder:293_1: type=1400 audit(0.0:2528): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=8555 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-19 11:50:57.013   431  1651 D Camera3-Device: Set real time priority for request queue thread (tid 11538)
+12-19 11:50:57.015 11457 11540 I CAM_OneCamCharImpl: Unknown higher hardware level mapped to FULL: 3
+12-19 11:50:57.015 11457 11540 I CAM_OneCamCharImpl: Unknown higher hardware level mapped to FULL: 3
+12-19 11:50:57.015 11457 11540 V CAM_SettingsManager: listeners: [com.android.camera.app.CameraAppUI@b0dac70, com.android.camera.ButtonManager@adc2da5, com.android.camera.widget.IndicatorIconController@80a112b, com.android.camera.settings.SettingObserver$Listener@ca8765]
+12-19 11:50:57.015 11457 11540 V CAM_SettingsManager: listeners: [com.android.camera.app.CameraAppUI@b0dac70, com.android.camera.ButtonManager@adc2da5, com.android.camera.widget.IndicatorIconController@80a112b, com.android.camera.settings.SettingObserver$Listener@ca8765, com.android.camera.settings.SettingObserver$Listener@44a60eb]
+12-19 11:50:57.015 11457 11540 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventOnStartPreviewSucceeded@c1d8bde
+12-19 11:50:57.017 11457 11543 D CAM_CommandExecutor: Executing command: com.android.camera.one.v2.commands.ZslPreviewCommand@4e661bf START
+12-19 11:50:57.019 11457 11540 D CAM_StateMachine: Change state : com.android.camera.captureintent.state.StateStartingPreview@ffc9039 => com.android.camera.captureintent.state.StateReadyForCapture@eb4bf9a
+12-19 11:50:57.020   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device manifest.
+12-19 11:50:57.020 11457 11475 W Gralloc4: allocator 3.x is not supported
+12-19 11:50:57.020   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fe635000 0x3fe9e8000]
+12-19 11:50:57.036 11457 11543 D CAM_CommandExecutor: Executing command: com.android.camera.one.v2.commands.ZslPreviewCommand@4e661bf END
+12-19 11:50:57.062 11457 11545 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-19 11:50:57.063   458   846 V C2Store : in init
+12-19 11:50:57.063   458   846 V C2Store : loading dll
+12-19 11:50:57.063 11457 11545 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-19 11:50:57.063 11457 11545 D CCodecConfig: read media type: audio/vorbis
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-19 11:50:57.064 11457 11545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-19 11:50:57.064 11457 11545 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-19 11:50:57.064 11457 11545 D CCodecConfig: c2 config diff is Dict {
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-19 11:50:57.064 11457 11545 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-19 11:50:57.064 11457 11545 D CCodecConfig: }
+12-19 11:50:57.065 11457 11545 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-19 11:50:57.065 11457 11545 D CCodecConfig: no c2 equivalents for durationUs
+12-19 11:50:57.065 11457 11545 D CCodecConfig: no c2 equivalents for track-id
+12-19 11:50:57.065 11457 11545 D CCodecConfig: no c2 equivalents for csd-1
+12-19 11:50:57.065 11457 11545 D CCodecConfig: no c2 equivalents for channel-mask
+12-19 11:50:57.065 11457 11545 D CCodecConfig: no c2 equivalents for flags
+12-19 11:50:57.065 11457 11545 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 2
+12-19 11:50:57.065 11457 11545 W Codec2Client: query -- param skipped: index = 1107298332.
+12-19 11:50:57.065 11457 11545 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t max-input-size = 32768
+12-19 11:50:57.065 11457 11545 D CCodec  :   string mime = "audio/vorbis"
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t sample-rate = 48000
+12-19 11:50:57.065 11457 11545 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:57.065 11457 11545 D CCodec  :   string mime = "audio/raw"
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t sample-rate = 48000
+12-19 11:50:57.065 11457 11545 D CCodec  :   int32_t channel-mask = 3
+12-19 11:50:57.065 11457 11545 D CCodec  : }
+12-19 11:50:57.066 11457 11545 W Codec2Client: query -- param skipped: index = 1342179345.
+12-19 11:50:57.066 11457 11545 W Codec2Client: query -- param skipped: index = 2415921170.
+12-19 11:50:57.066 11457 11545 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.066 11457 11545 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.066 11457 11545 D CCodecBufferChannel: [c2.android.vorbis.decoder#312] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-19 11:50:57.066   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.066   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.067 11457 11545 I CCodecBufferChannel: [c2.android.vorbis.decoder#312] Created output block pool with allocatorID 16 => poolID 28 - OK
+12-19 11:50:57.067 11457 11545 D CCodecBufferChannel: [c2.android.vorbis.decoder#312] Configured output block pool ids 28 => OK
+12-19 11:50:57.067   458 11546 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+12-19 11:50:57.067 11457 11545 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.067   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.257     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x7a94a000-0x7a94afff], got write-back
+12-19 11:50:57.261     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x7262c000-0x7262cfff], got write-back
+12-19 11:50:57.275     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x73cc8000-0x73cc8fff], got write-back
+12-19 11:50:57.281     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75012000-0x75012fff], got write-back
+12-19 11:50:57.105   458 11546 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.105 11457 11491 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.294     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x6b97a000-0x6b97afff], got write-back
+12-19 11:50:57.294     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.301     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.301     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x78e6b000-0x78e6bfff], got write-back
+12-19 11:50:57.320     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75e03000-0x75e03fff], got write-back
+12-19 11:50:57.320     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.327     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x74388000-0x74388fff], got write-back
+12-19 11:50:57.327     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.334     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x73cc8000-0x73cc8fff], got write-back
+12-19 11:50:57.339     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75012000-0x75012fff], got write-back
+12-19 11:50:57.340     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.343     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x6b97a000-0x6b97afff], got write-back
+12-19 11:50:57.346     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x74edb000-0x74edbfff], got write-back
+12-19 11:50:57.163   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:57.163   431 11538 I Gralloc4: mapper 4.x is not supported
+12-19 11:50:57.353     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.360     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.172   506   544 D ArtManagerInternalImpl: /data/misc/iorapd/com.android.camera2/20002100/com.android.camera.CaptureActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-19 11:50:57.173   506   539 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+12-19 11:50:57.364     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75e03000-0x75e03fff], got write-back
+12-19 11:50:57.187 11457 11457 W CAM_ResSurfaceTexture: Do nothing since mPreviewLayoutSize is 0
+12-19 11:50:57.187 11457 11457 V CAM_CameraAppUI: onPreviewStarted
+12-19 11:50:57.187 11457 11457 W CAM_IndicatorIconCtrlr: Trying to sync a pano indicator that is not initialized.
+12-19 11:50:57.377     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x74388000-0x74388fff], got write-back
+12-19 11:50:57.377     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.380     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x78e6b000-0x78e6bfff], got write-back
+12-19 11:50:57.384     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.389     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x73cc8000-0x73cc8fff], got write-back
+12-19 11:50:57.390     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.394     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75012000-0x75012fff], got write-back
+12-19 11:50:57.400     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.402     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x6b97a000-0x6b97afff], got write-back
+12-19 11:50:57.408     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.228 11457 11547 D CAM_CommandExecutor: Executing command: com.android.camera.one.v2.commands.ZslPreviewCommand@4e661bf START
+12-19 11:50:57.231   342  1084 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10112 pid=11457
+12-19 11:50:57.231   342  1084 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10112 => denied (121 us)
+12-19 11:50:57.425     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.425     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75e03000-0x75e03fff], got write-back
+12-19 11:50:57.251 11457 11547 D CAM_CommandExecutor: Executing command: com.android.camera.one.v2.commands.ZslPreviewCommand@4e661bf END
+12-19 11:50:57.441     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x74388000-0x74388fff], got write-back
+12-19 11:50:57.443     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.445     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x78e6b000-0x78e6bfff], got write-back
+12-19 11:50:57.448     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.451     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x73cc8000-0x73cc8fff], got write-back
+12-19 11:50:57.454     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.271   506   544 I ActivityTaskManager: Displayed com.android.camera2/com.android.camera.CaptureActivity: +779ms
+12-19 11:50:57.272   431 11538 D HostConnection: createUnique: call
+12-19 11:50:57.272   431 11538 D HostConnection: HostConnection::get() New Host Connection established 0xe7901040, tid 11538
+12-19 11:50:57.273   431 11538 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:57.273   431 11538 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:57.461     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.467     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75012000-0x75012fff], got write-back
+12-19 11:50:57.280   431 11538 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:57.283   293 11498 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:57.283   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:50:57.283   293 11498 D HostConnection: createUnique: call
+12-19 11:50:57.284   293 11498 D HostConnection: HostConnection::get() New Host Connection established 0x7219cd6b3550, tid 11498
+12-19 11:50:57.284   293 11498 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:50:57.284   293 11498 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:50:57.477     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x6b97a000-0x6b97afff], got write-back
+12-19 11:50:57.288   293 11498 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:57.481     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x75e03000-0x75e03fff], got write-back
+12-19 11:50:57.484     0     0 W x86/PAT : .vorbis.decoder:11546 map pfn RAM range req write-combining for [mem 0x74388000-0x74388fff], got write-back
+12-19 11:50:57.488     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x71853000-0x71853fff], got write-back
+12-19 11:50:57.303   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fd9b5000 0x3fdd68000]
+12-19 11:50:57.491     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x751d3000-0x751d3fff], got write-back
+12-19 11:50:57.495     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x74edb000-0x74edbfff], got write-back
+12-19 11:50:57.498     0     0 W x86/PAT : NDK MediaCodec_:11545 map pfn RAM range req write-combining for [mem 0x73209000-0x73209fff], got write-back
+12-19 11:50:57.317   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fdd68000 0x3fe11b000]
+12-19 11:50:57.323   458   846 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:57.323   458   846 V C2Store : in ~ComponentModule
+12-19 11:50:57.323   458   846 V C2Store : unloading dll
+12-19 11:50:57.323 11457 11549 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:57.329   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fc0c8000 0x3fc47b000]
+12-19 11:50:57.339 11457 11551 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-19 11:50:57.339   458   846 V C2Store : in init
+12-19 11:50:57.339   458   846 V C2Store : loading dll
+12-19 11:50:57.340 11457 11551 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-19 11:50:57.340 11457 11551 D CCodecConfig: read media type: audio/vorbis
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-19 11:50:57.340 11457 11551 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-19 11:50:57.348   342   360 E SurfaceFlinger: setDesiredDisplayConfigSpecs: failed to call setDesiredDisplayConfigSpecs: -22
+12-19 11:50:57.348   506   539 E SurfaceFlinger: setDesiredDisplayConfigSpecs failed to transact: -22
+12-19 11:50:57.348 11457 11551 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-19 11:50:57.348 11457 11551 D CCodecConfig: c2 config diff is Dict {
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-19 11:50:57.348 11457 11551 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-19 11:50:57.348 11457 11551 D CCodecConfig: }
+12-19 11:50:57.349 11457 11551 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-19 11:50:57.349 11457 11551 D CCodecConfig: no c2 equivalents for durationUs
+12-19 11:50:57.349 11457 11551 D CCodecConfig: no c2 equivalents for track-id
+12-19 11:50:57.349 11457 11551 D CCodecConfig: no c2 equivalents for csd-1
+12-19 11:50:57.349 11457 11551 D CCodecConfig: no c2 equivalents for channel-mask
+12-19 11:50:57.349 11457 11551 D CCodecConfig: no c2 equivalents for flags
+12-19 11:50:57.349 11457 11551 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 2
+12-19 11:50:57.349 11457 11551 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-19 11:50:57.349 11457 11551 W Codec2Client: query -- param skipped: index = 1107298332.
+12-19 11:50:57.349 11457 11551 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t max-input-size = 32768
+12-19 11:50:57.349 11457 11551 D CCodec  :   string mime = "audio/vorbis"
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t sample-rate = 44100
+12-19 11:50:57.349 11457 11551 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:57.349 11457 11551 D CCodec  :   string mime = "audio/raw"
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t sample-rate = 44100
+12-19 11:50:57.349 11457 11551 D CCodec  :   int32_t channel-mask = 3
+12-19 11:50:57.349 11457 11551 D CCodec  : }
+12-19 11:50:57.349 11457 11551 W Codec2Client: query -- param skipped: index = 1342179345.
+12-19 11:50:57.349 11457 11551 W Codec2Client: query -- param skipped: index = 2415921170.
+12-19 11:50:57.349 11457 11551 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.349 11457 11551 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.349 11457 11551 D CCodecBufferChannel: [c2.android.vorbis.decoder#753] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-19 11:50:57.350   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.350   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.350 11457 11551 I CCodecBufferChannel: [c2.android.vorbis.decoder#753] Created output block pool with allocatorID 16 => poolID 29 - OK
+12-19 11:50:57.350 11457 11551 D CCodecBufferChannel: [c2.android.vorbis.decoder#753] Configured output block pool ids 29 => OK
+12-19 11:50:57.350   458 11552 D SimpleC2Component: Using output block pool with poolID 29 => got 29 - 0
+12-19 11:50:57.350 11457 11551 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.350   458   846 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.540     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:57.544     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:57.416   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fc47b000 0x3fc82e000]
+12-19 11:50:57.687     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75f07000-0x75f07fff], got write-back
+12-19 11:50:57.692     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x73628000-0x73628fff], got write-back
+12-19 11:50:57.507   458 11552 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.507 11457 11491 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:57.697     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x701f3000-0x701f3fff], got write-back
+12-19 11:50:57.697     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.701     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75fa4000-0x75fa4fff], got write-back
+12-19 11:50:57.704     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.708     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:57.711     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.539 11457 11457 V CAM_FocusController: Running showPassiveFocusAtCenter()
+12-19 11:50:57.539 11457 11457 I CAM_FocusRingView: Computing center via view bounds.
+12-19 11:50:57.715     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:57.718     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.773     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.777     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75f07000-0x75f07fff], got write-back
+12-19 11:50:57.597 11457 11457 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventCameraReady@a064308
+12-19 11:50:57.786     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x73628000-0x73628fff], got write-back
+12-19 11:50:57.790     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.793     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x701f3000-0x701f3fff], got write-back
+12-19 11:50:57.794     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.798     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75fa4000-0x75fa4fff], got write-back
+12-19 11:50:57.800     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.618   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3ffe84000 0x3ffef5000]
+12-19 11:50:57.805     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:57.808     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.813     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:57.815     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.635   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fc82e000 0x3fcbe1000]
+12-19 11:50:57.824     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75f07000-0x75f07fff], got write-back
+12-19 11:50:57.828     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.910     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x73628000-0x73628fff], got write-back
+12-19 11:50:57.914     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.918     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x701f3000-0x701f3fff], got write-back
+12-19 11:50:57.922     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:57.740 11457 11457 V CAM_FocusController: clearFocusIndicator()
+12-19 11:50:57.743   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3ffef5000 0x3fff66000]
+12-19 11:50:57.931     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.941     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:57.781   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fff66000 0x3fffd7000]
+12-19 11:50:57.948     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:57.952     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:57.955     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75f07000-0x75f07fff], got write-back
+12-19 11:50:57.958     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x73628000-0x73628fff], got write-back
+12-19 11:50:57.961     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x701f3000-0x701f3fff], got write-back
+12-19 11:50:57.986     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:57.991     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75fa4000-0x75fa4fff], got write-back
+12-19 11:50:58.042     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.053     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:58.062     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x73109000-0x73109fff], got write-back
+12-19 11:50:58.069     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x72b68000-0x72b68fff], got write-back
+12-19 11:50:58.074     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6b844000-0x6b844fff], got write-back
+12-19 11:50:58.128     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:57.949   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3feceb000 0x3fed5c000]
+12-19 11:50:57.961 11457 11457 D CAM_StateMachine: Process event : com.android.camera.captureintent.event.EventOnSurfaceTextureUpdated@d472aa1
+12-19 11:50:57.962 11457 11457 V CAM_TexViewHelper: setAspectRatio: 1.3333335
+12-19 11:50:57.962 11457 11457 V CAM_TexViewHelper: aspect ratio changed from: 0.0
+12-19 11:50:57.962 11457 11457 V CAM_CameraAppUI: hiding cover via onSurfaceTextureUpdated
+12-19 11:50:57.962 11457 11457 D CameraPerformanceTracker: First preview frame received
+12-19 11:50:58.129     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-19 11:50:58.132     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6b865000-0x6b865fff], got write-back
+12-19 11:50:58.138     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.142     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75f07000-0x75f07fff], got write-back
+12-19 11:50:58.202     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x73628000-0x73628fff], got write-back
+12-19 11:50:58.202     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.206     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:58.210     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:58.214     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x7619c000-0x7619cfff], got write-back
+12-19 11:50:58.218     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.221     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x701f3000-0x701f3fff], got write-back
+12-19 11:50:58.227     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:58.229     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75fa4000-0x75fa4fff], got write-back
+12-19 11:50:58.234     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.052   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fed5c000 0x3fedcd000]
+12-19 11:50:58.241     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x75847000-0x75847fff], got write-back
+12-19 11:50:58.245     0     0 W x86/PAT : .vorbis.decoder:11552 map pfn RAM range req write-combining for [mem 0x75de1000-0x75de1fff], got write-back
+12-19 11:50:58.298     0     0 W x86/PAT : NDK MediaCodec_:11551 map pfn RAM range req write-combining for [mem 0x6f85a000-0x6f85afff], got write-back
+12-19 11:50:58.186   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fedcd000 0x3fee3e000]
+12-19 11:50:58.189 11457 11551 D CCodecBufferChannel: [c2.android.vorbis.decoder#753] MediaCodec discarded an unknown buffer
+12-19 11:50:58.196   458   846 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:58.196 11457 11554 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:58.196   458   846 V C2Store : in ~ComponentModule
+12-19 11:50:58.196   458   846 V C2Store : unloading dll
+12-19 11:50:58.212 11457 11556 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-19 11:50:58.213   458   501 V C2Store : in init
+12-19 11:50:58.213   458   501 V C2Store : loading dll
+12-19 11:50:58.216 11457 11556 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-19 11:50:58.216 11457 11556 D CCodecConfig: read media type: audio/vorbis
+12-19 11:50:58.216 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-19 11:50:58.216 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-19 11:50:58.216 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-19 11:50:58.216 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-19 11:50:58.216 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-19 11:50:58.217 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-19 11:50:58.217 11457 11556 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-19 11:50:58.217 11457 11556 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-19 11:50:58.217 11457 11556 D CCodecConfig: c2 config diff is Dict {
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-19 11:50:58.217 11457 11556 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-19 11:50:58.217 11457 11556 D CCodecConfig: }
+12-19 11:50:58.217 11457 11556 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-19 11:50:58.217 11457 11556 D CCodecConfig: no c2 equivalents for durationUs
+12-19 11:50:58.217 11457 11556 D CCodecConfig: no c2 equivalents for track-id
+12-19 11:50:58.217 11457 11556 D CCodecConfig: no c2 equivalents for csd-1
+12-19 11:50:58.217 11457 11556 D CCodecConfig: no c2 equivalents for channel-mask
+12-19 11:50:58.217 11457 11556 D CCodecConfig: no c2 equivalents for flags
+12-19 11:50:58.218 11457 11556 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 2
+12-19 11:50:58.218 11457 11556 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-19 11:50:58.218 11457 11556 W Codec2Client: query -- param skipped: index = 1107298332.
+12-19 11:50:58.218 11457 11556 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t max-input-size = 32768
+12-19 11:50:58.218 11457 11556 D CCodec  :   string mime = "audio/vorbis"
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t sample-rate = 44100
+12-19 11:50:58.218 11457 11556 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t channel-count = 2
+12-19 11:50:58.218 11457 11556 D CCodec  :   string mime = "audio/raw"
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t sample-rate = 44100
+12-19 11:50:58.218 11457 11556 D CCodec  :   int32_t channel-mask = 3
+12-19 11:50:58.218 11457 11556 D CCodec  : }
+12-19 11:50:58.218 11457 11556 W Codec2Client: query -- param skipped: index = 1342179345.
+12-19 11:50:58.218 11457 11556 W Codec2Client: query -- param skipped: index = 2415921170.
+12-19 11:50:58.218 11457 11556 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.218 11457 11556 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.218 11457 11556 D CCodecBufferChannel: [c2.android.vorbis.decoder#802] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+12-19 11:50:58.219   458   501 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.219   458   501 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.219 11457 11556 I CCodecBufferChannel: [c2.android.vorbis.decoder#802] Created output block pool with allocatorID 16 => poolID 30 - OK
+12-19 11:50:58.219 11457 11556 D CCodecBufferChannel: [c2.android.vorbis.decoder#802] Configured output block pool ids 30 => OK
+12-19 11:50:58.219   458 11557 D SimpleC2Component: Using output block pool with poolID 30 => got 30 - 0
+12-19 11:50:58.220 11457 11556 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.220   458   501 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.409     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x6f621000-0x6f621fff], got write-back
+12-19 11:50:58.413     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x687f7000-0x687f7fff], got write-back
+12-19 11:50:58.417     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x67c96000-0x67c96fff], got write-back
+12-19 11:50:58.420     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x65c6a000-0x65c6afff], got write-back
+12-19 11:50:58.235   458 11557 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.235 11457 11491 E FMQ     : grantorIdx must be less than 3
+12-19 11:50:58.425     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x5cc4f000-0x5cc4ffff], got write-back
+12-19 11:50:58.434     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.438     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x7a424000-0x7a424fff], got write-back
+12-19 11:50:58.438     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.442     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x71678000-0x71678fff], got write-back
+12-19 11:50:58.445     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.449     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x741a7000-0x741a7fff], got write-back
+12-19 11:50:58.452     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.459     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.464     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x67c96000-0x67c96fff], got write-back
+12-19 11:50:58.474     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x65c6a000-0x65c6afff], got write-back
+12-19 11:50:58.474     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.482     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x5cc4f000-0x5cc4ffff], got write-back
+12-19 11:50:58.482     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.492     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x7a424000-0x7a424fff], got write-back
+12-19 11:50:58.492     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.500     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x71678000-0x71678fff], got write-back
+12-19 11:50:58.500     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.512     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x741a7000-0x741a7fff], got write-back
+12-19 11:50:58.512     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.522     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x67c96000-0x67c96fff], got write-back
+12-19 11:50:58.522     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.531     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.534     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x65c6a000-0x65c6afff], got write-back
+12-19 11:50:58.558     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x5cc4f000-0x5cc4ffff], got write-back
+12-19 11:50:58.558     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.587     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x71678000-0x71678fff], got write-back
+12-19 11:50:58.592     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.608     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x741a7000-0x741a7fff], got write-back
+12-19 11:50:58.612     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.622     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x7a424000-0x7a424fff], got write-back
+12-19 11:50:58.627     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.639     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x67c96000-0x67c96fff], got write-back
+12-19 11:50:58.644     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.651     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.657     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x65c6a000-0x65c6afff], got write-back
+12-19 11:50:58.662     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x5cc4f000-0x5cc4ffff], got write-back
+12-19 11:50:58.667     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.673     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x71678000-0x71678fff], got write-back
+12-19 11:50:58.679     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x741a7000-0x741a7fff], got write-back
+12-19 11:50:58.684     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x7a424000-0x7a424fff], got write-back
+12-19 11:50:58.695     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.701     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.746     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x75d03000-0x75d03fff], got write-back
+12-19 11:50:58.753     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x75864000-0x75864fff], got write-back
+12-19 11:50:58.577 11457 11469 I android.camera: Background young concurrent copying GC freed 39939(2683KB) AllocSpace objects, 41(1012KB) LOS objects, 89% free, 2878KB/26MB, paused 127us total 160.198ms
+12-19 11:50:58.765     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x67c96000-0x67c96fff], got write-back
+12-19 11:50:58.768     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x65c6a000-0x65c6afff], got write-back
+12-19 11:50:58.768     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.771     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x5cc4f000-0x5cc4ffff], got write-back
+12-19 11:50:58.774     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.777     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x71678000-0x71678fff], got write-back
+12-19 11:50:58.780     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.783     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x741a7000-0x741a7fff], got write-back
+12-19 11:50:58.786     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.789     0     0 W x86/PAT : .vorbis.decoder:11557 map pfn RAM range req write-combining for [mem 0x7a424000-0x7a424fff], got write-back
+12-19 11:50:58.792     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x78d43000-0x78d43fff], got write-back
+12-19 11:50:58.609   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fcbe1000 0x3fcf94000]
+12-19 11:50:58.799     0     0 W x86/PAT : NDK MediaCodec_:11556 map pfn RAM range req write-combining for [mem 0x7abd3000-0x7abd3fff], got write-back
+12-19 11:50:58.689 11457 11556 D CCodecBufferChannel: [c2.android.vorbis.decoder#802] MediaCodec discarded an unknown buffer
+12-19 11:50:58.689 11457 11556 D CCodecBufferChannel: [c2.android.vorbis.decoder#802] MediaCodec discarded an unknown buffer
+12-19 11:50:58.701 11457 11556 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:58.701   458   501 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-19 11:50:58.701   458   501 V C2Store : in ~ComponentModule
+12-19 11:50:58.701   458   501 V C2Store : unloading dll
+12-19 11:50:58.743 11457 11475 D HostConnection: HostConnection::get() New Host Connection established 0x70869949cfd0, tid 11475
+12-19 11:50:58.752 11457 11475 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:58.787 11457 11550 D HostConnection: HostConnection::get() New Host Connection established 0x7086994a0ed0, tid 11550
+12-19 11:50:58.805 11457 11550 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:58.879 11457 11555 D HostConnection: HostConnection::get() New Host Connection established 0x708699490b50, tid 11555
+12-19 11:50:58.881 11457 11555 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:50:58.918 11457 11541 I CAM_AutoFlashZslImgFltr: Flash not required
+12-19 11:50:59.381   461   461 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-19 11:50:59.381   461   461 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-19 11:50:59.441   487   487 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-19 11:50:59.441   487   487 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-19 11:50:59.442   506  1406 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-19 11:50:59.487   506  1635 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+12-19 11:51:00.008   713   713 D KeyguardClockSwitch: Updating clock: 1151
+12-19 11:51:00.917   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fcf94000 0x3fd2b4000]
+12-19 11:51:00.946   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:51:00.947 11562 11562 I Gralloc4: mapper 4.x is not supported
+12-19 11:51:00.951 11562 11562 D HostConnection: createUnique: call
+12-19 11:51:00.951 11562 11562 D HostConnection: HostConnection::get() New Host Connection established 0x7ac8f57ee9d0, tid 11562
+12-19 11:51:00.951 11562 11562 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:51:00.951 11562 11562 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-19 11:51:00.988 11562 11562 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:51:01.020   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3fd2b4000 0x3fd667000]
+12-19 11:51:01.074   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3f8000000 0x3f83b3000]
+12-19 11:51:01.390   506   516 I system_server: Background young concurrent copying GC freed 160753(6154KB) AllocSpace objects, 41(1716KB) LOS objects, 38% free, 11MB/18MB, paused 56us total 106.698ms
+12-19 11:51:01.400   400   400 I perfetto: probes_producer.cc:329  Producer stop (id=9)
+12-19 11:51:01.401   400   400 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+12-19 11:51:01.402   415   415 I perfetto: ng_service_impl.cc:1948 Tracing session 9 ended, total sessions:0
+12-19 11:51:01.589     0     0 W perfetto: disabled ftrace
+12-19 11:51:01.475   444  2762 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-19 11:51:01.488 11457 11473 D HostConnection: HostConnection::get() New Host Connection established 0x70869949dbd0, tid 11473
+12-19 11:51:01.490 11457 11473 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:51:01.499 11457 11490 D BufferPoolAccessor2.0: bufferpool2 0x7086e94b62b8 : 0(0 size) total buffers - 0(0 size) used buffers - 3/9 (recycle/alloc) - 6/74 (fetch/transfer)
+12-19 11:51:01.499 11457 11490 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-19 11:51:01.499   458   822 D BufferPoolAccessor2.0: bufferpool2 0x7f2d6abe1a08 : 0(0 size) total buffers - 0(0 size) used buffers - 33/35 (recycle/alloc) - 2/34 (fetch/transfer)
+12-19 11:51:01.499   458   822 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-19 11:51:01.566 11457 11506 D HostConnection: HostConnection::get() New Host Connection established 0x7086994a0f90, tid 11506
+12-19 11:51:01.593 11457 11506 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:51:02.504 11457 11490 D BufferPoolAccessor2.0: bufferpool2 0x7086e94bfff8 : 0(0 size) total buffers - 0(0 size) used buffers - 3/9 (recycle/alloc) - 6/64 (fetch/transfer)
+12-19 11:51:02.504 11457 11490 D BufferPoolAccessor2.0: bufferpool2 0x7086e94bf468 : 0(0 size) total buffers - 0(0 size) used buffers - 1/9 (recycle/alloc) - 8/50 (fetch/transfer)
+12-19 11:51:02.504 11457 11490 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 2
+12-19 11:51:02.504   458   822 D BufferPoolAccessor2.0: bufferpool2 0x7f2d6abdfe48 : 0(0 size) total buffers - 0(0 size) used buffers - 24/30 (recycle/alloc) - 6/29 (fetch/transfer)
+12-19 11:51:02.504   458   822 D BufferPoolAccessor2.0: bufferpool2 0x7f2d6abe5628 : 0(0 size) total buffers - 0(0 size) used buffers - 19/23 (recycle/alloc) - 4/22 (fetch/transfer)
+12-19 11:51:02.504   458   822 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 2
+12-19 11:51:03.478   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3f83b3000 0x3f86d3000]
+12-19 11:51:03.506 11457 11490 D BufferPoolAccessor2.0: bufferpool2 0x7086e94c57d8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/9 (recycle/alloc) - 8/64 (fetch/transfer)
+12-19 11:51:03.506 11457 11490 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-19 11:51:03.506   458   822 D BufferPoolAccessor2.0: bufferpool2 0x7f2d6abe53d8 : 0(0 size) total buffers - 0(0 size) used buffers - 26/30 (recycle/alloc) - 4/29 (fetch/transfer)
+12-19 11:51:03.506   458   822 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-19 11:51:03.513   158   158 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-19 11:51:03.513 11570 11570 I Gralloc4: mapper 4.x is not supported
+12-19 11:51:03.521 11570 11570 D HostConnection: createUnique: call
+12-19 11:51:03.522 11570 11570 D HostConnection: HostConnection::get() New Host Connection established 0x7b299bc6c010, tid 11570
+12-19 11:51:03.534 11570 11570 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-19 11:51:03.534 11570 11570 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f7ffe000 size 0x2000
+12-19 11:51:03.562 11570 11570 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-19 11:51:03.692   300   332 D goldfish-address-space: claimShared: Ask to claim region [0x3f83b3000 0x3f8766000]
+12-19 11:51:03.875 11572 11572 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-19 11:51:03.877 11572 11572 I AndroidRuntime: Using default boot image
+12-19 11:51:03.877 11572 11572 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:51:03.878 11572 11572 I app_process: Core platform API reporting enabled, enforcing=false
+12-19 11:51:04.087 11572 11572 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-19 11:51:04.087 11572 11572 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-19 11:51:04.090 11572 11572 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-19 11:51:04.122 11572 11572 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:51:04.122 11572 11572 I app_process: The ClassLoaderContext is a special shared library.
+12-19 11:51:04.146 11572 11572 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-19 11:51:04.150 11572 11572 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:51:04.174 11572 11586 V UiAutomation: Init UiAutomation@a49be17[id=37, flags=0]
+12-19 11:51:05.211 11572 11572 W AccessibilityNodeInfoDumper: Fetch time: 1ms
+12-19 11:51:05.214   506  1635 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@9a50241
+12-19 11:51:05.214 11572 11586 V UiAutomation: Init UiAutomation@a49be17[id=-1, flags=0]
+12-19 11:51:05.244 11572 11572 D AndroidRuntime: Shutting down VM
+12-19 11:51:05.912   157   157 I servicemanager: Since 'apexservice' could not be found, trying to start it as a lazy AIDL service
+12-19 11:51:06.103     0     0 I init    : starting service 'apexd'...
+12-19 11:51:06.108     0     0 I init    : Control message: Processed ctl.interface_start for 'aidl/apexservice' from pid: 157 (/system/bin/servicemanager)
+12-19 11:51:06.211     0     0 I apexd   : Scanning /system/apex for preinstalled data
+12-19 11:51:06.288     0     0 I apexd   : Scanning /system_ext/apex for preinstalled data
+12-19 11:51:06.296     0     0 I apexd   : ... does not exist. Skipping
+12-19 11:51:06.300     0     0 I apexd   : Scanning /product/apex for preinstalled data
+12-19 11:51:06.304     0     0 I apexd   : ... does not exist. Skipping
+12-19 11:51:06.308     0     0 I apexd   : Scanning /vendor/apex for preinstalled data
+12-19 11:51:06.310     0     0 I apexd   : ... does not exist. Skipping
+12-19 11:51:06.312     0     0 I apexd   : Populating APEX database from mounts...
+12-19 11:51:06.328     0     0 I apexd   : Found "/apex/com.android.neuralnetworks@300000000" backed by file /system/apex/com.android.neuralnetworks.apex
+12-19 11:51:06.334     0     0 I apexd   : Found "/apex/com.android.runtime@1" backed by file /system/apex/com.android.runtime.apex
+12-19 11:51:06.341     0     0 I apexd   : Found "/apex/com.android.resolv@300000000" backed by file /system/apex/com.android.resolv.apex
+12-19 11:51:06.345     0     0 I apexd   : Found "/apex/com.android.extservices@300000000" backed by file /system/apex/com.android.extservices.apex
+12-19 11:51:06.355     0     0 I apexd   : Found "/apex/com.android.tethering@300000000" backed by file /system/apex/com.android.tethering.apex
+12-19 11:51:06.362     0     0 I apexd   : Found "/apex/com.android.cellbroadcast@300000000" backed by file /system/apex/com.android.cellbroadcast.apex
+12-19 11:51:06.374     0     0 I apexd   : Found "/apex/com.android.vndk.v30@1" backed by file /system/apex/com.android.vndk.current.apex
+12-19 11:51:06.379     0     0 I apexd   : Found "/apex/com.android.art@1" backed by file /system/apex/com.android.art.debug.apex
+12-19 11:51:06.385     0     0 I apexd   : Found "/apex/com.android.conscrypt@300000000" backed by file /system/apex/com.android.conscrypt.apex
+12-19 11:51:06.395     0     0 I apexd   : Found "/apex/com.android.apex.cts.shim@1" backed by file /system/apex/com.android.apex.cts.shim.apex
+12-19 11:51:06.400     0     0 I apexd   : Found "/apex/com.android.i18n@1" backed by file /system/apex/com.android.i18n.apex
+12-19 11:51:06.403     0     0 I apexd   : Found "/apex/com.android.permission@300000000" backed by file /system/apex/com.android.permission.apex
+12-19 11:51:06.412     0     0 I apexd   : Found "/apex/com.android.media@300000000" backed by file /system/apex/com.android.media.apex
+12-19 11:51:06.416     0     0 I apexd   : Found "/apex/com.android.adbd@300000000" backed by file /system/apex/com.android.adbd.apex
+12-19 11:51:06.423     0     0 I apexd   : Found "/apex/com.android.mediaprovider@300000000" backed by file /system/apex/com.android.mediaprovider.apex
+12-19 11:51:06.438     0     0 I apexd   : Found "/apex/com.android.ipsec@300000000" backed by file /system/apex/com.android.ipsec.apex
+12-19 11:51:06.441     0     0 I apexd   : Found "/apex/com.android.tzdata@300000000" backed by file /system/apex/com.android.tzdata.apex
+12-19 11:51:06.443     0     0 I apexd   : Found "/apex/com.android.media.swcodec@300000000" backed by file /system/apex/com.android.media.swcodec.apex
+12-19 11:51:06.457     0     0 I apexd   : Found "/apex/com.android.os.statsd@300000000" backed by file /system/apex/com.android.os.statsd.apex
+12-19 11:51:06.473     0     0 I apexd   : Found "/apex/com.android.wifi@300000000" backed by file /system/apex/com.android.wifi.apex
+12-19 11:51:06.476     0     0 I apexd   : Found "/apex/com.android.sdkext@300000000" backed by file /system/apex/com.android.sdkext.apex
+12-19 11:51:06.480     0     0 I apexd   : 21 packages restored.
+12-19 11:51:06.491     0     0 I AidlLazyServiceRegistrar: Registering service apexservice
+12-19 11:51:06.317   157   157 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-19 11:51:06.324   157   157 I servicemanager: Tried to unregister apexservice, but there is about to be a client.
+12-19 11:51:06.506     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-19 11:51:06.514     0     0 I AidlLazyServiceRegistrar: Failed to unregister service apexservice

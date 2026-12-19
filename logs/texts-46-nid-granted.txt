@@ -1,0 +1,5 @@
+(40, 40, 600, 110)	TextView	click=false	scroll=false	com.shater.parent:id/nidTitle	'توثيق الهوية'	''
+(40, 126, 600, 208)	TextView	click=false	scroll=false	com.shater.parent:id/nidStatus	'بطاقتك مش مرفوعة. مش هتقدر تحجز قبل ما تتوافق.'	''
+(40, 240, 600, 344)	EditText	click=true	scroll=false	com.shater.parent:id/nidNumber	'الرقم القومي (14 رقم)'	''
+(40, 368, 600, 464)	Button	click=true	scroll=false	com.shater.parent:id/nidPick	'صوّر البطاقة'	''
+(40, 496, 600, 592)	Button	click=true	scroll=false	com.shater.parent:id/nidSubmit	'ابعتها للمراجعة'	''

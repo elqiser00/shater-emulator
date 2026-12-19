@@ -1,0 +1,4 @@
+(80, 493, 560, 560)	TextView	click=false	scroll=false	android:id/alertTitle	'الكاميرا مطلوبة'	''
+(32, 576, 608, 710)	TextView	click=false	scroll=false	android:id/message	'تصوير البطاقة محتاج الكاميرا. مفيش طريقة تانية ترفع البطاقة، فمن غير الإذن التوثيق مش هيكمل.'	''
+(255, 718, 383, 814)	Button	click=true	scroll=false	android:id/button2	'بعدين'	''
+(56, 718, 255, 814)	Button	click=true	scroll=false	android:id/button1	'افتح الإعدادات'	''

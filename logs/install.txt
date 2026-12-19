@@ -1,0 +1,5 @@
+Performing Streamed Install
+Success
+package=com.shater.parent
+Success
+  mCurrentFocus=Window{7e3e3ae u0 com.android.camera2/com.android.camera.CaptureActivity}
