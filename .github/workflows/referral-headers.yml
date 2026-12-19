@@ -59,28 +59,31 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
           script: bash ${{ github.event.inputs.script || 'scripts/referral.sh' }} out/app.apk
 
+      - name: Verify redaction proofs
+        if: always()
+        run: |
+          set -e
+          n=$(ls out/*.png 2>/dev/null | wc -l)
+          echo "images=$n"
+          ok=0; bad=0
+          if [ -f out/logs/redact.txt ]; then
+            ok=$(grep -c '^ocr-clean ' out/logs/redact.txt || true)
+            bad=$(grep -cE 'OCR_FOUND_CODE|REDACT_FAILED' out/logs/redact.txt || true)
+          fi
+          echo "ocr_clean=$ok flags=$bad"
+          if [ "$n" -gt 0 ] && { [ "$bad" -ne 0 ] || [ "$ok" -lt "$n" ]; }; then
+            echo "REFUSE: $n images, $ok proofs, $bad flags - deleting images, nothing will be uploaded"
+            rm -f out/*.png
+            exit 1
+          fi
+          echo "proofs OK for $n images"
+
       - name: Upload evidence
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: referral-headers
           path: |
             out/*.png
             out/logs/*
-          if-no-files-found: error
-
-      - name: Publish evidence to a branch
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -e
-          mkdir -p /tmp/pub
-          cp out/*.png /tmp/pub/ 2>/dev/null || true
-          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
-          cd /tmp/pub
-          git init -q
-          git config user.email "actions@users.noreply.github.com"
-          git config user.name "referral-headers"
-          git add -A
-          git commit -q -m "referral headers: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
-          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/screens-referral
+          if-no-files-found: warn
