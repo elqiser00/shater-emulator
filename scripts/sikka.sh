@@ -69,7 +69,17 @@ adb root >/dev/null 2>&1; sleep 4; adb wait-for-device
 adb shell pm list packages | tr -d '\r' | sort > "$LOG/packages.txt"
 adb shell dumpsys package com.flowride 2>/dev/null | grep -iE 'permission|versionName|versionCode' | head -40 > "$LOG/flowride-permissions.txt"
 
-echo "=== gate ==="
+echo "=== network ==="
+if adb shell 'ping -c 2 -W 2 8.8.8.8' > "$LOG/network.txt" 2>&1; then
+  tail -3 "$LOG/network.txt" | tee -a "$LOG/focus.txt"
+else
+  echo "ping failed" | tee -a "$LOG/network.txt"
+  echo "VERDICT: NO_NETWORK - emulator cannot reach the internet"; exit 7
+fi
+HTTP=$(adb shell 'curl -s -o /dev/null -w "%{http_code}" https://elqiser.alwaysdata.net/sikka/api/v1/cards/status' 2>/dev/null | tr -d '\r')
+echo "http_cards_status=${HTTP:-none}" | tee -a "$LOG/focus.txt"
+
+echo "=== gate ===" 
 adb shell am start -n com.flowride/com.flowride.gate.CodeGateActivity >/dev/null 2>&1
 sleep 6
 cap 01-code-gate
@@ -88,6 +98,7 @@ echo "login button xy: ${XY2:-none}" >> "$LOG/focus.txt"
 if [ -n "$XY2" ]; then adb shell input tap $XY2; else adb shell input keyevent 66; fi
 sleep 8
 cap 03-after-login
+adb logcat -d -v time 2>/dev/null | grep -iE 'redeem|okhttp|flowride|UnknownHost|SocketTimeout|ConnectException' | tail -40 > "$LOG/netlog.txt" || true
 if focus | grep -q CodeGateActivity; then
   echo "VERDICT: GATE_REJECTED - still on CodeGateActivity after tapping the login button"
   echo "code field text after typing: $(grep 'EditText' "$LOG/texts-02-code-typed.txt" | tail -1)" >> "$LOG/focus.txt"
