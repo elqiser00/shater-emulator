@@ -10,6 +10,10 @@ on:
         description: "Android API level for the emulator"
         required: false
         default: "30"
+      script:
+        description: "Capture script to run (scripts/referral.sh or scripts/frames.sh)"
+        required: false
+        default: "scripts/referral.sh"
 
 permissions:
   contents: write
@@ -46,7 +50,7 @@ jobs:
           disable-animations: true
           emulator-boot-timeout: 900
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
-          script: bash scripts/referral.sh out/app.apk
+          script: bash ${{ github.event.inputs.script || 'scripts/referral.sh' }} out/app.apk
 
       - name: Upload evidence
         uses: actions/upload-artifact@v4
