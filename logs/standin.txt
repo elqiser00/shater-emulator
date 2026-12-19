@@ -1,0 +1,2 @@
+-rw-r--r-- 1 runner runner 16879 Dec 19 11:51 /tmp/standin.apk
+fa5efb1dff140ee5497e96c3c2a9da9c2595df27ce909da9c59107687c858923  /tmp/standin.apk
