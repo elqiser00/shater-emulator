@@ -81,16 +81,15 @@ dump 03-typed
 echo "--- after typing ---" | tee -a "$LOG/field.txt"
 grep -E 'shRefCode' "$LOG/texts-03-typed.txt" | tee -a "$LOG/field.txt"
 
-echo "=== 5 move focus AWAY so shCheckRef fires (setOnFocusChangeListener) ==="
-adb shell input keyevent 111; sleep 2
-dump 03b-blur
-NAME_XY=$(grep -E 'EditText.*com\.shater\.parent:id/name[[:space:]]' "$LOG/texts-03b-blur.txt" 2>/dev/null | head -1 | sed -n 's/^( *\([0-9]*\), *\([0-9]*\), *\([0-9]*\), *\([0-9]*\)).*/\1 \2 \3 \4/p' | awk '{print int(($1+$3)/2), int(($2+$4)/2)}')
-if [ -n "$NAME_XY" ]; then echo "tapping name field at $NAME_XY to drop focus" | tee -a "$LOG/field.txt"; adb shell input tap $NAME_XY; else echo "name field not visible, using esc+back" | tee -a "$LOG/field.txt"; adb shell input keyevent 4; fi
-sleep 4
+echo "=== 5 move focus with TAB only — zero taps after this point ==="
+adb shell input keyevent 61; sleep 6
 shot 04-after-code; dump 04-after-code
-grep -E 'shRefCode' "$LOG/texts-04-after-code.txt" | tee -a "$LOG/field.txt"
-sleep 6
+echo "--- after TAB ---" >> "$LOG/field.txt"
+grep -E 'shRefCode|غلط|8 حروف|غير صحيح' "$LOG/texts-04-after-code.txt" 2>/dev/null | tee -a "$LOG/field.txt"
+sleep 4
 shot 05-final; dump 05-final
+echo "--- final screen ---" >> "$LOG/field.txt"
+grep -E 'shRefCode|غلط|8 حروف|غير صحيح' "$LOG/texts-05-final.txt" 2>/dev/null | tee -a "$LOG/field.txt"
 kill $LOGPID 2>/dev/null || true
 
 echo "=== 6 did the app talk to the server? ==="
