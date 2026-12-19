@@ -29,6 +29,12 @@ echo "=== 2 install ==="
 adb install -r "$APK" 2>&1 | tee "$LOG/install.txt"
 grep -qi 'Success' "$LOG/install.txt" || { echo "VERDICT: INSTALL_FAILED"; exit 4; }
 
+echo "=== 2b adb root: RegisterActivity is not exported, a shell uid cannot start it ==="
+adb root 2>&1 | tee "$LOG/root.txt"
+sleep 4
+adb wait-for-device
+echo "whoami: $(adb shell whoami 2>/dev/null | tr -d '\r')" | tee -a "$LOG/root.txt"
+
 adb logcat -c >/dev/null 2>&1 || true
 adb logcat -v time > "$LOG/logcat.txt" 2>&1 &
 LOGPID=$!
@@ -38,6 +44,12 @@ adb shell am force-stop "$PKG" >/dev/null 2>&1
 adb shell am start -n "$PKG/.RegisterActivity" 2>&1 | tee "$LOG/start-register.txt"
 sleep 8
 shot 01-register; dump 01-register
+echo "focus: $(adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tr -d '\r')" | tee "$LOG/focus.txt"
+if ! grep -q 'com.shater.parent' "$LOG/focus.txt"; then
+  echo "app not in front after am start, retrying with monkey" | tee -a "$LOG/focus.txt"
+  adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 6
+  echo "focus2: $(adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus | tr -d '\r')" | tee -a "$LOG/focus.txt"
+fi
 for r in 1 2 3; do
   tapq "01-register" 'ALLOW' 2 >/dev/null 2>&1 || tapq "01-register" "DON'T ALLOW" 2 >/dev/null 2>&1 || true
   dump "01b-$r"
