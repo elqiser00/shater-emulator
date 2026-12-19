@@ -48,3 +48,5 @@ No credential goes in this public repo. The screen that needs a session
 `qa_fake_session` (a boolean, honoured only in `BuildConfig.DEBUG`). The capture
 script starts it with `am start -n com.shater.parent/.NidActivity --ez
 qa_fake_session true`.
+
+> أي سكربت بياخد QA_PHONE من الـsecrets — متشغّلش من غيره.
