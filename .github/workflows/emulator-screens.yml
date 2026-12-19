@@ -21,6 +21,7 @@ on:
         default: ""
   push:
     branches: [main]
+    paths: ['scripts/**','capture.sh']
 
 permissions:
   contents: write
