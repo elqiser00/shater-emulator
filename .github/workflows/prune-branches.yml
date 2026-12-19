@@ -1,0 +1,31 @@
+name: prune-number-branches
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: delete branches that carry the two phone numbers
+        run: |
+          set -e
+          for b in screens-qa16 screens-qa17 screens-qa18 screens-qa19 screens-qa20 screens-qa21 screens-qa22 screens-walk1 screens-walk2 screens-walk5 screens-walk7; do
+            if git ls-remote --exit-code --heads origin "$b" > /dev/null 2>&1; then
+              git push origin --delete "$b" && echo "deleted $b" || echo "FAILED $b"
+            else
+              echo "absent $b"
+            fi
+          done
+      - name: note in README
+        run: |
+          set -e
+          printf '\n> أي سكربت بياخد QA_PHONE من الـsecrets — متشغّلش من غيره.\n' >> README.md
+          git config user.name "qa-bot"
+          git config user.email "qa-bot@users.noreply.github.com"
+          git add README.md
+          git commit -m "README: scripts read QA_PHONE from secrets" || true
+          git push origin HEAD:main
