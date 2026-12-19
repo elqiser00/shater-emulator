@@ -1,0 +1,16 @@
+name: delete-evidence-branch
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  del:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: delete screens-referral
+        run: |
+          set -x
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" --delete screens-referral || echo "already gone"
+      - name: confirm
+        run: |
+          git ls-remote --heads "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" | grep -c screens-referral || echo "0 refs named screens-referral"
