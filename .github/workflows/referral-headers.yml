@@ -1,0 +1,75 @@
+name: referral-headers
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "APK to install (direct download URL)"
+        required: true
+      api_level:
+        description: "Android API level for the emulator"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+
+jobs:
+  headers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch APK
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_URL"
+          ls -l out/app.apk
+          sha256sum out/app.apk | tee out/logs/apk.txt
+
+      - name: Boot emulator and capture referral headers
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ github.event.inputs.api_level }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash scripts/referral.sh out/app.apk
+
+      - name: Upload evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: referral-headers
+          path: |
+            out/*.png
+            out/logs/*
+          if-no-files-found: error
+
+      - name: Publish evidence to a branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "referral-headers"
+          git add -A
+          git commit -q -m "referral headers: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/screens-referral
