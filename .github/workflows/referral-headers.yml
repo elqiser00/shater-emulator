@@ -43,6 +43,8 @@ jobs:
 
       - name: Boot emulator and capture referral headers
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          FLOWRIDE_QA_CODE: ${{ secrets.FLOWRIDE_QA_CODE }}
         with:
           api-level: ${{ github.event.inputs.api_level }}
           target: default
