@@ -11,9 +11,13 @@ on:
         required: false
         default: "30"
       script:
-        description: "Capture script to run (scripts/referral.sh or scripts/frames.sh)"
+        description: "Capture script to run"
         required: false
         default: "scripts/referral.sh"
+      standin_url:
+        description: "Optional second APK (stand-in) to install"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -45,6 +49,7 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         env:
           FLOWRIDE_QA_CODE: ${{ secrets.FLOWRIDE_QA_CODE }}
+          STANDIN_URL: ${{ github.event.inputs.standin_url }}
         with:
           api-level: ${{ github.event.inputs.api_level }}
           target: default
