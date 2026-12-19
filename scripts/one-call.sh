@@ -21,10 +21,15 @@ sleep 6
 adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml "$LOG/u1.xml" >/dev/null 2>&1
 python3 scripts/ui.py texts "$LOG/u1.xml" > "$LOG/t1.txt" 2>/dev/null || true
 LINE=$(grep -E 'EditText.*id/shRefCode[[:space:]]' "$LOG/t1.txt" | head -1)
-if [ -z "$LINE" ]; then adb shell input swipe 160 560 160 200 300; sleep 2
-  adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml "$LOG/u2.xml" >/dev/null 2>&1
-  python3 scripts/ui.py texts "$LOG/u2.xml" > "$LOG/t2.txt" 2>/dev/null || true
-  LINE=$(grep -E 'EditText.*id/shRefCode[[:space:]]' "$LOG/t2.txt" | head -1); fi
+N=1
+while [ -z "$LINE" ] && [ "$N" -lt 5 ]; do
+  adb shell input swipe 160 560 160 200 300; sleep 2
+  adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml "$LOG/u$N.xml" >/dev/null 2>&1
+  python3 scripts/ui.py texts "$LOG/u$N.xml" > "$LOG/t$N.txt" 2>/dev/null || true
+  LINE=$(grep -E 'EditText.*id/shRefCode[[:space:]]' "$LOG/t$N.txt" | head -1)
+  echo "scroll $N -> ${LINE:-none}" >> "$LOG/field.txt"
+  N=$((N+1))
+done
 XY=$(printf '%s' "$LINE" | sed -n 's/^(\\([0-9]*\\), *\\([0-9]*\\), *\\([0-9]*\\), *\\([0-9]*\\)).*/\\1 \\2 \\3 \\4/p' | awk '{print int(($1+$3)/2), int(($2+$4)/2)}')
 echo "field=[${XY:-NOTFOUND}]" | tee "$LOG/field.txt"
 [ -z "$XY" ] && { echo "VERDICT: FIELD_NOT_FOUND"; exit 5; }
