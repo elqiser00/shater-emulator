@@ -22,6 +22,8 @@ pick(){ grep -m1 -- "$1" "$2" 2>/dev/null || true; }
 
 redact(){
   local png="$1" txt="$2" line b t c
+  command -v convert >/dev/null || { echo "OCR_UNAVAILABLE: convert"; echo "OCR_UNAVAILABLE: convert" >> "$LOG/redact.txt"; exit 6; }
+  command -v tesseract >/dev/null || { echo "OCR_UNAVAILABLE: tesseract"; echo "OCR_UNAVAILABLE: tesseract" >> "$LOG/redact.txt"; exit 6; }
   line=$(grep -F -m1 '<CODE>' "$txt" 2>/dev/null || true)
   if [ -n "$line" ]; then
     b=$(bounds4 "$line")
@@ -32,21 +34,19 @@ redact(){
       fi
     fi
   fi
-  if command -v tesseract >/dev/null 2>&1; then
+  t=$(tesseract "$png" - 2>/dev/null | tr -d ' -')
+  c=$(printf '%s' "$CODE" | tr -d ' -')
+  if printf '%s' "$t" | grep -Fqi "$c"; then
+    echo "OCR_FOUND_CODE $png -> blanking input band" >> "$LOG/redact.txt"
+    convert "$png" -fill '#111111' -draw "rectangle 0,180 320,340" "$png"
     t=$(tesseract "$png" - 2>/dev/null | tr -d ' -')
-    c=$(printf '%s' "$CODE" | tr -d ' -')
     if printf '%s' "$t" | grep -Fqi "$c"; then
-      echo "OCR_FOUND_CODE $png -> blanking input band" >> "$LOG/redact.txt"
-      convert "$png" -fill '#111111' -draw "rectangle 0,180 320,340" "$png"
-      t=$(tesseract "$png" - 2>/dev/null | tr -d ' -')
-      if printf '%s' "$t" | grep -Fqi "$c"; then
-        echo "REDACT_FAILED $png" >> "$LOG/redact.txt"; rm -f "$png"; echo "VERDICT: REDACT_FAILED"; exit 8
-      fi
+      echo "REDACT_FAILED $png" >> "$LOG/redact.txt"; rm -f "$png"; echo "VERDICT: REDACT_FAILED"; exit 8
     fi
   fi
   echo "ocr-clean $png" >> "$LOG/redact.txt"
 }
-cap(){ shot "$1"; dump "$1"; echo "[$1] $(focus)" | tee -a "$LOG/focus.txt"; redact "out/$1.png" "$LOG/texts-$1.txt"; }
+cap(){ shot "$1"; dump "$1"; echo "[$1] $(focus)" | tee -a "$LOG/focus.txt"; echo "--- screen $1 text ---" | tee -a "$LOG/focus.txt"; sed -n '1,40p' "$LOG/texts-$1.txt" | tee -a "$LOG/focus.txt"; redact "out/$1.png" "$LOG/texts-$1.txt"; }
 
 echo "=== install app ==="
 adb install -r "$APK" 2>&1 | tee "$LOG/install.txt" | tail -1
@@ -88,6 +88,12 @@ echo "login button xy: ${XY2:-none}" >> "$LOG/focus.txt"
 if [ -n "$XY2" ]; then adb shell input tap $XY2; else adb shell input keyevent 66; fi
 sleep 8
 cap 03-after-login
+if focus | grep -q CodeGateActivity; then
+  echo "VERDICT: GATE_REJECTED - still on CodeGateActivity after tapping the login button"
+  echo "code field text after typing: $(grep 'EditText' "$LOG/texts-02-code-typed.txt" | tail -1)" >> "$LOG/focus.txt"
+  echo "screens=$(ls out/*.png 2>/dev/null | wc -l)" | tee "$LOG/count.txt"
+  exit 3
+fi
 
 echo "=== walk ==="
 N=4
@@ -101,9 +107,12 @@ while [ "$N" -le 9 ]; do
   if [ -z "$NEXT" ]; then echo "no clickable TextView on step $PREV" >> "$LOG/focus.txt"; break; fi
   XY3=$(centre "$NEXT")
   echo "step $CUR: tap $XY3 on ${NEXT}" >> "$LOG/focus.txt"
+  BEFORE=$(focus)
   adb shell input tap $XY3
   sleep 5
   cap "$CUR-step"
+  AFTER=$(focus)
+  if [ "$BEFORE" = "$AFTER" ]; then echo "step $CUR: focus did not change ($AFTER)" >> "$LOG/focus.txt"; fi
   N=$((N+1))
 done
 
