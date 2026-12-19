@@ -1,0 +1,92 @@
+name: emulator-screens
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "APK to install (direct download URL)"
+        required: false
+        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-perm-fix/app-x86_64-debug-vc261-perm-fix.apk"
+      api_level:
+        description: "Android API level for the emulator"
+        required: false
+        default: "30"
+      nid_extra:
+        description: "Optional key=value passed to NidActivity as a string extra (debug test hook)"
+        required: false
+        default: ""
+      label:
+        description: "Suffix for the screens branch this run publishes to (screens-<label>)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch APK
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url || 'https://github.com/elqiser00/shater-emulator/releases/download/apk-vc261-perm-fix/app-x86_64-debug-vc261-perm-fix.apk' }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_URL"
+          ls -l out/app.apk
+          sha256sum out/app.apk | tee out/logs/apk.txt
+
+      - name: Boot emulator and capture screens
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          NID_EXTRA: ${{ github.event.inputs.nid_extra }}
+        with:
+          api-level: ${{ github.event.inputs.api_level || '30' }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash scripts/capture.sh out/app.apk
+
+      - name: Upload screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: screens
+          path: |
+            out/*.png
+            out/logs/*.txt
+          if-no-files-found: error
+
+      - name: Publish screens to the screens branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LABEL: ${{ github.event.inputs.label }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "emulator-screens"
+          git add -A
+          git commit -q -m "screens: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          BR="screens"
+          if [ -n "${LABEL:-}" ]; then BR="screens-${LABEL}"; fi
+          echo "pushing to $BR"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/$BR

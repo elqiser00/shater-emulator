@@ -1,0 +1,80 @@
+name: api-matrix
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_parent:
+        description: "Parent APK URL"
+        required: false
+        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-teacher-137/app-x86_64-debug-05b893d7.apk"
+      apk_teacher:
+        description: "Teacher APK URL"
+        required: false
+        default: "https://github.com/elqiser00/shater-emulator/releases/download/apk-teacher-137/app-x86_64-debug-426fb832.apk"
+
+permissions:
+  contents: write
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [23, 25, 26, 30]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch APKs and read their manifest
+        env:
+          P: ${{ github.event.inputs.apk_parent }}
+          T: ${{ github.event.inputs.apk_teacher }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/parent.apk "$P"
+          curl -fsSL -o out/teacher.apk "$T"
+          ls -l out
+          AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt 2>/dev/null | tail -1)
+          echo "aapt=$AAPT"
+          for f in out/parent.apk out/teacher.apk; do
+            echo "== $f" >> out/logs/badging.txt
+            "$AAPT" dump badging "$f" 2>&1 | grep -E "^package:|sdkVersion|targetSdkVersion|native-code|launchable-activity" >> out/logs/badging.txt || true
+          done
+          cat out/logs/badging.txt
+
+      - name: Emulator API ${{ matrix.api }}
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: bash scripts/matrix.sh out/parent.apk out/teacher.apk ${{ matrix.api }}
+
+      - name: Publish
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          API: ${{ matrix.api }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "emulator-screens"
+          git add -A
+          git commit -q -m "api $API: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/screens-api$API

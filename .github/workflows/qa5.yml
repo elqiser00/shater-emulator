@@ -1,0 +1,86 @@
+name: qa5
+
+on:
+  workflow_dispatch:
+    inputs:
+      teacher_url:
+        description: "Teacher APK (direct download URL)"
+        required: false
+        default: "https://raw.githubusercontent.com/elqiser00/shater-emulator/main/t-otpfix-qa-x86_64-6bd2de7e.apk"
+      battery_url:
+        description: "Parent APK pointed at 10.0.2.2:8080 (direct download URL)"
+        required: false
+        default: "https://raw.githubusercontent.com/elqiser00/shater-emulator/main/p-1862038-test-x86_64-51c0ae2e.apk"
+      api_level:
+        description: "Android API level for the emulator"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+
+jobs:
+  qa5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch the APKs
+        env:
+          TEACHER_URL: ${{ github.event.inputs.teacher_url }}
+          BATTERY_URL: ${{ github.event.inputs.battery_url }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/teacher.apk "$TEACHER_URL"
+          curl -fsSL -o out/battery.apk "$BATTERY_URL"
+          ls -l out/*.apk
+          sha256sum out/*.apk | tee out/logs/apk.txt
+
+      - name: OTP against a rejecting server, then the registration battery
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ github.event.inputs.api_level || '30' }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: |
+            bash scripts/otp4.sh out/teacher.apk
+            bash scripts/reg4.sh out/battery.apk
+
+      - name: Upload screenshots and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa5
+          path: |
+            out/*.png
+            out/logs/*.txt
+            out/logs/*.xml
+          if-no-files-found: warn
+
+      - name: Publish to the screens-qa5 branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "qa5"
+          git add -A
+          git commit -q -m "qa5: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/screens-qa5

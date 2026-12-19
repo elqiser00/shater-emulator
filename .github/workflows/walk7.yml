@@ -1,0 +1,86 @@
+name: walk7
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "Parent APK (direct download URL)"
+        required: false
+        default: "https://raw.githubusercontent.com/elqiser00/shater-emulator/main/p-4214f585-api8080-x86_64-ea3e4319.apk"
+      api_level:
+        description: "Android API level for the emulator"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+
+jobs:
+  walk7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch the APK
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+        run: |
+          mkdir -p out/logs
+          curl -fsSL -o out/app.apk "$APK_URL"
+          ls -l out/app.apk
+          sha256sum out/app.apk | tee out/logs/apk.txt
+
+      - name: Registration screen with the real policy shape
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ github.event.inputs.api_level || '30' }}
+          target: default
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: |
+            bash scripts/reg22.sh out/app.apk
+
+      - name: Redact the bundle before it goes anywhere
+        if: always()
+        run: bash scripts/redact2.sh out/logs
+
+      - name: Upload screenshots and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: walk7
+          path: |
+            out/*.png
+            out/logs/*.txt
+            out/logs/*.xml
+            out/screens/*.txt
+          if-no-files-found: warn
+
+      - name: Publish to the screens-walk7 branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          bash scripts/redact2.sh out/logs
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cp -r out/screens /tmp/pub/screens 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "walk7"
+          git add -A
+          git commit -q -m "walk7: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/screens-walk7

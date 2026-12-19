@@ -1,0 +1,27 @@
+name: cleanup-phone
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: rewrite numbers, squash history, push
+        run: |
+          git config user.name qa-cleanup
+          git config user.email qa-cleanup@users.noreply.github.com
+          sed -i -E 's/\b01[0125][0-9]{8}\b/${QA_PHONE:-0000000000}/g' scripts/*
+          n=$(grep -rEo '\b01[0125][0-9]{8}\b' scripts/* | wc -l)
+          echo "remaining=$n"
+          [ "$n" -eq 0 ] || exit 1
+          git add -A
+          git commit -m "scripts: phone numbers come from QA_PHONE env" || true
+          git checkout --orphan c
+          git add -A
+          git commit -m "harness: workflows and scripts (history squashed)"
+          git branch -D main || true
+          git branch -m main
+          git push -f origin main
