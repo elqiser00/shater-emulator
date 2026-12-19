@@ -2,7 +2,7 @@
 # Sikka (FlowRide vc71) screen walk.
 # Code comes from secrets.FLOWRIDE_QA_CODE; stand-in APK from STANDIN_URL at run time.
 # Every PNG is proven clean by tesseract before it is published.
-set +e -uo pipefail
+set -euo pipefail
 APK="${1:-out/app.apk}"
 LOG=out/logs
 mkdir -p "$LOG"
@@ -59,7 +59,7 @@ if [ -n "${STANDIN_URL:-}" ]; then
     sha256sum /tmp/standin.apk | tee -a "$LOG/standin.txt"
     adb install -r /tmp/standin.apk 2>&1 | tee "$LOG/install-standin.txt" | tail -1
   else
-    echo "VERDICT: STANDIN_DOWNLOAD_FAILED $STANDIN_URL" | tee "$LOG/standin.txt"
+    echo "VERDICT: STANDIN_DOWNLOAD_FAILED $STANDIN_URL" | tee "$LOG/standin.txt"; exit 5
   fi
 else
   echo "no STANDIN_URL - screens after activation show the empty state" | tee "$LOG/standin.txt"
@@ -97,7 +97,7 @@ while [ "$N" -le 9 ]; do
   CUR=$(printf '%02d' "$N")
   F=$(ls "$LOG"/texts-$PREV-*.txt 2>/dev/null | head -1)
   if [ -z "$F" ]; then echo "no dump for step $PREV" >> "$LOG/focus.txt"; break; fi
-  NEXT=$(grep 'TextView click=true' "$F" 2>/dev/null | awk -F'[()]' 'NF>=3{split($2,a,", *"); if (length(a)>=4) print a[1]"\t"$0}' | sort -n | head -1 | cut -f2-)
+  NEXT=$(grep 'TextView click=true' "$F" 2>/dev/null | awk -F'[()]' 'NF>=3{split($2,a,", *"); if (length(a)>=4) print a[1]"\t"$0}' | sort -n | head -1 | cut -f2- || true)
   if [ -z "$NEXT" ]; then echo "no clickable TextView on step $PREV" >> "$LOG/focus.txt"; break; fi
   XY3=$(centre "$NEXT")
   echo "step $CUR: tap $XY3 on ${NEXT}" >> "$LOG/focus.txt"
