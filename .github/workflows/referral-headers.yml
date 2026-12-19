@@ -85,22 +85,22 @@ jobs:
           fi
           echo "proofs OK for $n images"
 
-      - name: Emit frames into the log
+      - name: Publish proven frames
         if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          for f in out/*.png; do
-            [ -f "$f" ] || continue
-            echo "===FRAME $f $(stat -c%s "$f")"
-            base64 -w 200 "$f"
-            echo "===ENDFRAME"
-          done
-          echo "===LOGS"
-          for f in out/logs/*.txt; do
-            [ -f "$f" ] || continue
-            echo "===LOG $f"
-            sed -n '1,80p' "$f"
-          done
+          mkdir -p /tmp/pub
+          cp out/*.png /tmp/pub/ 2>/dev/null || true
+          cp -r out/logs /tmp/pub/logs 2>/dev/null || true
+          cd /tmp/pub
+          git init -q
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "referral-headers"
+          git add -A
+          git commit -q -m "qa frames: run ${GITHUB_RUN_ID}" || echo "nothing to commit"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/qa-frames
 
       - name: Upload evidence
         if: always()
