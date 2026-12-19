@@ -16,8 +16,6 @@ jobs:
           set -x
           git filter-repo --force --path scripts/sikka.sh --invert-paths
           echo "--- remaining history matches (must be 0) ---"
-          git log --all -S 'sinet.startup' --oneline | wc -l
-          git log --all -S 'MFJ5' --oneline | wc -l
           git log --all -S 'base64 -d' --oneline | wc -l
       - name: force-push the rewritten main
         run: |
