@@ -1,0 +1,26 @@
+name: purge-standin
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: install git-filter-repo
+        run: python3 -m pip install --quiet --break-system-packages git-filter-repo || pip install --quiet git-filter-repo
+      - name: rewrite every commit without scripts/sikka.sh
+        run: |
+          set -x
+          git filter-repo --force --path scripts/sikka.sh --invert-paths
+          echo "--- remaining history matches (must be 0) ---"
+          git log --all -S 'sinet.startup' --oneline | wc -l
+          git log --all -S 'MFJ5' --oneline | wc -l
+          git log --all -S 'base64 -d' --oneline | wc -l
+      - name: force-push the rewritten main
+        run: |
+          set -e
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push -f origin HEAD:main
